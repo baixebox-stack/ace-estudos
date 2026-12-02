@@ -1,0 +1,14 @@
+{
+  "name": "ACE Porto Velho — App de Estudos",
+  "short_name": "ACE Estudos",
+  "description": "App completo de estudos para o concurso de Agente de Combate às Endemias — SEMUSA Porto Velho/RO 2026 (banca IBGP): apostila, questões comentadas, macetes, flashcards e simulados.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f4ec",
+  "theme_color": "#14532d",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

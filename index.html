@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#14532d">
+<meta name="description" content="Estude para o concurso de Agente de Combate às Endemias — SEMUSA Porto Velho/RO 2026 (banca IBGP): apostila completa, questões comentadas, macetes, flashcards, simulados com cronômetro e plano de estudos até a prova.">
+<title>ACE Porto Velho — App de Estudos</title>
+<script>(function(){try{var t=localStorage.getItem('ace-theme');if(!t){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/icon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ TELA: INÍCIO ============ -->
+<section id="screen-home" class="screen active">
+  <header class="home-hero">
+    <div class="hero-badge">SEMUSA · Edital 25/2026 · IBGP</div>
+    <h1>ACE <span>Porto Velho</span></h1>
+    <p class="hero-sub">Agente de Combate às Endemias — sua aprovação começa aqui.</p>
+    <div class="countdown" id="countdown" aria-label="Contagem regressiva até a prova">
+      <div class="cd-cell"><strong id="cd-dias">--</strong><small>dias</small></div>
+      <div class="cd-cell"><strong id="cd-horas">--</strong><small>horas</small></div>
+      <div class="cd-cell"><strong id="cd-min">--</strong><small>min</small></div>
+      <div class="cd-cell"><strong id="cd-seg">--</strong><small>seg</small></div>
+    </div>
+    <div class="hero-prova">Prova objetiva: <strong>13/12/2026</strong> · 50 questões A–E</div>
+  </header>
+
+  <div class="container">
+    <!-- progresso geral -->
+    <div class="card progress-card" id="homeProgressCard" role="button" tabindex="0" aria-label="Ver progresso detalhado">
+      <svg class="donut" viewBox="0 0 120 120" aria-hidden="true">
+        <circle class="donut-bg" cx="60" cy="60" r="48"/>
+        <circle class="donut-val" id="donutVal" cx="60" cy="60" r="48"/>
+        <text x="60" y="58" class="donut-pct" id="donutPct">0%</text>
+        <text x="60" y="76" class="donut-lbl">acerto</text>
+      </svg>
+      <div class="progress-info">
+        <h2>Seu desempenho</h2>
+        <p id="homeStatsLine">Nenhuma questão respondida ainda.</p>
+        <p class="streak-line">🔥 <span id="streakCount">0</span> dia(s) de estudo seguido(s)</p>
+        <button class="btn btn-ghost btn-small" id="btnVerProgresso">Ver estatísticas →</button>
+      </div>
+    </div>
+
+    <!-- por matéria -->
+    <h2 class="section-title">Desempenho por matéria</h2>
+    <div id="homeMaterias" class="materia-bars"></div>
+
+    <!-- plano de hoje -->
+    <div class="card plano-hoje">
+      <div class="plano-hoje-head">
+        <h2>📅 Hoje no seu plano</h2>
+        <span id="planoDiaLabel" class="pill">Dia 1</span>
+      </div>
+      <ul id="planoHojeLista" class="plano-checklist"></ul>
+      <button class="btn btn-ghost btn-small" id="btnTogglePlano">Ver plano completo (26 dias) ▾</button>
+      <div id="planoCompleto" class="plano-completo hidden"></div>
+    </div>
+
+    <p class="disclaimer">Material de estudo baseado no Anexo IV do Edital 25/2026 (Ret. 01) e em fontes públicas (leis federais, legislação municipal de Porto Velho e Ministério da Saúde). Questões são inéditas e autorais — confira sempre o edital oficial.</p>
+  </div>
+</section>
+
+<!-- ============ TELA: APOSTILA ============ -->
+<section id="screen-apostila" class="screen">
+  <div class="container">
+    <h1 class="page-title">📚 Apostila</h1>
+    <p class="page-sub">Conteúdo programático completo do edital — toque numa matéria para abrir.</p>
+    <div id="apostilaMaterias" class="apostila-materias"></div>
+  </div>
+  <!-- leitura de capítulo -->
+  <div id="capituloView" class="capitulo-view hidden" role="dialog" aria-modal="true">
+    <div class="capitulo-topbar">
+      <button class="icon-btn" id="btnFecharCapitulo" aria-label="Fechar capítulo">←</button>
+      <span id="capituloMateriaTag" class="pill"></span>
+      <div class="tts-controls">
+        <button class="icon-btn tts-btn" id="btnOuvir" aria-label="Ouvir capítulo">🔊</button>
+        <button class="icon-btn tts-btn" id="btnConfigVoz" aria-label="Configurar voz">⚙️</button>
+        <button class="icon-btn tts-btn" id="btnPararVoz" aria-label="Parar leitura">⏹</button>
+      </div>
+    </div>
+    <div id="ttsPanel" class="tts-panel hidden" role="region" aria-label="Configurações de voz">
+      <label class="tts-field">Voz
+        <select id="ttsVoz"></select>
+      </label>
+      <div class="tts-row">
+        <label class="tts-field">Velocidade <span id="ttsRateVal">1.05</span>
+          <input type="range" id="ttsRate" min="0.7" max="1.4" step="0.05" value="1.05">
+        </label>
+        <label class="tts-field">Tom <span id="ttsPitchVal">1.0</span>
+          <input type="range" id="ttsPitch" min="0.6" max="1.4" step="0.05" value="1.0">
+        </label>
+      </div>
+      <p class="tts-dica">💡 Vozes com “Google”, “Natural” ou “Online” no nome costumam ser as mais naturais. No Android/iPhone, baixe mais vozes em Configurações → Acessibilidade → Leitura de tela / Síntese de fala.</p>
+      <button class="btn btn-primary btn-small" id="btnTestarVoz">▶ Testar voz</button>
+    </div>
+    <article id="capituloConteudo" class="capitulo-conteudo"></article>
+    <div class="capitulo-footer">
+      <button class="btn btn-ghost" id="btnCapAnterior">← Anterior</button>
+      <button class="btn btn-primary" id="btnCapProximo">Próximo →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TELA: QUESTÕES ============ -->
+<section id="screen-questoes" class="screen">
+  <div class="container">
+    <h1 class="page-title">❓ Questões comentadas</h1>
+    <div class="filter-row" id="questaoFiltrosMateria" role="group" aria-label="Filtrar por matéria"></div>
+    <div class="filter-row filter-row-small" id="questaoFiltrosDificuldade" role="group" aria-label="Filtrar por dificuldade"></div>
+    <div class="filter-row filter-row-small" id="questaoFiltrosDesempenho" role="group" aria-label="Filtrar por desempenho"></div>
+    <div id="questaoInfo" class="questao-info"></div>
+    <div class="card questao-card" id="questaoCard">
+      <div class="questao-topico" id="qTopico"></div>
+      <h2 class="questao-enunciado" id="qEnunciado">Carregando…</h2>
+      <div class="alternativas" id="qAlternativas"></div>
+      <div id="qFeedback" class="q-feedback hidden">
+        <div class="q-feedback-head"><span id="qFeedbackIcon"></span><strong id="qFeedbackTitulo"></strong></div>
+        <p id="qComentario"></p>
+      </div>
+      <div class="questao-footer">
+        <span id="qContador" class="muted"></span>
+        <button class="btn btn-primary" id="btnProximaQuestao">Próxima →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TELA: REVISÃO (Flashcards + Macetes) ============ -->
+<section id="screen-revisao" class="screen">
+  <div class="container">
+    <h1 class="page-title">🧠 Revisão rápida</h1>
+    <div class="tabs" role="tablist">
+      <button class="tab active" id="tabFlashcards" role="tab">Flashcards</button>
+      <button class="tab" id="tabMacetes" role="tab">Macetes</button>
+    </div>
+
+    <div id="painelFlashcards">
+      <div class="filter-row" id="flashFiltrosMateria"></div>
+      <p class="muted" id="flashInfo"></p>
+      <div class="flashcard-wrap">
+        <div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="Virar flashcard">
+          <div class="flashcard-inner" id="flashcardInner">
+            <div class="flashcard-face flashcard-front"><span class="flashcard-tag" id="flashTagFrente">PERGUNTA</span><p id="flashFrente">…</p><small>toque para virar</small></div>
+            <div class="flashcard-face flashcard-back"><span class="flashcard-tag">RESPOSTA</span><p id="flashVerso">…</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="flashcard-actions" id="flashActions">
+        <button class="btn btn-danger" id="btnFlashErrei">😵 Errei</button>
+        <button class="btn btn-warn" id="btnFlashDificil">🤔 Difícil</button>
+        <button class="btn btn-success" id="btnFlashFacil">😎 Fácil</button>
+      </div>
+    </div>
+
+    <div id="painelMacetes" class="hidden">
+      <input type="search" id="maceteBusca" class="search-input" placeholder="🔎 Buscar macete (ex.: dengue, LIMPE, crase…)" aria-label="Buscar macete">
+      <div id="macetesLista" class="macetes-lista"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TELA: SIMULADO ============ -->
+<section id="screen-simulado" class="screen">
+  <div class="container">
+    <h1 class="page-title">📝 Simulado oficial</h1>
+
+    <div id="simuladoIntro" class="card simulado-intro">
+      <p>Mesma estrutura da prova: <strong>50 questões A–E</strong>, cronômetro de <strong>3h</strong>.</p>
+      <table class="prova-table">
+        <thead><tr><th>Matéria</th><th>Questões</th></tr></thead>
+        <tbody>
+          <tr><td>Língua Portuguesa</td><td>10</td></tr>
+          <tr><td>Raciocínio Lógico</td><td>10</td></tr>
+          <tr><td>Conhecimentos Gerais</td><td>5</td></tr>
+          <tr><td>Legislação</td><td>10</td></tr>
+          <tr><td>Conhecimentos Específicos</td><td>15</td></tr>
+        </tbody>
+      </table>
+      <button class="btn btn-primary btn-big" id="btnComecarSimulado">Começar simulado ▶</button>
+      <div id="simuladoHistorico" class="simulado-historico"></div>
+    </div>
+
+    <div id="simuladoEmAndamento" class="hidden">
+      <div class="simulado-hud">
+        <div class="hud-timer" id="hudTimer">3:00:00</div>
+        <div class="hud-progress"><span id="hudRespondidas">0</span>/50 respondidas</div>
+        <button class="btn btn-danger btn-small" id="btnFinalizarSimulado">Finalizar</button>
+      </div>
+      <div class="questao-nav" id="questaoNav" aria-label="Navegação entre questões"></div>
+      <div class="card questao-card">
+        <div class="questao-topico"><span id="smTopico"></span> · <button class="linklike" id="btnMarcarRevisao">🚩 marcar p/ revisar</button></div>
+        <h2 class="questao-enunciado" id="smEnunciado"></h2>
+        <div class="alternativas" id="smAlternativas"></div>
+        <div class="questao-footer">
+          <button class="btn btn-ghost" id="btnSmAnterior">← Anterior</button>
+          <button class="btn btn-primary" id="btnSmProxima">Próxima →</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="simuladoResultado" class="hidden"></div>
+  </div>
+</section>
+
+<!-- ============ TELA: PROGRESSO ============ -->
+<section id="screen-progresso" class="screen">
+  <div class="container">
+    <h1 class="page-title">📊 Progresso</h1>
+    <div class="stats-grid">
+      <div class="stat-box"><strong id="statRespondidas">0</strong><small>questões respondidas</small></div>
+      <div class="stat-box"><strong id="statAcertos">0</strong><small>acertos</small></div>
+      <div class="stat-box"><strong id="statSimulados">0</strong><small>simulados feitos</small></div>
+      <div class="stat-box"><strong id="statFlashcards">0</strong><small>flashcards revisados</small></div>
+    </div>
+    <h2 class="section-title">Precisão por matéria</h2>
+    <div id="progressoMaterias" class="materia-bars"></div>
+    <h2 class="section-title">Histórico de simulados</h2>
+    <div id="progressoSimulados"></div>
+    <button class="btn btn-ghost btn-small" id="btnResetProgresso" style="margin-top:1.5rem;color:#c2410c">Apagar meu progresso</button>
+  </div>
+</section>
+
+<!-- ============ NAVEGAÇÃO INFERIOR ============ -->
+<nav class="bottom-nav" aria-label="Navegação principal">
+  <button class="nav-btn active" data-screen="screen-home"><span class="nav-ico">🏠</span><small>Início</small></button>
+  <button class="nav-btn" data-screen="screen-apostila"><span class="nav-ico">📚</span><small>Apostila</small></button>
+  <button class="nav-btn" data-screen="screen-questoes"><span class="nav-ico">❓</span><small>Questões</small></button>
+  <button class="nav-btn" data-screen="screen-revisao"><span class="nav-ico">🧠</span><small>Revisão</small></button>
+  <button class="nav-btn" data-screen="screen-simulado"><span class="nav-ico">📝</span><small>Simulado</small></button>
+  <button class="nav-btn" data-screen="screen-progresso"><span class="nav-ico">📊</span><small>Progresso</small></button>
+</nav>
+
+<button id="btnToggleTema" class="theme-toggle" aria-label="Alternar entre modo claro e escuro" title="Alternar modo claro/escuro">☀️</button>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="js/storage.js"></script>
+<script src="js/data.js"></script>
+<script src="js/apostila.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/revisao.js"></script>
+<script src="js/simulado.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
