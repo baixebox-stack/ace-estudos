@@ -14,6 +14,25 @@
 </head>
 <body>
 
+<!-- ============ TELA: LOGIN ============ -->
+<section id="screen-login" class="screen login-screen" aria-label="Login">
+  <div class="login-card card">
+    <div class="hero-badge">SEMUSA · Edital 25/2026 · IBGP</div>
+    <h1>ACE <span>Porto Velho</span></h1>
+    <p class="page-sub">Entre para acessar seus estudos.</p>
+    <form id="loginForm" class="login-form" novalidate>
+      <label class="login-field">Usuário
+        <input id="loginUser" type="text" autocomplete="username" autocapitalize="off" spellcheck="false" required>
+      </label>
+      <label class="login-field">Senha
+        <input id="loginPass" type="password" autocomplete="current-password" required>
+      </label>
+      <p id="loginError" class="login-error" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn btn-primary login-submit">Entrar</button>
+    </form>
+  </div>
+</section>
+
 <!-- ============ TELA: INÍCIO ============ -->
 <section id="screen-home" class="screen active">
   <header class="home-hero">
@@ -236,6 +255,7 @@
 </nav>
 
 <button id="btnToggleTema" class="theme-toggle" aria-label="Alternar entre modo claro e escuro" title="Alternar modo claro/escuro">☀️</button>
+<button id="btnLogout" class="logout-toggle hidden" aria-label="Sair do app" title="Sair">Sair</button>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 

@@ -324,6 +324,15 @@ body{
 }
 .theme-toggle:active{transform:scale(.92)}
 
+.logout-toggle{
+  position:fixed;right:14px;bottom:calc(144px + env(safe-area-inset-bottom));
+  height:40px;padding:0 .9rem;border-radius:999px;border:1px solid var(--border);
+  background:var(--card);box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--text);
+  cursor:pointer;z-index:55;display:flex;align-items:center;justify-content:center;
+}
+.logout-toggle:active{transform:scale(.97)}
+.logout-toggle.hidden{display:none !important}
+
 /* ===== Toast ===== */
 .toast{position:fixed;bottom:88px;left:50%;transform:translate(-50%,20px);background:#0b3b24;color:#fff;padding:.55rem 1.1rem;border-radius:12px;font-size:.85rem;opacity:0;pointer-events:none;transition:all .25s;z-index:70;max-width:90vw;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
@@ -380,3 +389,21 @@ html,body{overflow-x:hidden}
   .countdown{gap:.7rem}
   .cd-cell{min-width:78px}
 }
+
+
+/* ===== Login ===== */
+.login-screen{display:none;min-height:100vh;min-height:100dvh;padding:2rem 1rem;align-items:center;justify-content:center;
+  background:radial-gradient(circle at top, rgba(20,83,45,.18), transparent 45%), var(--bg);}
+.login-screen.active{display:flex;}
+.login-card{width:min(100%, 440px);padding:2rem 1.25rem;text-align:center;}
+.login-card h1{font-size:clamp(2rem,8vw,3rem);line-height:1;margin:.35rem 0 .5rem;color:var(--green-900);}
+.login-card h1 span{color:var(--green-700);}
+[data-theme="dark"] .login-card h1{color:#ecfdf5;}
+[data-theme="dark"] .login-card h1 span{color:#86efac;}
+.login-form{display:grid;gap:.9rem;margin-top:1.25rem;text-align:left;}
+.login-field{display:grid;gap:.35rem;font-size:.92rem;font-weight:700;color:var(--text);}
+.login-field input{width:100%;padding:.85rem .9rem;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);font:inherit;}
+.login-field input:focus{outline:2px solid rgba(20,83,45,.25);border-color:var(--green-700);}
+.login-error{min-height:1.25rem;color:#dc2626;font-size:.88rem;font-weight:600;}
+.login-submit{width:100%;margin-top:.2rem;}
+body.auth-pending .bottom-nav, body.auth-pending .theme-toggle, body.auth-pending .logout-toggle{display:none !important;}

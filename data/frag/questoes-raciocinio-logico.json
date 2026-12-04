@@ -1,0 +1,644 @@
+{
+  "questoes": [
+    {
+      "id": "rl-001",
+      "materia": "raciocinio-logico",
+      "topico": "Porcentagem",
+      "enunciado": "Em uma pesquisa realizada pelo programa de endemias em um bairro de Porto Velho, 800 famílias foram entrevistadas. Verificou-se que 35% delas possuem pelo menos um cão no domicílio. Quantas famílias possuem pelo menos um cão?",
+      "alternativas": {
+        "A": "280",
+        "B": "260",
+        "C": "240",
+        "D": "300",
+        "E": "320"
+      },
+      "correta": "A",
+      "comentario": "Percentual de uma grandeza: basta multiplicar o total pelo percentual. 35% de 800 = 0,35 × 800 = 280. Conferência direta: 10% de 800 = 80; 30% = 240; 5% = 40; 240 + 40 = 280. Como 280 é uma das alternativas e as demais (240, 260, 300, 320) não satisfazem a conta, a única resposta correta é 280.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-002",
+      "materia": "raciocinio-logico",
+      "topico": "Porcentagem",
+      "enunciado": "Um medicamento utilizado no atendimento básico teve o preço reajustado de R$ 80,00 para R$ 92,00. O percentual de aumento aplicado sobre o preço original foi de:",
+      "alternativas": {
+        "A": "10%",
+        "B": "12%",
+        "C": "18%",
+        "D": "20%",
+        "E": "15%"
+      },
+      "correta": "E",
+      "comentario": "Aumento percentual = (valor novo − valor antigo) ÷ valor antigo × 100. Diferença: 92 − 80 = 12. Percentual: 12 ÷ 80 = 0,15 = 15%. Conferência: 80 + 15% de 80 = 80 + 12 = 92 ✓. Nenhuma outra alternativa satisfaz: 10% de 80 = 8 (preço 88), 12% = 9,6 (89,60), 18% = 14,4 (94,40), 20% = 16 (96). Resposta: 15%.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-003",
+      "materia": "raciocinio-logico",
+      "topico": "Regra de três simples",
+      "enunciado": "Uma equipe de 6 agentes de combate às endemias visita 180 imóveis em 5 dias de trabalho, mantendo ritmo constante. Mantendo o mesmo ritmo, 4 agentes visitarão 240 imóveis em:",
+      "alternativas": {
+        "A": "8 dias",
+        "B": "9 dias",
+        "C": "10 dias",
+        "D": "12 dias",
+        "E": "15 dias"
+      },
+      "correta": "C",
+      "comentario": "Passo 1 — Produtividade individual: 180 imóveis ÷ (6 agentes × 5 dias) = 180 ÷ 30 = 6 imóveis por agente por dia. Passo 2 — Com 4 agentes: 4 × 6 = 24 imóveis por dia. Passo 3 — Dias necessários para 240 imóveis: 240 ÷ 24 = 10 dias. Conferência: 4 agentes × 10 dias = 40 agente-dias × 6 imóveis = 240 imóveis ✓. Resposta: 10 dias.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-004",
+      "materia": "raciocinio-logico",
+      "topico": "Regra de três composta",
+      "enunciado": "Um grupo de 12 trabalhadores constrói 60 m² de uma cerca em 8 dias. Mantendo o mesmo ritmo, quantos dias 9 trabalhadores levarão para construir 90 m² da mesma cerca?",
+      "alternativas": {
+        "A": "16 dias",
+        "B": "14 dias",
+        "C": "18 dias",
+        "D": "12 dias",
+        "E": "20 dias"
+      },
+      "correta": "A",
+      "comentario": "Regra de três composta: 60 m² ← 12 trabalhadores ← 8 dias; 90 m² ← 9 trabalhadores ← x dias. Passo 1 — Trabalho por trabalhador-dia: 60 ÷ (12 × 8) = 60 ÷ 96 = 0,625 m² por trabalhador-dia. Passo 2 — Para 90 m² são necessários: 90 ÷ 0,625 = 144 trabalhador-dias. Passo 3 — Com 9 trabalhadores: 144 ÷ 9 = 16 dias. Conferência pela regra composta: x = 8 × (90/60) × (12/9) = 8 × 1,5 × 4/3 = 8 × 2 = 16 ✓. Resposta: 16 dias.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-005",
+      "materia": "raciocinio-logico",
+      "topico": "Porcentagem",
+      "enunciado": "Uma cadeira de escritório custava R$ 500,00. Sofreu um desconto de 20% sobre o preço original e, em seguida, sobre o preço já com desconto, um novo desconto de 10%. O desconto total em relação ao preço original foi de:",
+      "alternativas": {
+        "A": "30%",
+        "B": "28%",
+        "C": "25%",
+        "D": "22%",
+        "E": "18%"
+      },
+      "correta": "B",
+      "comentario": "Descontos sucessivos NÃO se somam. Passo 1: preço após 20% de desconto: 500 × 0,80 = 400. Passo 2: preço após 10% de desconto sobre 400: 400 × 0,90 = 360. Passo 3: desconto total: (500 − 360) ÷ 500 = 140 ÷ 500 = 0,28 = 28%. Conferência multiplicativa: 0,80 × 0,90 = 0,72, ou seja, restam 72% do valor original; desconto = 100% − 72% = 28% ✓. Resposta: 28%.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-006",
+      "materia": "raciocinio-logico",
+      "topico": "Razão e proporção",
+      "enunciado": "Dois números estão na razão 3 para 5, e a sua soma é 96. O menor desses números é:",
+      "alternativas": {
+        "A": "24",
+        "B": "30",
+        "C": "36",
+        "D": "40",
+        "E": "48"
+      },
+      "correta": "C",
+      "comentario": "Sejam os números 3k e 5k. Soma: 3k + 5k = 96 → 8k = 96 → k = 12. Menor número: 3k = 3 × 12 = 36. Maior: 5k = 60. Conferência: razão 36/60 = 3/5 ✓ e 36 + 60 = 96 ✓. Resposta: 36.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-007",
+      "materia": "raciocinio-logico",
+      "topico": "Porcentagem",
+      "enunciado": "Em um município, 60% dos domicílios estão na zona urbana e 25% dos domicílios urbanos possuem fossa séptica. Os domicílios rurais não possuem fossa séptica. O percentual de domicílios totais do município que possuem fossa séptica é de:",
+      "alternativas": {
+        "A": "85%",
+        "B": "25%",
+        "C": "35%",
+        "D": "15%",
+        "E": "10%"
+      },
+      "correta": "D",
+      "comentario": "Porcentagem de porcentagem: multiplicar os percentuais. 25% dos urbanos que têm fossa dentro dos 60% urbanos: 0,60 × 0,25 = 0,15 = 15% do total. Conferência com exemplo numérico: em 100 domicílios, 60 são urbanos; 25% de 60 = 15 com fossa; 15/100 = 15% ✓. Resposta: 15%.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-008",
+      "materia": "raciocinio-logico",
+      "topico": "Grandezas proporcionais",
+      "enunciado": "Uma equipe com 10 agentes realiza uma ação de combate ao mosquito em 12 dias. Mantendo o mesmo ritmo, para realizar a mesma ação em 8 dias serão necessários:",
+      "alternativas": {
+        "A": "12 agentes",
+        "B": "13 agentes",
+        "C": "14 agentes",
+        "D": "16 agentes",
+        "E": "15 agentes"
+      },
+      "correta": "E",
+      "comentario": "Grandezas inversamente proporcionais (mais agentes, menos dias). Produto constante: 10 × 12 = n × 8 → 120 = 8n → n = 15. Conferência: 15 agentes × 8 dias = 120 agente-dias, igual a 10 × 12 = 120 ✓. Resposta: 15 agentes.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-009",
+      "materia": "raciocinio-logico",
+      "topico": "Lógica proposicional",
+      "enunciado": "Considere as proposições p: \"o agente realizou a visita\" e q: \"o foco do mosquito foi eliminado\". A proposição composta \"Se p, então q\" (p → q) será FALSA quando:",
+      "alternativas": {
+        "A": "p é verdadeira e q é falsa",
+        "B": "p é falsa e q é falsa",
+        "C": "p é falsa e q é verdadeira",
+        "D": "p é verdadeira e q é verdadeira",
+        "E": "p e q têm o mesmo valor lógico"
+      },
+      "correta": "A",
+      "comentario": "A condicional p → q só é falsa no caso \"antecedente verdadeiro e consequente falso\": a promessa foi descumprida. Tabela: V→V = V; V→F = F; F→V = V; F→F = V. Logo, p → q é falsa apenas com p verdadeira e q falsa. As demais combinações tornam a condicional verdadeira. Resposta: p verdadeira e q falsa.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-010",
+      "materia": "raciocinio-logico",
+      "topico": "Negação e quantificadores",
+      "enunciado": "A negação correta da proposição \"Todos os focos de mosquito do bairro foram eliminados\" é:",
+      "alternativas": {
+        "A": "Nenhum foco de mosquito do bairro foi eliminado",
+        "B": "Algum foco de mosquito do bairro não foi eliminado",
+        "C": "Todos os focos de mosquito do bairro não foram eliminados",
+        "D": "Pelo menos um foco de mosquito do bairro foi eliminado",
+        "E": "Nenhum foco de mosquito do bairro deixou de ser eliminado"
+      },
+      "correta": "B",
+      "comentario": "A negação de uma proposição universal afirmativa \"Todo A é B\" é uma proposição particular negativa: \"Algum A não é B\" (existe pelo menos um A que não é B). Logo, a negação de \"Todos os focos foram eliminados\" é \"Algum foco não foi eliminado\". Conferência: para ¬(todo), basta UM contraexemplo; basta um foco não eliminado para tornar a universal falsa ✓. As alternativas A, C, D, E não negam corretamente o quantificador universal. Resposta: \"Algum foco de mosquito do bairro não foi eliminado\".",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-011",
+      "materia": "raciocinio-logico",
+      "topico": "Negação de proposições compostas",
+      "enunciado": "A negação da proposição \"O criadouro foi eliminado e a notificação foi registrada\", segundo as leis de De Morgan, é:",
+      "alternativas": {
+        "A": "O criadouro não foi eliminado e a notificação não foi registrada",
+        "B": "O criadouro foi eliminado ou a notificação foi registrada",
+        "C": "O criadouro não foi eliminado ou a notificação não foi registrada",
+        "D": "O criadouro foi eliminado e a notificação não foi registrada",
+        "E": "O criadouro não foi eliminado se, e somente se, a notificação não foi registrada"
+      },
+      "correta": "C",
+      "comentario": "Lei de De Morgan: ¬(p ∧ q) ≡ ¬p ∨ ¬q. \"Não é verdade que p e q\" equivale a \"não p ou não q\". Portanto: \"O criadouro não foi eliminado OU a notificação não foi registrada\". Conferência com tabela-verdade: p∧q falsa ocorre quando p é falsa (qualquer q) ou q é falsa (qualquer p) — exatamente o caso de ¬p∨¬q ✓. A alternativa A (¬p∧¬q) é mais forte que o necessário e é falsa quando apenas um dos dois falha. Resposta: C.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-012",
+      "materia": "raciocinio-logico",
+      "topico": "Tabela-verdade",
+      "enunciado": "O número de linhas da tabela-verdade de uma proposição composta formada por exatamente 3 proposições simples distintas é:",
+      "alternativas": {
+        "A": "3",
+        "B": "6",
+        "C": "4",
+        "D": "16",
+        "E": "8"
+      },
+      "correta": "E",
+      "comentario": "Cada proposição simples pode assumir 2 valores (V ou F), independentemente. Com n proposições simples, a tabela tem 2^n linhas. Para n = 3: 2³ = 8 linhas. Enumerando: VVV, VVF, VFV, VFF, FVV, FVF, FFV, FFF = 8 combinações ✓. Resposta: 8.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-013",
+      "materia": "raciocinio-logico",
+      "topico": "Tautologia e contradição",
+      "enunciado": "Assinale a alternativa que apresenta uma CONTRADIÇÃO lógica (proposição composta sempre falsa, quaisquer que sejam os valores lógicos das proposições simples envolvidas):",
+      "alternativas": {
+        "A": "p ∨ ¬p",
+        "B": "p → p",
+        "C": "(p ∧ q) → p",
+        "D": "p ∧ ¬p",
+        "E": "p ∨ q"
+      },
+      "correta": "D",
+      "comentario": "Verificação de cada alternativa: A) p ∨ ¬p é tautologia (sempre V). B) p → p é tautologia (sempre V). C) (p ∧ q) → p é tautologia (se a conjunção é V, p é V, logo a condicional é V; se a conjunção é F, a condicional é V). D) p ∧ ¬p: se p = V, ¬p = F, V ∧ F = F; se p = F, ¬p = V, F ∧ V = F. Sempre falsa → contradição ✓. E) p ∨ q é V quando ao menos uma é V, portanto não é contradição. Resposta: p ∧ ¬p.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-014",
+      "materia": "raciocinio-logico",
+      "topico": "Equivalências lógicas",
+      "enunciado": "A proposição \"Se a notificação foi feita, então o supervisor foi informado\" (p → q) é logicamente equivalente a:",
+      "alternativas": {
+        "A": "¬p ∨ q",
+        "B": "p ∨ q",
+        "C": "p ∧ q",
+        "D": "¬p ∧ ¬q",
+        "E": "p ∧ ¬q"
+      },
+      "correta": "A",
+      "comentario": "Equivalência fundamental da condicional: p → q ≡ ¬p ∨ q (\"se p então q\" é o mesmo que \"não p ou q\"). Conferência pela tabela-verdade: V→V=V e ¬V∨V = F∨V = V ✓; V→F=F e ¬V∨F = F∨F = F ✓; F→V=V e ¬F∨V = V∨V = V ✓; F→F=V e ¬F∨F = V∨F = V ✓. As linhas coincidem nas 4 combinações. As demais alternativas divergem: A) p∨q difere quando p=F,q=F (F na disjunção, V na condicional); C) p∧q difere quando p=F; D) ¬p∧¬q difere quando p=F,q=V; E) p∧¬q é exatamente o caso em que a condicional é falsa. Resposta: ¬p ∨ q.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-015",
+      "materia": "raciocinio-logico",
+      "topico": "Argumentação lógica",
+      "enunciado": "\"Se o índice de infestação predial for maior que 1%, então haverá mutirão de limpeza no bairro.\" Sabendo-se que houve mutirão de limpeza no bairro, é correto concluir que:",
+      "alternativas": {
+        "A": "o índice de infestação predial era, com certeza, maior que 1%",
+        "B": "nada se pode concluir sobre o índice de infestação predial",
+        "C": "o índice de infestação predial era menor ou igual a 1%",
+        "D": "houve mutirão por outro motivo, e não pela infestação",
+        "E": "a condicional \"se o índice for maior que 1%, então haverá mutirão\" é falsa"
+      },
+      "correta": "B",
+      "comentario": "Trata-se da falácia da afirmação do consequente. De p → q e de q, nada se pode deduzir sobre p: o mutirão pode ter sido motivado pelo índice alto ou por outra razão (denúncia, campanha etc.). Estrutura válida seria apenas: de p → q e p, conclui-se q (modus ponens); ou de p → q e ¬q, conclui-se ¬p (modus tollens). Conferência por tabela: as linhas com q = V são (V,V) e (F,V) — nelas p assume ambos os valores, logo nenhuma conclusão sobre p é obrigatória ✓. Resposta: nada se pode concluir.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-016",
+      "materia": "raciocinio-logico",
+      "topico": "Conectivos",
+      "enunciado": "A disjunção exclusiva \"ou...ou\" (p ⊻ q) é VERDADEIRA apenas quando:",
+      "alternativas": {
+        "A": "p e q são ambas verdadeiras",
+        "B": "p é verdadeira e q é falsa",
+        "C": "p é falsa e q é verdadeira",
+        "D": "B e C estão corretas",
+        "E": "p e q são ambas falsas"
+      },
+      "correta": "D",
+      "comentario": "O \"ou exclusivo\" exige exatamente uma das proposições verdadeira. Tabela-verdade: V⊻V = F; V⊻F = V; F⊻V = V; F⊻F = F. Logo, a disjunção exclusiva é verdadeira quando p = V e q = F, ou quando p = F e q = V — ou seja, quando os valores lógicos são DIFERENTES. Conferência: V⊻V = F (eliminada a A), F⊻F = F (eliminada a E); B e C isoladamente descrevem os dois únicos casos verdaderos, e D reúne ambos ✓. Resposta: B e C estão corretas.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-017",
+      "materia": "raciocinio-logico",
+      "topico": "Conjuntos",
+      "enunciado": "Em uma visita domiciliar, 120 famílias foram inspecionadas quanto à presença de recipientes com água. Constatou-se que 70 famílias possuem depósito de água elevado, 50 possuem caixa d'água no solo e 20 possuem os dois tipos de recipiente. Quantas famílias não possuem nenhum desses dois tipos de recipiente?",
+      "alternativas": {
+        "A": "10",
+        "B": "15",
+        "C": "20",
+        "D": "25",
+        "E": "30"
+      },
+      "correta": "C",
+      "comentario": "Princípio da inclusão-exclusão: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 70 + 50 − 20 = 100 famílias possuem ao menos um dos recipientes. Sem nenhum dos dois: 120 − 100 = 20. Conferência: somente elevado: 70 − 20 = 50; somente solo: 50 − 20 = 30; ambos: 20; soma das partes do conjunto união: 50 + 30 + 20 = 100 ✓; fora da união: 120 − 100 = 20 ✓. Resposta: 20.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-018",
+      "materia": "raciocinio-logico",
+      "topico": "Conjuntos numéricos",
+      "enunciado": "Sobre as relações entre os conjuntos numéricos (naturais, inteiros, racionais, reais), assinale a alternativa INCORRETA:",
+      "alternativas": {
+        "A": "Todo número natural é também um número inteiro",
+        "B": "Todo número inteiro é também um número racional",
+        "C": "Todo número racional é também um número real",
+        "D": "Todo número real é também um número racional",
+        "E": "Todo número irracional é também um número real"
+      },
+      "correta": "D",
+      "comentario": "A cadeia de inclusão é ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, e os irracionais (como √2 e π) são reais não racionais. Verificação das alternativas: A) ℕ ⊂ ℤ ✓; B) inteiro n = n/1, portanto racional ✓; C) racional é real ✓; D) FALSA: √2 é real e irracional, não é racional ✗; E) irracional ∈ ℝ ✓. A única incorreta é a D. Resposta: D.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-019",
+      "materia": "raciocinio-logico",
+      "topico": "Conjuntos",
+      "enunciado": "Sejam A e B dois conjuntos com n(A) = 30, n(B) = 25 e n(A ∩ B) = 12. O número de elementos de A ∪ B é:",
+      "alternativas": {
+        "A": "55",
+        "B": "43",
+        "C": "42",
+        "D": "37",
+        "E": "18"
+      },
+      "correta": "B",
+      "comentario": "Pela inclusão-exclusão: n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 25 − 12 = 43. Conferência: só em A: 30 − 12 = 18; só em B: 25 − 12 = 13; em ambos: 12; união: 18 + 13 + 12 = 43 ✓. Resposta: 43.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-020",
+      "materia": "raciocinio-logico",
+      "topico": "Linguagem dos conjuntos",
+      "enunciado": "O conjunto A = {x ∈ ℝ | −2 ≤ x < 5}, representado em notação de intervalo, é:",
+      "alternativas": {
+        "A": "(−2, 5)",
+        "B": "[−2, 5]",
+        "C": "(−2, 5]",
+        "D": "[−2, 5)",
+        "E": "[5, −2)"
+      },
+      "correta": "D",
+      "comentario": "Na notação de intervalo: colchete [ ] indica extremo INCLUÍDO (≤ ou ≥); parêntese ( ) indica extremo EXCLUÍDO (< ou >). Aqui, −2 ≤ x inclui −2 → colchete à esquerda: [−2; 5 > e x < 5 exclui 5 → parêntese à direita: , 5). Logo, A = [−2, 5). Conferência: o ponto −2 pertence a A; o ponto 5 não pertence a A; pontos entre −2 e 5, inclusive −2, pertencem ✓. Resposta: [−2, 5).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-021",
+      "materia": "raciocinio-logico",
+      "topico": "MMC",
+      "enunciado": "Três agentes de visitação passam por um mesmo ponto de referência a cada 12, 15 e 20 minutos, respectivamente. Iniciando juntos às 8h00, eles passarão juntos pelo ponto novamente após:",
+      "alternativas": {
+        "A": "30 minutos",
+        "B": "40 minutos",
+        "C": "45 minutos",
+        "D": "60 minutos",
+        "E": "120 minutos"
+      },
+      "correta": "D",
+      "comentario": "O menor intervalo comum é o MMC(12, 15, 20). Decomposição em fatores primos: 12 = 2² × 3; 15 = 3 × 5; 20 = 2² × 5. MMC = produto dos fatores com maiores expoentes: 2² × 3 × 5 = 4 × 3 × 5 = 60. Conferência: múltiplos de 12: 12, 24, 36, 48, 60; de 15: 15, 30, 45, 60; de 20: 20, 40, 60. Menor comum: 60 ✓. Resposta: 60 minutos (às 9h00).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-022",
+      "materia": "raciocinio-logico",
+      "topico": "MDC",
+      "enunciado": "Uma parede retangular de 9 m de comprimento por 12 m de altura será revestida, sem cortes, com placas quadradas idênticas de maior lado possível. A medida do lado de cada placa é:",
+      "alternativas": {
+        "A": "1 m",
+        "B": "1,5 m",
+        "C": "2 m",
+        "D": "3 m",
+        "E": "4,5 m"
+      },
+      "correta": "D",
+      "comentario": "O lado da maior placa quadrada que divide as duas dimensões exatamente é o MDC(9, 12). Decomposição: 9 = 3²; 12 = 2² × 3. MDC = produto dos fatores COMUNS com menores expoentes: 3¹ = 3. Conferência: 9 ÷ 3 = 3 placas; 12 ÷ 3 = 4 placas; total de 12 placas inteiras, sem sobras nem cortes ✓. Placas de 4,5 m não dividem o comprimento de 9 m em número inteiro de linhas? 9 ÷ 4,5 = 2 e 12 ÷ 4,5 = 2,666... → não divide 12 sem corte, logo 4,5 m é inválida ✓. Resposta: 3 m.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-023",
+      "materia": "raciocinio-logico",
+      "topico": "Divisibilidade",
+      "enunciado": "O menor número de 4 algarismos que é divisível por 6 é:",
+      "alternativas": {
+        "A": "1000",
+        "B": "1002",
+        "C": "1004",
+        "D": "1006",
+        "E": "1008"
+      },
+      "correta": "B",
+      "comentario": "Divisível por 6 = divisível por 2 E por 3. O menor número de 4 algarismos é 1000. Testando em ordem: 1000 é par, mas 1+0+0+0 = 1 (não divisível por 3); 1001 é ímpar; 1002 é par e 1+0+0+2 = 3 (divisível por 3) ✓. Logo, o menor é 1002. Conferência: 1002 ÷ 6 = 167 exatamente (6 × 167 = 1002) ✓. Nota: 1008 também é divisível por 6 (6 × 168 = 1008), mas não é o MENOR. Resposta: 1002.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-024",
+      "materia": "raciocinio-logico",
+      "topico": "MDC",
+      "enunciado": "Um supermercado doará cestas com a mesma quantidade de frutas de cada tipo: 45 laranjas e 60 maçãs, sem que sobre nenhuma fruta. O número MÁXIMO de cestas que podem ser montadas é:",
+      "alternativas": {
+        "A": "5",
+        "B": "9",
+        "C": "12",
+        "D": "10",
+        "E": "15"
+      },
+      "correta": "E",
+      "comentario": "O número máximo de partes iguais é o MDC(45, 60). 45 = 3² × 5; 60 = 2² × 3 × 5. MDC = 3 × 5 = 15. Conferência: 45 ÷ 15 = 3 laranjas por cesta; 60 ÷ 15 = 4 maçãs por cesta; sem sobras ✓. Número de cestas maior que 15? Divisores comuns de 45 e 60 maiores que 15 não existem (o próprio MDC é o maior). Resposta: 15.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-025",
+      "materia": "raciocinio-logico",
+      "topico": "Média aritmética",
+      "enunciado": "Em cinco dias consecutivos de trabalho, uma agente de combate às endemias eliminou, respectivamente, 18, 24, 30, 22 e 26 focos de mosquito. A média aritmética diária de focos eliminados foi de:",
+      "alternativas": {
+        "A": "22",
+        "B": "23",
+        "C": "24",
+        "D": "25",
+        "E": "26"
+      },
+      "correta": "C",
+      "comentario": "Média aritmética simples = soma dos valores ÷ quantidade de valores. Soma: 18 + 24 + 30 + 22 + 26 = 120. Quantidade de dias: 5. Média: 120 ÷ 5 = 24. Conferência: 5 × 24 = 120 ✓. Resposta: 24.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-026",
+      "materia": "raciocinio-logico",
+      "topico": "Média ponderada",
+      "enunciado": "Em um curso de capacitação, a avaliação final é composta por uma prova com peso 7 e um trabalho prático com peso 3. Um participante obteve nota 6,0 na prova e 9,0 no trabalho. A média ponderada do participante foi:",
+      "alternativas": {
+        "A": "6,5",
+        "B": "6,9",
+        "C": "7,0",
+        "D": "7,5",
+        "E": "8,0"
+      },
+      "correta": "B",
+      "comentario": "Média ponderada = (soma de cada nota multiplicada pelo seu peso) ÷ (soma dos pesos). Cálculo: (6,0 × 7 + 9,0 × 3) ÷ (7 + 3) = (42 + 27) ÷ 10 = 69 ÷ 10 = 6,9. Conferência: como a prova (peso maior) puxa a média para baixo, a média deve ficar entre 6 e 9 e próxima de 6,0; 6,9 é coerente ✓; média simples seria (6+9)/2 = 7,5, mas não é a pedida ✓. Resposta: 6,9.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-027",
+      "materia": "raciocinio-logico",
+      "topico": "Média ponderada",
+      "enunciado": "Uma seleção pública é composta por três etapas: prova escrita (peso 2), prova prática (peso 3) e entrevista (peso 5). Um candidato obteve 8,0 na escrita, 7,0 na prática e 6,0 na entrevista. A média final ponderada do candidato foi:",
+      "alternativas": {
+        "A": "6,5",
+        "B": "7,0",
+        "C": "6,7",
+        "D": "6,9",
+        "E": "7,3"
+      },
+      "correta": "C",
+      "comentario": "Média ponderada = (8,0 × 2 + 7,0 × 3 + 6,0 × 5) ÷ (2 + 3 + 5) = (16 + 21 + 30) ÷ 10 = 67 ÷ 10 = 6,7. Conferência: 16 + 21 = 37; 37 + 30 = 67; soma dos pesos = 10; 67 ÷ 10 = 6,7 ✓. A média fica entre 6,0 e 8,0, mais próxima de 6,0 (maior peso), coerente com 6,7 ✓. Resposta: 6,7.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-028",
+      "materia": "raciocinio-logico",
+      "topico": "Equações do 1º grau",
+      "enunciado": "A soma de três números pares consecutivos é 114. O maior desses números é:",
+      "alternativas": {
+        "A": "38",
+        "B": "36",
+        "C": "42",
+        "D": "40",
+        "E": "44"
+      },
+      "correta": "D",
+      "comentario": "Seja o menor número par x. Os três pares consecutivos são x, x + 2 e x + 4. Equação: x + (x + 2) + (x + 4) = 114 → 3x + 6 = 114 → 3x = 108 → x = 36. Os números são 36, 38 e 40; o maior é 40. Conferência: 36 + 38 + 40 = 114 ✓; todos pares e consecutivos (diferença 2) ✓. Resposta: 40.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-029",
+      "materia": "raciocinio-logico",
+      "topico": "Sistemas de equações",
+      "enunciado": "Em uma granja há galinhas e coelhos, totalizando 15 cabeças e 42 pés. O número de coelhos é:",
+      "alternativas": {
+        "A": "4",
+        "B": "5",
+        "C": "7",
+        "D": "8",
+        "E": "6"
+      },
+      "correta": "E",
+      "comentario": "Sejam g = galinhas e c = coelhos. Cabeças: g + c = 15. Pés: 2g + 4c = 42. Da primeira: g = 15 − c. Substituindo: 2(15 − c) + 4c = 42 → 30 − 2c + 4c = 42 → 30 + 2c = 42 → 2c = 12 → c = 6. Conferência: g = 9; pés de galinha: 9 × 2 = 18; pés de coelho: 6 × 4 = 24; total: 18 + 24 = 42 ✓ e cabeças: 9 + 6 = 15 ✓. Resposta: 6 coelhos.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-030",
+      "materia": "raciocinio-logico",
+      "topico": "Equações do 1º grau",
+      "enunciado": "A solução da equação 3(x − 2) + 4 = 2x + 7 é:",
+      "alternativas": {
+        "A": "x = 7",
+        "B": "x = 8",
+        "C": "x = 10",
+        "D": "x = 9",
+        "E": "x = 11"
+      },
+      "correta": "D",
+      "comentario": "Desenvolvendo: 3x − 6 + 4 = 2x + 7 → 3x − 2 = 2x + 7 → 3x − 2x = 7 + 2 → x = 9. Conferência substituindo: 3(9 − 2) + 4 = 3 × 7 + 4 = 21 + 4 = 25; lado direito: 2 × 9 + 7 = 18 + 7 = 25 ✓. Resposta: x = 9.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-031",
+      "materia": "raciocinio-logico",
+      "topico": "Função do 1º grau",
+      "enunciado": "Uma cooperativa de dedetização cobra uma taxa fixa de visita de R$ 5,00 mais R$ 0,50 por quilômetro rodado. A função que modela o custo C(x) para uma corrida de x quilômetros é C(x) = 5 + 0,5x. O custo de uma corrida de 12 km, em reais, é:",
+      "alternativas": {
+        "A": "R$ 6,00",
+        "B": "R$ 11,00",
+        "C": "R$ 10,50",
+        "D": "R$ 12,00",
+        "E": "R$ 9,00"
+      },
+      "correta": "B",
+      "comentario": "Substituindo x = 12 na função: C(12) = 5 + 0,5 × 12 = 5 + 6 = 11. Conferência: 0,50 × 12 = 6,00; taxa fixa 5,00; total 11,00 ✓. Como a questão pede apenas o valor de C(12), a resposta é R$ 11,00. Resposta: R$ 11,00.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-032",
+      "materia": "raciocinio-logico",
+      "topico": "Sequências lógicas",
+      "enunciado": "Observe a sequência numérica: 2, 5, 11, 23, … O próximo termo da sequência é:",
+      "alternativas": {
+        "A": "47",
+        "B": "45",
+        "C": "43",
+        "D": "49",
+        "E": "51"
+      },
+      "correta": "A",
+      "comentario": "Procure a lei de formação: 2 × 2 + 1 = 5; 5 × 2 + 1 = 11; 11 × 2 + 1 = 23. Padrão: multiplicar o termo anterior por 2 e somar 1. Próximo: 23 × 2 + 1 = 46 + 1 = 47. Conferência: diferenças 3, 6, 12, 24 (cada diferença dobra) — 23 + 24 = 47 ✓. Resposta: 47.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-033",
+      "materia": "raciocinio-logico",
+      "topico": "Sequências lógicas",
+      "enunciado": "Na sequência de letras A, C, F, J, O, … a próxima letra é:",
+      "alternativas": {
+        "A": "S",
+        "B": "T",
+        "C": "V",
+        "D": "W",
+        "E": "U"
+      },
+      "correta": "E",
+      "comentario": "Posição de cada letra no alfabeto: A = 1, C = 3, F = 6, J = 10, O = 15. Diferenças entre posições consecutivas: 3 − 1 = 2; 6 − 3 = 3; 10 − 6 = 4; 15 − 10 = 5. Padrão: somar 2, 3, 4, 5, 6… Próxima posição: 15 + 6 = 21 → 21ª letra do alfabeto: A=1 … T=20, U=21 ✓. Conferência: 1, 3, 6, 10, 15, 21 são números triangulares ✓. Resposta: U.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-034",
+      "materia": "raciocinio-logico",
+      "topico": "Sequências lógicas",
+      "enunciado": "Na sequência 1, 1, 2, 3, 5, 8, 13, … (cada termo é a soma dos dois anteriores), o próximo termo é:",
+      "alternativas": {
+        "A": "18",
+        "B": "19",
+        "C": "21",
+        "D": "23",
+        "E": "26"
+      },
+      "correta": "C",
+      "comentario": "Lei de formação (sequência de Fibonacci): cada termo é a soma dos dois imediatamente anteriores. Verificação: 1+1 = 2 ✓; 1+2 = 3 ✓; 2+3 = 5 ✓; 3+5 = 8 ✓; 5+8 = 13 ✓. Próximo termo: 8 + 13 = 21. Conferência: 13 + 21 = 34 (termo seguinte) mantém a regra ✓. Resposta: 21.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-035",
+      "materia": "raciocinio-logico",
+      "topico": "Análise combinatória",
+      "enunciado": "Um restaurante por quilo oferece 3 opções de entrada, 4 opções de prato principal e 2 opções de sobremesa. De quantas maneiras distintas um cliente pode montar uma refeição completa (uma entrada, um prato principal e uma sobremesa)?",
+      "alternativas": {
+        "A": "9",
+        "B": "18",
+        "C": "12",
+        "D": "24",
+        "E": "36"
+      },
+      "correta": "D",
+      "comentario": "Princípio fundamental da contagem: quando uma decisão é composta de etapas sucessivas e independentes, o total de possibilidades é o produto das opções de cada etapa. Cálculo: 3 × 4 × 2 = 24. Conferência por árvore: para cada uma das 3 entradas há 4 pratos (3 × 4 = 12 combinações de entrada+prato), e para cada uma dessas 12 há 2 sobremesas: 12 × 2 = 24 ✓. Resposta: 24.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-036",
+      "materia": "raciocinio-logico",
+      "topico": "Análise combinatória",
+      "enunciado": "Cinco agentes de combate às endemias devem ser dispostos em fila para uma foto oficial. De quantas maneiras distintas eles podem ser ordenados?",
+      "alternativas": {
+        "A": "120",
+        "B": "60",
+        "C": "25",
+        "D": "24",
+        "E": "720"
+      },
+      "correta": "A",
+      "comentario": "Ordenação de todos os elementos distintos: permutação simples de n elementos: P(n) = n!. Para n = 5: 5! = 5 × 4 × 3 × 2 × 1 = 120. Conferência pelo princípio fundamental: 5 opções para a 1ª posição × 4 para a 2ª × 3 para a 3ª × 2 para a 4ª × 1 para a 5ª = 5 × 4 = 20; 20 × 3 = 60; 60 × 2 = 120; 120 × 1 = 120 ✓. Resposta: 120.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-037",
+      "materia": "raciocinio-logico",
+      "topico": "Análise combinatória",
+      "enunciado": "Um supervisor precisa indicar 3 dos 8 agentes de sua equipe para participar de uma capacitação, sem designar funções diferentes entre eles. De quantas maneiras essa escolha pode ser feita?",
+      "alternativas": {
+        "A": "336",
+        "B": "56",
+        "C": "24",
+        "D": "40",
+        "E": "84"
+      },
+      "correta": "B",
+      "comentario": "Escolher p elementos de n, sem importar a ordem, é combinação simples: C(n, p) = n! ÷ [p! × (n − p)!]. Cálculo: C(8, 3) = 8! ÷ (3! × 5!) = (8 × 7 × 6) ÷ (3 × 2 × 1) = 336 ÷ 6 = 56. Conferência: 8 × 7 × 6 = 336; 336 ÷ 6 = 56 ✓. Observação: se a ordem importasse (arranjo), seria 336, mas a questão diz que não há funções distintas ✓. Resposta: 56.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-038",
+      "materia": "raciocinio-logico",
+      "topico": "Probabilidade",
+      "enunciado": "Em uma urna há 5 bolas brancas e 3 bolas pretas, indistinguíveis ao tato. Retirando-se uma bola ao acaso, a probabilidade de ela ser preta é:",
+      "alternativas": {
+        "A": "3/5",
+        "B": "5/8",
+        "C": "1/2",
+        "D": "3/8",
+        "E": "1/3"
+      },
+      "correta": "D",
+      "comentario": "Probabilidade clássica (Laplace): P = casos favoráveis ÷ casos possíveis. Total de bolas: 5 + 3 = 8; favoráveis (pretas): 3. P = 3/8. Conferência: 3/8 = 0,375 = 37,5%, coerente com menos da metade das bolas ser preta ✓; P(branca) = 5/8 e 3/8 + 5/8 = 8/8 = 1 ✓ (eventos complementares esgotam o espaço amostral). Resposta: 3/8.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "rl-039",
+      "materia": "raciocinio-logico",
+      "topico": "Diagramas lógicos",
+      "enunciado": "Considere as premissas: I. Todo Agente de Combate às Endemias é servidor público. II. Nenhum servidor público recebe remuneração inferior ao salário mínimo. A conclusão necessariamente verdadeira a partir dessas premissas é:",
+      "alternativas": {
+        "A": "Algum servidor público é Agente de Combate às Endemias e ganha menos que o salário mínimo",
+        "B": "Todo servidor público é Agente de Combate às Endemias",
+        "C": "Nenhum Agente de Combate às Endemias recebe remuneração inferior ao salário mínimo",
+        "D": "Algum Agente de Combate às Endemias não é servidor público",
+        "E": "Nenhum Agente de Combate às Endemias é servidor público"
+      },
+      "correta": "C",
+      "comentario": "Raciocínio com diagramas: o conjunto dos ACEs está contido no dos servidores públicos (premissa I); o conjunto dos que ganham menos que o salário mínimo é disjunto do conjunto dos servidores públicos (premissa II). Portanto, o conjunto dos ACEs também é disjunto do conjunto dos que ganham menos que o salário mínimo: nenhum ACE recebe menos que o mínimo ✓. Verificação das demais: A contradiz a premissa II; B inverte a inclusão; D contradiz a premissa I; E contradiz a premissa I. Resposta: C.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "rl-040",
+      "materia": "raciocinio-logico",
+      "topico": "Verdades e mentiras",
+      "enunciado": "Três servidores concursados — Pedro, Rita e Sônia — fizeram uma capacitação. Apenas um deles não foi aprovado, e sabe-se que exatamente um mentiu ao falar sobre o resultado. Pedro disse: \"Eu fui aprovado.\" Rita disse: \"Eu não fui aprovada.\" Sônia disse: \"O Pedro foi aprovado.\" Quem NÃO foi aprovado?",
+      "alternativas": {
+        "A": "Pedro",
+        "B": "Rita",
+        "C": "Sônia",
+        "D": "Pedro e Rita",
+        "E": "Não é possível determinar"
+      },
+      "correta": "C",
+      "comentario": "Regra: apenas um não foi aprovado e exatamente um dos três mentiu. Hipótese 1 — Pedro não aprovado: a fala de Pedro (\"Eu fui aprovado\") seria falsa → Pedro mente; Rita aprovada diria \"Eu não fui aprovada\", que é FALSA → Rita também mentiria. Duas mentiras, contra a regra. Hipótese 2 — Rita não aprovada: Pedro aprovado diria a verdade ✓; Rita diria \"Eu não fui aprovada\", verdade ✓; Sônia aprovada diria \"O Pedro foi aprovado\", verdade ✓. Nenhuma mentira, contra a regra (exigia-se exatamente uma). Hipótese 3 — Sônia não aprovada: Pedro aprovado → \"Eu fui aprovado\" verdade ✓; Rita aprovada → \"Eu não fui aprovada\" é FALSA → Rita mente; Sônia não aprovada, mas sua fala (\"O Pedro foi aprovado\") refere-se a Pedro e é verdade ✓. Apenas Rita mentiu, exatamente uma mentira ✓. Conferência: todas as falas foram testadas nas três hipóteses, e só a hipótese 3 satisfaz a condição de exatamente um mentiroso. Resposta: Sônia.",
+      "dificuldade": "dificil"
+    }
+  ]
+}

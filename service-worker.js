@@ -1,5 +1,5 @@
 /* Service Worker — app funciona offline após a primeira abertura */
-const CACHE = 'ace-pvh-v6';
+const CACHE = 'ace-pvh-v7';
 const SHELL = [
   './',
   './index.html',

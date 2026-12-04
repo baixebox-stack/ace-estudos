@@ -1,0 +1,904 @@
+{
+  "flashcards": [
+    {
+      "materia": "especificos",
+      "frente": "O que significa universalidade no SUS?",
+      "verso": "Acesso à saúde por todas as pessoas, sem exigir contribuição ou comprovação de renda, como direito de todos.",
+      "id": "fc-001"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que significa integralidade no SUS?",
+      "verso": "Atenção contínua e completa: prevenção, promoção, tratamento e reabilitação em todos os níveis de complexidade, sem fragmentar a pessoa.",
+      "id": "fc-002"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que significa equidade no SUS?",
+      "verso": "Tratar desigualmente os desiguais: priorizar quem mais precisa, reduzindo desigualdades no acesso e na assistência.",
+      "id": "fc-003"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Quais são as diretrizes do SUS previstas na Constituição?",
+      "verso": "Descentralização com direção única em cada esfera, atendimento integral com prioridade para a prevenção, e participação da comunidade.",
+      "id": "fc-004"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que significa descentralização no SUS?",
+      "verso": "Gestão compartilhada entre União, estados e municípios, com direção única em cada esfera e ênfase no nível municipal.",
+      "id": "fc-005"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que regula a Lei 8.080/90?",
+      "verso": "Condições para a promoção, proteção e recuperação da saúde, a organização e o funcionamento dos serviços e ações de saúde, integrando o SUS.",
+      "id": "fc-006"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que regula a Lei 8.142/90?",
+      "verso": "A participação da comunidade na gestão do SUS (conselhos e conferências) e as transferências intergovernamentais de recursos da saúde.",
+      "id": "fc-007"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é a PNAB, Portaria 2.436/2017?",
+      "verso": "Política Nacional de Atenção Básica: organiza a APS no SUS, com estratégias como Saúde da Família, sob gestão municipal.",
+      "id": "fc-008"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é vigilância epidemiológica?",
+      "verso": "Conjunto de ações para conhecer, detectar e prevenir mudanças nos fatores determinantes da saúde individual ou coletiva, visando a prevenção de doenças e agravos.",
+      "id": "fc-009"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é notificação compulsória?",
+      "verso": "Comunicação obrigatória às autoridades sanitárias, por profissionais e serviços de saúde, de doenças e agravos incluídos na lista nacional de notificação.",
+      "id": "fc-010"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é o SINAN?",
+      "verso": "Sistema de Informação de Agravos de Notificação: registra e processa dados das notificações compulsórias, alimentando a vigilância epidemiológica.",
+      "id": "fc-011"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Quem deve notificar uma doença de notificação compulsória?",
+      "verso": "Qualquer profissional de saúde, no exercício da profissão, ao identificar caso suspeito ou confirmado, ainda que a confirmação dependa de exames.",
+      "id": "fc-012"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual a diferença entre ACE e ACS segundo a Lei 11.350/2006?",
+      "verso": "O ACE atua no controle de doenças e agravos e no combate a vetores; o ACS atua na prevenção e promoção nas famílias, pela Estratégia Saúde da Família.",
+      "id": "fc-013"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Cite atribuições típicas do Agente de Combate às Endemias.",
+      "verso": "Visitas domiciliares, identificação de focos de vetores, aplicação de medidas de controle, orientação à população e notificação de casos suspeitos.",
+      "id": "fc-014"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que o ACE faz em uma visita domiciliar de controle da dengue?",
+      "verso": "Inspeciona o imóvel, elimina ou trata criadouros, orienta moradores sobre água parada e registra as atividades.",
+      "id": "fc-015"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é endemia?",
+      "verso": "Ocorrência habitual e constante de uma doença em determinada região, com números dentro do esperado para aquele local e período.",
+      "id": "fc-016"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é epidemia?",
+      "verso": "Aumento do número de casos de uma doença acima do esperado em determinada região e período, ultrapassando o habitual.",
+      "id": "fc-017"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é pandemia?",
+      "verso": "Epidemia de grandes proporções, espalhada por vários países ou continentes, com transmissão sustentada entre populações.",
+      "id": "fc-018"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é zoonose?",
+      "verso": "Doença transmitida naturalmente entre animais e seres humanos, como raiva, leptospirose e leishmaniose.",
+      "id": "fc-019"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é vetor?",
+      "verso": "Organismo que transmite um agente infeccioso de um hospedeiro a outro, como o mosquito Aedes aegypti na dengue.",
+      "id": "fc-020"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é reservatório?",
+      "verso": "Ser vivo ou ambiente onde o agente infeccioso vive, se multiplica e do qual passa a outros hospedeiros, como o cão na raiva urbana.",
+      "id": "fc-021"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é incidência?",
+      "verso": "Número de casos NOVOS de uma doença em determinado período e população; mede o risco de adquirir a doença.",
+      "id": "fc-022"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é prevalência?",
+      "verso": "Número TOTAL de casos (novos e antigos) existentes em uma população em dado momento; mede a carga da doença.",
+      "id": "fc-023"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é controle vetorial químico?",
+      "verso": "Uso de produtos químicos, como larvicidas e inseticidas, para eliminar ou reduzir vetores, geralmente como complemento de outras medidas.",
+      "id": "fc-024"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é controle vetorial mecânico?",
+      "verso": "Eliminação física de criadouros e de vetores adultos, como tampar caixas-d'água, furar pneus e remover recipientes com água parada.",
+      "id": "fc-025"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o principal vetor da raiva urbana no Brasil?",
+      "verso": "O cachorro (cão), reservatório mais comum. Gatos também transmitem; no ciclo silvestre, morcegos e outros mamíferos.",
+      "id": "fc-026"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como a raiva é transmitida?",
+      "verso": "Pelo vírus da raiva, inoculado principalmente pela saliva de animal infectado em mordidas, arranhaduras ou lambeduras em pele lesada ou mucosa.",
+      "id": "fc-027"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se controla a raiva humana e animal?",
+      "verso": "Vacinação de cães e gatos, vacinação pós-exposição de pessoas agredidas, observação de animais e controle de morcegos.",
+      "id": "fc-028"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o agente e o vetor da esquistossomose?",
+      "verso": "Agente: verme Schistosoma mansoni. Vetor/hospedeiro intermediário: caramujo do gênero Biomphalaria, em ralos, valas e água doce parada.",
+      "id": "fc-029"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se transmite a esquistossomose?",
+      "verso": "Penetração da larva cercária na pele durante contato com água doce contaminada por caramujos infestados.",
+      "id": "fc-030"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se controla a esquistossomose?",
+      "verso": "Saneamento básico, tratamento dos doentes, controle do caramujo e educação da comunidade sobre não entrar em águas suspeitas.",
+      "id": "fc-031"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o vetor da doença de Chagas e seu agente?",
+      "verso": "Vetor: barbeiro (triatomíneo), como o Triatoma infestans. Agente: protozoário Trypanosoma cruzi.",
+      "id": "fc-032"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se transmite a doença de Chagas?",
+      "verso": "Fezes do barbeiro depositadas na pele após a picada, seguidas de inoculação ao coçar; também por alimentos contaminados, transfusão e via congênita.",
+      "id": "fc-033"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se controla a doença de Chagas?",
+      "verso": "Melhoria habitacional, borrifação de inseticidas contra o barbeiro, vigilância entomológica e triagem de sangue para transfusões.",
+      "id": "fc-034"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o vetor da dengue, chikungunya e zika?",
+      "verso": "Aedes aegypti (principal no Brasil) e, em menor proporção, Aedes albopictus.",
+      "id": "fc-035"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se transmite a dengue?",
+      "verso": "Pela picada do mosquito fêmea infectado, principalmente Aedes aegypti, que se contamina ao picar pessoa com o vírus.",
+      "id": "fc-036"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Quais os principais sinais de alerta da dengue grave?",
+      "verso": "Dor abdominal intensa, vômitos persistentes, sangramentos, tontura, cansaço extremo e queda de plaquetas; exige avaliação imediata.",
+      "id": "fc-037"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se controla a dengue?",
+      "verso": "Eliminação de criadouros de água parada, controle de focos, larvicidas e inseticidas quando indicado, e mobilização da comunidade.",
+      "id": "fc-038"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o agente e o vetor da febre amarela silvestre?",
+      "verso": "Agente: vírus da febre amarela (Flavivirus). Vetor silvestre: mosquitos Haemagogus e Sabethes; o macaco é hospedeiro, não transmite ao humano diretamente.",
+      "id": "fc-039"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como a febre amarela se transmite?",
+      "verso": "Pela picada de mosquitos infectados; no ciclo urbano, o Aedes aegypti pode transmitir entre humanos.",
+      "id": "fc-040"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o vetor da febre maculosa e seu agente?",
+      "verso": "Vetor: carrapato-estrela (Amblyomma cajennense e correlatos). Agente: bactéria do gênero Rickettsia.",
+      "id": "fc-041"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se transmite a febre maculosa?",
+      "verso": "Pela picada de carrapatos infectados; quanto mais tempo o carrapato fica fixado, maior o risco de transmissão.",
+      "id": "fc-042"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se controla a febre maculosa?",
+      "verso": "Evitar áreas infestadas por carrapatos, usar roupas adequadas e repelentes, remover carrapatos corretamente e tratar precocemente os doentes.",
+      "id": "fc-043"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o agente e a transmissão da influenza?",
+      "verso": "Agente: vírus Influenza (A, B e C). Transmissão: gotículas respiratórias e contato com superfícies contaminadas.",
+      "id": "fc-044"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o agente e o vetor da chikungunya?",
+      "verso": "Agente: vírus Chikungunya (Alphavirus). Vetor: mosquitos do gênero Aedes, principalmente Aedes aegypti.",
+      "id": "fc-045"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual a marca da chikungunya nas provas?",
+      "verso": "Dor articular intensa e persistente (artralgia), além de febre alta e manchas na pele, em geral após picada do Aedes.",
+      "id": "fc-046"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o agente e o vetor da zika?",
+      "verso": "Agente: vírus Zika (Flavivirus). Vetor: mosquitos Aedes, sobretudo Aedes aegypti.",
+      "id": "fc-047"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual complicação importante a zika pode causar?",
+      "verso": "Microcefalia em bebês cujas mães foram infectadas na gestação; também a síndrome de Guillain-Barré.",
+      "id": "fc-048"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o agente e a fonte da leptospirose?",
+      "verso": "Agente: bactéria do gênero Leptospira. Fonte principal: urina de rato (e de outros roedores e animais).",
+      "id": "fc-049"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se transmite a leptospirose?",
+      "verso": "Contato da pele lesada ou mucosas com água ou solo contaminados por urina de animais infectados, comum em enchentes.",
+      "id": "fc-050"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se controla a leptospirose?",
+      "verso": "Controle de roedores, saneamento e drenagem, proteção em limpeza pós-enchente (botas e luvas) e tratamento precoce.",
+      "id": "fc-051"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o vetor da leishmaniose?",
+      "verso": "Mosquito palha (flebotomíneo), dos gêneros Lutzomyia e Phlebotomus; no Brasil, Lutzomyia.",
+      "id": "fc-052"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Quais as duas formas de leishmaniose mais cobradas?",
+      "verso": "Tegumentar (feridas/úlceras de pele e mucosas) e visceral (afeta órgãos internos, como baço e fígado; conhecida como calazar).",
+      "id": "fc-053"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o principal reservatório da leishmaniose visceral no Brasil?",
+      "verso": "O cão, por isso o controle inclui vigilância e manejo dos cães em áreas endêmicas.",
+      "id": "fc-054"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o agente da malária?",
+      "verso": "Protozoários do gênero Plasmodium (P. vivax mais comum no Brasil; P. falciparum mais grave).",
+      "id": "fc-055"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o vetor da malária no Brasil?",
+      "verso": "Fêmea do mosquito Anopheles (presunto-anofelino), comum em regiões de mata e garimpos, como a Amazônia.",
+      "id": "fc-056"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se transmite a malária?",
+      "verso": "Pela picada da fêmea de Anopheles infectada; também por transfusão, compartilhamento de seringas e verticalmente.",
+      "id": "fc-057"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Como se controla a malária?",
+      "verso": "Tratamento precoce dos doentes, controle do vetor (mosquiteiros, borrifação), diagnóstico rápido e vigilância em áreas endêmicas.",
+      "id": "fc-058"
+    },
+    {
+      "materia": "especificos",
+      "frente": "Qual o agente e a transmissão da COVID-19?",
+      "verso": "Agente: vírus SARS-CoV-2, um coronavírus. Transmissão: principalmente por gotículas e aerossóis respiratórios.",
+      "id": "fc-059"
+    },
+    {
+      "materia": "especificos",
+      "frente": "O que é caso suspeito em vigilância epidemiológica?",
+      "verso": "Pessoa com sinais e sintomas compatíveis com uma doença, em investigação, antes da confirmação laboratorial ou clínica.",
+      "id": "fc-060"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que a sigla LIMPE representa?",
+      "verso": "Os princípios da Administração Pública: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (art. 37 da CF).",
+      "id": "fc-061"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que o princípio da legalidade exige do administrador?",
+      "verso": "Que ele só faça o que a lei autoriza ou determina; o particular pode fazer tudo que a lei não proíbe.",
+      "id": "fc-062"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que o princípio da impessoalidade exige?",
+      "verso": "Atuação sem favorecimentos pessoais: a Administração visa ao interesse público, não a pessoas, e o ato é imputável ao órgão, não ao agente.",
+      "id": "fc-063"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que o princípio da moralidade exige?",
+      "verso": "Atuação ética, honesta e de boa-fé; o ato pode ser legal, mas imoral, e ser anulado.",
+      "id": "fc-064"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que o princípio da publicidade exige?",
+      "verso": "Divulgação oficial dos atos administrativos, salvo sigilo legalmente justificado; possibilita controle social e transparência.",
+      "id": "fc-065"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que o princípio da eficiência exige?",
+      "verso": "Busca de resultados com menor custo, qualidade, rapidez e economicidade; exige boa gestão e avaliação de desempenho.",
+      "id": "fc-066"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que o art. 37 da Constituição disciplina?",
+      "verso": "A Administração Pública direta e indireta de todos os Poderes e esferas: princípios, investidura, concurso, remuneração, acumulação e outros regimes.",
+      "id": "fc-067"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Como se dá a investidura em cargo público efetivo, pelo art. 37 da CF?",
+      "verso": "Mediante concurso público de provas ou de provas e títulos, conforme a natureza e a complexidade do cargo, na forma da lei.",
+      "id": "fc-068"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Qual o prazo máximo de validade de um concurso público?",
+      "verso": "Até 2 anos, prorrogável uma vez por igual período; a nomeação de aprovados respeita a ordem de classificação.",
+      "id": "fc-069"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Quando é possível acumular cargos públicos?",
+      "verso": "Em hipóteses previstas na Constituição, como dois cargos de professor ou um cargo de professor com outro técnico ou científico, com compatibilidade de horários.",
+      "id": "fc-070"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que o art. 29 da Constituição trata?",
+      "verso": "Da organização dos Municípios: Lei Orgânica, competências locais e a composição e eleição de Prefeitos, Vice-Prefeitos e Vereadores.",
+      "id": "fc-071"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Qual a competência legislativa própria dos Municípios, conforme o art. 30 da CF?",
+      "verso": "Legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber.",
+      "id": "fc-072"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que a Lei de Acesso à Informação (Lei 12.527/2011) assegura?",
+      "verso": "O direito de qualquer pessoa obter informações públicas dos órgãos e entidades públicas, mediante solicitação ou por divulgação ativa.",
+      "id": "fc-073"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é transparência ativa, na Lei de Acesso à Informação?",
+      "verso": "Divulgação de informações de interesse coletivo ou geral pelos órgãos públicos, independentemente de requerimento.",
+      "id": "fc-074"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é transparência passiva, na Lei de Acesso à Informação?",
+      "verso": "Fornecimento de informações mediante requerimento do interessado, no prazo legal, assegurado o sigilo quando previsto em lei.",
+      "id": "fc-075"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Qual o prazo para resposta ao pedido de acesso à informação?",
+      "verso": "Até 20 dias, prorrogáveis por mais 10 dias mediante justificativa expressa.",
+      "id": "fc-076"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que são informações reservadas, secretas e ultrassecretas?",
+      "verso": "Graus de sigilo previstos na LAI para informações indispensáveis à segurança da sociedade e do Estado, com prazos máximos de 5, 15 e 25 anos.",
+      "id": "fc-077"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que a Lei 14.133/2021 disciplina?",
+      "verso": "Licitações e contratos das Administrações diretas, autárquicas e fundacionais da União, Estados, DF e Municípios, substituindo a Lei 8.666/93.",
+      "id": "fc-078"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Quais as modalidades de licitação previstas na Lei 14.133/2021?",
+      "verso": "Pregão, concorrência, concurso, leilão e diálogo competitivo.",
+      "id": "fc-079"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é pregão e quando se aplica?",
+      "verso": "Modalidade para aquisição de bens e serviços comuns, de qualquer valor, com disputa em lances; existe na forma presencial e eletrônica.",
+      "id": "fc-080"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Qual a principal vantagem do pregão eletrônico?",
+      "verso": "Dispensa presencial, ampla concorrência, agilidade, redução de custos e maior transparência, com lances em ambiente virtual.",
+      "id": "fc-081"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é dispensa de licitação?",
+      "verso": "Situação em que a lei autoriza contratar sem licitação, apesar de esta ser possível, em hipóteses taxativas (emergência, valor, etc.).",
+      "id": "fc-082"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é inexigibilidade de licitação?",
+      "verso": "Situação em que a licitação é inviável por inviabilidade de competição, como fornecedor único ou profissional de notória especialização.",
+      "id": "fc-083"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é licitação e qual seu objetivo?",
+      "verso": "Procedimento administrativo para selecionar a proposta mais vantajosa, assegurando igualdade entre interessados e controle do gasto público.",
+      "id": "fc-084"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Qual princípio rege o processo licitatório quanto a interessados?",
+      "verso": "Princípio da isonomia: igualdade de condições para todos os que desejam contratar com a Administração.",
+      "id": "fc-085"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que a Constituição garante sobre o direito de petição?",
+      "verso": "Direito de peticionar aos Poderes Públicos em defesa de direito ou contra ilegalidade ou abuso de poder, independentemente de taxas.",
+      "id": "fc-086"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que dispõe a Constituição sobre mandado de segurança?",
+      "verso": "Protege direito líquido e certo não amparado por habeas corpus ou habeas data, contra ilegalidade ou abuso de poder.",
+      "id": "fc-087"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Qual a garantia constitucional contra discriminação?",
+      "verso": "A igualdade perante a lei (art. 5º), vedando distinções de qualquer natureza, e a prática do racismo como crime inafiançável e imprescritível.",
+      "id": "fc-088"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que caracteriza improbidade administrativa?",
+      "verso": "Atos de agentes públicos que importam enriquecimento ilícito, prejuízo ao erário ou violação de princípios, sujeitos a sanções previstas em lei.",
+      "id": "fc-089"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é ato administrativo e quais seus atributos?",
+      "verso": "Manifestação unilateral de vontade da Administração que produz efeitos jurídicos; atributos: presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade.",
+      "id": "fc-090"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é poder de polícia?",
+      "verso": "Prerrogativa da Administração para restringir ou condicionar direitos e atividades particulares em prol do interesse público e da ordem.",
+      "id": "fc-091"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Diferencie Administração direta e indireta.",
+      "verso": "Direta: órgãos dos Poderes. Indireta: autarquias, fundações, empresas públicas e sociedades de economia mista criadas para atividades específicas.",
+      "id": "fc-092"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é controle interno e controle externo?",
+      "verso": "Interno: fiscalização feita pelo próprio órgão ou Poder. Externo: fiscalização feita por outro Poder ou por tribunais de contas.",
+      "id": "fc-093"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "Qual a função dos Tribunais de Contas?",
+      "verso": "Fiscalizar a aplicação dos recursos públicos, julgar contas de administradores e apreciar legalidade de atos, como apoio ao controle externo.",
+      "id": "fc-094"
+    },
+    {
+      "materia": "legislacao",
+      "frente": "O que é regime jurídico dos servidores e a quem se aplica?",
+      "verso": "Conjunto de normas que regem o servidor público; em regra, regime estatutário para cargos efetivos, com estágio probatório e estabilidade.",
+      "id": "fc-095"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Quando o verbo haver impessoal não vai para o plural?",
+      "verso": "Quando significa existir ou acontecer: usa-se sempre no singular, como em \"Havia muitas pessoas\".",
+      "id": "fc-096"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Como concorda o verbo com sujeito composto antes do verbo?",
+      "verso": "No plural: \"Maria e João viajaram\". Se o sujeito composto vem depois, o verbo pode concordar com o termo mais próximo (atrativa) ou ir ao plural.",
+      "id": "fc-097"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Como concorda o verbo com núcleos ligados por ou?",
+      "verso": "Se o ou indicar exclusão, verbo no singular; se indicar adição ou todo o conjunto, plural.",
+      "id": "fc-098"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Como usar o verbo fazer indicando tempo transcorrido?",
+      "verso": "Fica no singular: \"Faz dois anos\"; o verbo não concorda com a medida de tempo.",
+      "id": "fc-099"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Qual a regra de concordância com a maioria de, parte de?",
+      "verso": "Pode concordar com o núcleo (maio ria) ou com o termo seguinte (atrativa): \"A maioria dos alunos chegou/chegaram\".",
+      "id": "fc-100"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Como se faz a concordância nominal com adjetivo entre dois substantivos?",
+      "verso": "Adjetivo após os substantivos concorda com o mais próximo ou vai ao plural (masculino prevalece se gêneros diferentes).",
+      "id": "fc-101"
+    },
+    {
+      "materia": "portugues",
+      "frente": "O adjetivo meio varia?",
+      "verso": "Como advérbio (\"meio triste\") não varia; como adjetivo (\"meia hora\") varia normalmente.",
+      "id": "fc-102"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Qual a regra básica do uso da crase?",
+      "verso": "Usa-se crase quando há a preposição a exigida pelo termo regente e a artigo definido a(s) do termo regido: \"à ideia\".",
+      "id": "fc-103"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Há crase antes de palavra masculina?",
+      "verso": "Em geral não, salvo em locuções com palavra feminina oculta, como \"à moda de\".",
+      "id": "fc-104"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Há crase antes de pronome pessoal ou demonstrativo?",
+      "verso": "Não: \"a ela\", \"a essa\", \"a minha\" permanecem sem crase; crase só com artigo a.",
+      "id": "fc-105"
+    },
+    {
+      "materia": "portugues",
+      "frente": "O que é regência verbal?",
+      "verso": "Relação entre o verbo e seu complemento quanto à preposição exigida ou não; ex.: aspirar a (pretender), assistir a (ver), visar a (pretender).",
+      "id": "fc-106"
+    },
+    {
+      "materia": "portugues",
+      "frente": "O que é regência nominal?",
+      "verso": "Relação entre o nome (substantivo, adjetivo, advérbio) e seu complemento com preposição; ex.: acesso a, fiel a, apto a/para.",
+      "id": "fc-107"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Diferencie onde e aonde.",
+      "verso": "Onde: em que lugar (sem movimento). Aonde: para que lugar, com verbos de movimento, como ir, chegar (chegar a).",
+      "id": "fc-108"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Diferencie mas e mais.",
+      "verso": "Mas: conjunção adversativa (porém). Mais: advérbio ou pronome de quantidade (oposto de menos/menos).",
+      "id": "fc-109"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Diferencie mal e mau.",
+      "verso": "Mal: advérbio (oposto de bem) ou substantivo (o mal). Mau: adjetivo (oposto de bom).",
+      "id": "fc-110"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Diferencie há, a e ao.",
+      "verso": "Há: do verbo haver, tempo passado (\"há dois dias\"). A: tempo futuro ou distância (\"daqui a dois dias\", \"a 10 km\").",
+      "id": "fc-111"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Diferencie seção, sessão e cessão.",
+      "verso": "Seção: divisão/corte (seção eleitoral). Sessão: reunião/evento (sessão da Câmara). Cessão: ato de ceder.",
+      "id": "fc-112"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Diferencie porque, por que, por quê e porquê.",
+      "verso": "Porque: causa/explicação. Por que: início ou meio de pergunta, ou quando equivale a pelo qual. Por quê: fim de frase interrogativa. Porquê: substantivo (o porquê).",
+      "id": "fc-113"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Qual a diferença entre vírgula e ponto e vírgula na oração?",
+      "verso": "A vírgula isola termos e orações; o ponto e vírgula separa orações longas ou de sentido distinto dentro do mesmo período.",
+      "id": "fc-114"
+    },
+    {
+      "materia": "portugues",
+      "frente": "O que é oração coordenada sindética adversativa?",
+      "verso": "Oração ligada à anterior por conjunção adversativa (mas, porém, contudo, todavia, entretanto), indicando oposição.",
+      "id": "fc-115"
+    },
+    {
+      "materia": "portugues",
+      "frente": "O que caracteriza uma oração subordinada adverbial causal?",
+      "verso": "Exprime circunstância de causa, introduzida por porque, como, já que, visto que, uma vez que.",
+      "id": "fc-116"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Qual a voz passiva e como identificá-la?",
+      "verso": "Na passiva, o sujeito sofre a ação; pode ser analítica (ser + particípio) ou sintética (verbo + -se).",
+      "id": "fc-117"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Como funciona o verbo pronominal importar-se?",
+      "verso": "Importar-se significa ligar importância a algo e rege a preposição com: \"Não me importo com isso\".",
+      "id": "fc-118"
+    },
+    {
+      "materia": "portugues",
+      "frente": "Em interpretação de texto, o que é ideia principal?",
+      "verso": "É a informação central que o autor desenvolve; as demais são ideias secundárias que explicam ou exemplificam a principal.",
+      "id": "fc-119"
+    },
+    {
+      "materia": "portugues",
+      "frente": "O que é inferência em interpretação de texto?",
+      "verso": "Conclusão que se tira do texto sem estar escrita explicitamente, a partir de pistas e do contexto.",
+      "id": "fc-120"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Qual é a tabela-verdade da conjunção E?",
+      "verso": "Só é verdadeira quando as duas proposições são verdadeiras; em qualquer outro caso, é falsa.",
+      "id": "fc-121"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Qual é a tabela-verdade da disjunção OU?",
+      "verso": "É falsa apenas quando as duas proposições são falsas; basta uma verdadeira para a disjunção ser verdadeira.",
+      "id": "fc-122"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Como negar a proposição \"A e B\"?",
+      "verso": "Nega-se com \"não A ou não B\": ex. \"Não choveu ou não saí\".",
+      "id": "fc-123"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Como negar a proposição \"A ou B\"?",
+      "verso": "Nega-se com \"não A e não B\": ex. \"Não estudei e não passei\".",
+      "id": "fc-124"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "O que é o OU exclusivo (ou...ou)?",
+      "verso": "Só é verdadeiro quando apenas uma das proposições é verdadeira; se ambas são verdadeiras ou falsas, é falso.",
+      "id": "fc-125"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "O que é a condicional Se A, então B?",
+      "verso": "Só é falsa quando A é verdadeira e B é falsa; nas demais combinações, é verdadeira.",
+      "id": "fc-126"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Como se nega a condicional Se A, então B?",
+      "verso": "Mantém A e nega B: \"A e não B\" (ex.: \"Choveu e não levei guarda-chuva\").",
+      "id": "fc-127"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Como se nega a bicondicional A se e somente se B?",
+      "verso": "Nega-se com o OU exclusivo: \"ou A ou B\" (exatamente uma verdadeira).",
+      "id": "fc-128"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "O que é regra de três simples?",
+      "verso": "Método para encontrar valor desconhecido quando duas grandezas variam proporcionalmente; multiplica-se cruzado se diretamente proporcionais.",
+      "id": "fc-129"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Como resolver regra de três composta?",
+      "verso": "Relaciona-se o valor procurado com cada grandeza, direta ou inversamente proporcional, e monta-se a proporção correspondente.",
+      "id": "fc-130"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Como calcular porcentagem de um número?",
+      "verso": "Multiplica-se o número pelo valor da porcentagem dividido por 100; \"20% de 150\" = 150 × 20/100 = 30.",
+      "id": "fc-131"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Como calcular aumentos e descontos sucessivos de 10%?",
+      "verso": "Multiplica-se pelos fatores: aumento 10% = ×1,1; desconto 10% = ×0,9; dois aumentos de 10% = ×1,21, não 20%.",
+      "id": "fc-132"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "O que é MDC e para que serve?",
+      "verso": "Máximo divisor comum: maior número que divide dois ou mais números; útil para dividir grupos em partes iguais.",
+      "id": "fc-133"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "O que é MMC e para que serve?",
+      "verso": "Mínimo múltiplo comum: menor número múltiplo dos valores dados; útil para encontros e ciclos, como semáforos e plantões.",
+      "id": "fc-134"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "frente": "Como resolver problemas com conjuntos (Venn)?",
+      "verso": "Desenha-se o diagrama e calcula-se o total somando as partes, subtraindo as interseções e somando de volta quando necessário.",
+      "id": "fc-135"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Onde fica Porto Velho e qual seu gentílico?",
+      "verso": "Porto Velho é a capital de Rondônia, na região Norte do Brasil, às margens do rio Madeira; quem nasce lá é portovelhense.",
+      "id": "fc-136"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Qual a origem histórica de Porto Velho?",
+      "verso": "Nasceu como acampamento ligado à construção da Estrada de Ferro Madeira-Mamoré, no início do século XX.",
+      "id": "fc-137"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "O que foi a Estrada de Ferro Madeira-Mamoré?",
+      "verso": "Ferrovia construída entre Porto Velho e Guajará-Mirim para escoar borracha da Amazônia, em condições duríssimas de trabalho.",
+      "id": "fc-138"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Quais são os principais rios de Rondônia?",
+      "verso": "Rio Madeira e rio Jamari, além de afluentes importantes como Machado e Ji-Paraná; o Madeira deságua no Amazonas.",
+      "id": "fc-139"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Quando Rondônia se tornou estado?",
+      "verso": "Rondônia foi elevada de Território Federal a Estado em 1981, com a instalação em 1982.",
+      "id": "fc-140"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Quais as duas grandes usinas hidrelétricas do rio Madeira?",
+      "verso": "Jirau e Santo Antônio, em Rondônia, entre as maiores do país em potência instalada.",
+      "id": "fc-141"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Qual a principal rodovia de Rondônia e sua importância?",
+      "verso": "A BR-364, eixo de ligação com Mato Grosso e Acre, fundamental para o escoamento da produção agropecuária.",
+      "id": "fc-142"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Qual o clima predominante em Porto Velho?",
+      "verso": "Equatorial, quente e úmido, com estação chuvosa (verão) bem definida e período seco no inverno.",
+      "id": "fc-143"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Quais as bases da economia de Rondônia?",
+      "verso": "Agropecuária (soja, milho, carne e leite), energia hidrelétrica, mineração (estanho) e comércio.",
+      "id": "fc-144"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Quem administra Porto Velho e Rondônia?",
+      "verso": "Porto Velho tem um Prefeito e a Câmara Municipal; Rondônia tem um Governador e a Assembleia Legislativa.",
+      "id": "fc-145"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Qual bacia hidrográfica banha Porto Velho?",
+      "verso": "A Bacia Amazônica, sendo o rio Madeira seu principal afluente pela margem direita.",
+      "id": "fc-146"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Qual a vegetação predominante em Rondônia?",
+      "verso": "Floresta amazônica, com áreas de transição e cerrado; enfrenta pressão do desmatamento.",
+      "id": "fc-147"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Qual a posição de Rondônia no ranking populacional do Norte?",
+      "verso": "É o terceiro estado mais populoso da região Norte, atrás do Pará e do Amazonas.",
+      "id": "fc-148"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "Quais são os símbolos oficiais de Rondônia?",
+      "verso": "Bandeira e hino próprios; a bandeira traz as cores branco e verde, com estrela representando o estado.",
+      "id": "fc-149"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "frente": "O que é a Zona Franca e como se relaciona com a região Norte?",
+      "verso": "A Zona Franca de Manaus é a principal referência regional de desenvolvimento industrial subsidiado no Norte, influenciando o eixo Amazônico.",
+      "id": "fc-150"
+    }
+  ]
+}

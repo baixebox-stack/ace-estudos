@@ -1,0 +1,964 @@
+{
+  "questoes": [
+    {
+      "id": "esp-001",
+      "materia": "especificos",
+      "topico": "SUS – Lei 8.080/90",
+      "enunciado": "De acordo com a Lei nº 8.080/1990, a saúde é direito fundamental do ser humano, devendo o Estado prover as condições indispensáveis ao seu pleno exercício. Sobre o dever do Estado, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "O dever do Estado de garantir a saúde exclui a responsabilidade das pessoas, da família, das empresas e da sociedade.",
+        "B": "O dever do Estado consiste na formulação e execução de políticas econômicas e sociais que visem à redução de riscos de doenças e de outros agravos e no estabelecimento de condições que assegurem acesso universal e igualitário às ações e aos serviços para sua promoção, proteção e recuperação.",
+        "C": "A saúde é dever exclusivo da União, cabendo aos Estados e Municípios apenas o financiamento complementar.",
+        "D": "O dever do Estado se limita à assistência curativa, não abrangendo a promoção e a proteção da saúde.",
+        "E": "A iniciativa privada deve prover, com exclusividade, os serviços de saúde, competindo ao Estado apenas a regulação."
+      },
+      "correta": "B",
+      "comentario": "Art. 2º da Lei 8.080/90: a saúde é direito fundamental do ser humano e dever do Estado (caput); o §1º define o dever do Estado como formulação e execução de políticas econômicas e sociais voltadas à redução de riscos de doenças e de outros agravos e ao estabelecimento de condições que assegurem acesso universal e igualitário às ações e serviços para promoção, proteção e recuperação; o §2º ressalta que o dever do Estado NÃO exclui o das pessoas, da família, das empresas e da sociedade.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-002",
+      "materia": "especificos",
+      "topico": "SUS – Lei 8.080/90",
+      "enunciado": "Segundo o art. 3º da Lei nº 8.080/1990, os níveis de saúde da população expressam a organização social e econômica do País. Constituem fatores determinantes e condicionantes da saúde, entre outros, EXCETO:",
+      "alternativas": {
+        "A": "Alimentação e moradia.",
+        "B": "Saneamento básico e meio ambiente.",
+        "C": "Trabalho e renda.",
+        "D": "Atividade física, transporte e lazer.",
+        "E": "Carteira de registro profissional e escolaridade como requisito para o acesso aos serviços."
+      },
+      "correta": "E",
+      "comentario": "Art. 3º da Lei 8.080/90 (redação pela Lei 12.864/2013): são determinantes e condicionantes da saúde, entre outros, alimentação, moradia, saneamento básico, meio ambiente, trabalho, renda, educação, atividade física, transporte, lazer e acesso aos bens e serviços essenciais. Não existe exigência de carteira profissional ou escolaridade como fator condicionante nem como requisito de acesso — o acesso é universal.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-003",
+      "materia": "especificos",
+      "topico": "SUS – Lei 8.080/90",
+      "enunciado": "Assinale a alternativa que corresponde ao conceito de vigilância epidemiológica, nos termos do art. 6º, §2º, da Lei nº 8.080/1990:",
+      "alternativas": {
+        "A": "Conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde.",
+        "B": "Conjunto de ações que proporcionam o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar medidas de prevenção e controle das doenças ou agravos.",
+        "C": "Conjunto de atividades que se destina à promoção e proteção da saúde dos trabalhadores e à recuperação e reabilitação dos trabalhadores submetidos a riscos no ambiente de trabalho.",
+        "D": "Conjunto de ações de controle de bens de consumo que, direta ou indiretamente, se relacionem com a saúde, compreendidas todas as etapas, da produção ao consumo.",
+        "E": "Conjunto de ações de fiscalização e inspeção de alimentos, água e bebidas para consumo humano."
+      },
+      "correta": "B",
+      "comentario": "Art. 6º, §2º, da Lei 8.080/90, traz o conceito legal de vigilância epidemiológica. As alternativas A e D correspondem à vigilância sanitária (§1º); C corresponde à saúde do trabalhador (§3º); E é campo de atuação do SUS (inciso VIII do art. 6º), mas não é o conceito de vigilância epidemiológica.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-004",
+      "materia": "especificos",
+      "topico": "SUS – Lei 8.080/90",
+      "enunciado": "De acordo com o art. 7º da Lei nº 8.080/1990, as ações e serviços públicos de saúde e os serviços privados contratados ou conveniados que integram o SUS são desenvolvidos de acordo com as diretrizes previstas no art. 198 da Constituição Federal. É princípio consignado no art. 7º da citada lei:",
+      "alternativas": {
+        "A": "Organização dos serviços públicos de modo a garantir a duplicidade de meios para fins idênticos, em nome da segurança assistencial.",
+        "B": "Capacidade de resolução dos serviços em todos os níveis de assistência.",
+        "C": "Centralização político-administrativa com direção única nacional dos serviços de saúde.",
+        "D": "Prevalência do setor privado na execução das ações de saúde, com repasse integral de recursos.",
+        "E": "Exclusividade da vigilância epidemiológica para a esfera federal."
+      },
+      "correta": "B",
+      "comentario": "Art. 7º, inciso XII, da Lei 8.080/90: capacidade de resolução dos serviços em todos os níveis de assistência. O inciso XIII manda organizar os serviços públicos de modo a EVITAR duplicidade de meios (não garantir duplicidade). Descentralização (IX) com direção única em cada esfera — não centralização nacional. A iniciativa privada participa apenas complementarmente (art. 4º, §2º, e art. 199 da CF). Vigilância epidemiológica é executada pelas três esferas (arts. 16, 17 e 18 da Lei 8.080/90).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-005",
+      "materia": "especificos",
+      "topico": "SUS – Lei 8.080/90",
+      "enunciado": "Quanto à direção do Sistema Único de Saúde (art. 9º da Lei nº 8.080/1990), assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "A direção do SUS é única, exercida, no âmbito da União, pelo Ministério da Saúde; nos Estados e no Distrito Federal, pela respectiva Secretaria de Saúde ou órgão equivalente; e nos Municípios, pela respectiva Secretaria de Saúde ou órgão equivalente.",
+        "B": "A direção do SUS é colegiada, exercida concorrentemente pelo Ministério da Saúde e pelos Conselhos de Saúde nas três esferas.",
+        "C": "No âmbito municipal, a direção do SUS cabe às câmaras de vereadores, por delegação do Poder Executivo.",
+        "D": "A direção nacional do SUS compete ao Conselho Nacional de Saúde, autarquia de natureza executiva.",
+        "E": "O Distrito Federal acumula a direção nacional e estadual do SUS, por força de sua natureza jurídica."
+      },
+      "correta": "A",
+      "comentario": "Art. 9º da Lei 8.080/90: a direção do SUS é única, de acordo com o inciso I do art. 198 da CF/88, exercida pelo Ministério da Saúde (União), pela Secretaria de Saúde ou órgão equivalente (Estados/DF) e pela Secretaria de Saúde ou órgão equivalente (Municípios). Conselhos são instâncias de controle social (Lei 8.142/90), não de direção executiva; o CNS não executa (é órgão colegiado deliberativo); o DF acumula competências de Estado e Município (art. 19 da Lei 8.080/90), não as da União.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-006",
+      "materia": "especificos",
+      "topico": "SUS – Lei 8.080/90",
+      "enunciado": "O art. 16 da Lei nº 8.080/1990 disciplina a competência da direção nacional do SUS. NÃO corresponde a competência da direção nacional:",
+      "alternativas": {
+        "A": "Definir e coordenar os sistemas de redes integradas de assistência de alta complexidade e o de rede de laboratórios de saúde pública.",
+        "B": "Estabelecer normas e executar a vigilância sanitária de portos, aeroportos e fronteiras.",
+        "C": "Elaborar normas para regular as relações entre o SUS e os serviços privados contratados de assistência à saúde.",
+        "D": "Planejar, organizar, controlar e avaliar, no seu âmbito de atuação, as ações e os serviços de saúde, bem como gerir e executar os serviços públicos municipais de saúde.",
+        "E": "Coordenar e participar na execução das ações de vigilância epidemiológica."
+      },
+      "correta": "D",
+      "comentario": "A alternativa D descreve a competência da direção MUNICIPAL (art. 18, inciso I, da Lei 8.080/90: planejar, organizar, controlar e avaliar as ações e serviços de saúde e gerir e executar os serviços públicos de saúde). As demais são competências da direção nacional (art. 16, incisos III, VII, XIV e VI, respectivamente). Executar ações municipais é atribuição municipal — a direção nacional coordena e normatiza, não executa serviços municipais.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-007",
+      "materia": "especificos",
+      "topico": "SUS – Lei 8.142/90",
+      "enunciado": "A Lei nº 8.142/1990 dispõe sobre a participação da comunidade na gestão do SUS e sobre as transferências intergovernamentais de recursos financeiros na área da saúde. Sobre as instâncias colegiadas previstas no seu art. 1º, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "A Conferência de Saúde reúne-se ordinariamente a cada dois anos, para avaliar a situação de saúde e propor as diretrizes para a formulação da política de saúde, convocada exclusivamente pelo Conselho de Saúde.",
+        "B": "O Conselho de Saúde é um órgão de caráter permanente e deliberativo, composto por representantes do governo, prestadores de serviço, profissionais de saúde e usuários, com atuação na formulação de estratégias e no controle da execução da política de saúde, inclusive nos aspectos econômicos e financeiros.",
+        "C": "A representação dos usuários nos Conselhos de Saúde é facultativa, dependendo da conveniência de cada esfera de governo.",
+        "D": "O Conselho de Saúde tem caráter consultivo, cabendo suas decisões a um referendo do Legislativo municipal.",
+        "E": "A Conferência de Saúde e o Conselho de Saúde atuam apenas na esfera federal, não existindo nas demais esferas."
+      },
+      "correta": "B",
+      "comentario": "Art. 1º, §2º, da Lei 8.142/90: o Conselho de Saúde é permanente e deliberativo, composto por governo, prestadores de serviço, profissionais de saúde e usuários; atua na formulação de estratégias e no controle da execução da política de saúde, inclusive nos aspectos econômicos e financeiros, com decisões homologadas pelo chefe do Poder legalmente constituído. A Conferência de Saúde reúne-se a cada QUATRO anos (§1º). A representação dos usuários é PARITÁRIA em relação ao conjunto dos demais segmentos (§4º). As instâncias colegiadas existem em cada esfera de governo (caput).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-008",
+      "materia": "especificos",
+      "topico": "SUS – Lei 8.142/90",
+      "enunciado": "Para receberem os recursos referidos no art. 3º da Lei nº 8.142/1990 (repasse regular e automático), os Municípios, os Estados e o Distrito Federal deverão contar com, EXCETO:",
+      "alternativas": {
+        "A": "Fundo de Saúde.",
+        "B": "Conselho de Saúde, com composição paritária.",
+        "C": "Plano de saúde e relatórios de gestão.",
+        "D": "Contrapartida de recursos para a saúde no respectivo orçamento.",
+        "E": "Carreiras exclusivas da União com dedicação integral e exclusiva para todos os servidores do SUS municipal."
+      },
+      "correta": "E",
+      "comentario": "Art. 4º da Lei 8.142/90: para receberem os recursos, os entes deverão contar com: I - Fundo de Saúde; II - Conselho de Saúde com composição paritária; III - plano de saúde; IV - relatórios de gestão; V - contrapartida de recursos para a saúde no orçamento; VI - Comissão de elaboração do Plano de Carreira, Cargos e Salários (PCCS). Não se exige carreira exclusiva da União — os gestores locais do SUS podem adotar regime próprio ou CLT, conforme o caso (ver Lei 11.350/2006, art. 8º).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-009",
+      "materia": "especificos",
+      "topico": "CF/88 – Art. 196",
+      "enunciado": "Nos termos do art. 196 da Constituição Federal de 1988, a saúde é:",
+      "alternativas": {
+        "A": "Direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação.",
+        "B": "Dever dos planos de saúde privados, subsidiado pelo Estado apenas para a população de baixa renda.",
+        "C": "Direito apenas dos trabalhadores vinculados ao regime geral de previdência social, nos termos da legislação infraconstitucional.",
+        "D": "Dever do Estado restrito à assistência hospitalar, sem abrangência da atenção básica e das ações preventivas.",
+        "E": "Direito individual garantido mediante contribuição prévia ao sistema, sendo o acesso condicionado à capacidade contributiva."
+      },
+      "correta": "A",
+      "comentario": "Art. 196 da CF/88: a saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação. É direito universal e igualitário, independentemente de contribuição; abrangência integral (promoção, proteção e recuperação).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-010",
+      "materia": "especificos",
+      "topico": "CF/88 – Art. 197 e 199",
+      "enunciado": "Sobre a relevância pública das ações e serviços de saúde e a participação da iniciativa privada, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "As ações e serviços de saúde não possuem relevância pública, razão pela qual o Poder Público não pode fiscalizá-los.",
+        "B": "Sendo de relevância pública, cabe ao Poder Público dispor, nos termos da lei, sobre sua regulamentação, fiscalização e controle, devendo sua execução ser feita diretamente ou através de terceiros e, também, por pessoa física ou jurídica de direito privado.",
+        "C": "A participação da iniciativa privada no sistema de saúde é vedada em qualquer hipótese, sob pena de inconstitucionalidade.",
+        "D": "É livre a participação direta de empresas e capitais estrangeiros na assistência à saúde no País, sem restrições legais.",
+        "E": "A assistência à saúde é vedada à iniciativa privada, por se tratar de atividade exclusiva e indelegável do Estado."
+      },
+      "correta": "B",
+      "comentario": "Art. 197 da CF/88: são de relevância pública as ações e serviços de saúde, cabendo ao Poder Público dispor sobre regulamentação, fiscalização e controle, com execução direta, por terceiros e/ou por pessoa física ou jurídica de direito privado. O art. 199 admite a participação complementar privada (preferência a entidades filantrópicas e sem fins lucrativos) e veda a participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde no País, salvo nos casos previstos em lei.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-011",
+      "materia": "especificos",
+      "topico": "CF/88 – Art. 198",
+      "enunciado": "O art. 198 da CF/88 estabelece as diretrizes do sistema único de saúde. Assinale a alternativa que contém as diretrizes constitucionais originais do art. 198, acrescidas daquela incluída pela Emenda Constitucional nº 140/2026:",
+      "alternativas": {
+        "A": "Descentralização com direção única em cada esfera de governo; atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais; participação da comunidade; e atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias.",
+        "B": "Centralização nacional com direção única do Ministério da Saúde; atendimento apenas hospitalar; exclusão da comunidade; e atuação facultativa de ACS e ACE.",
+        "C": "Regionalização e hierarquização; universalidade; integralidade; intersetorialidade e equidade.",
+        "D": "Descentralização sem direção única; atendimento integral com prioridade curativa; participação apenas dos conselhos de saúde; e terceirização obrigatória dos agentes comunitários.",
+        "E": "Universalidade, integralidade, equidade e controle social, sendo a única diretriz constitucional do SUS a participação da comunidade."
+      },
+      "correta": "A",
+      "comentario": "Art. 198, caput, incisos I a III, da CF/88: descentralização com direção única em cada esfera de governo; II - atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais; III - participação da comunidade. A Emenda Constitucional nº 140/2026 acresceu o inciso IV: atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, cuja atividade é essencial ao sistema único de saúde e exclusiva de Estado. As alternativas C e E misturam diretrizes legais/principiológicas com as diretrizes constitucionais.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-012",
+      "materia": "especificos",
+      "topico": "CF/88 – Art. 198",
+      "enunciado": "A admissão de agentes comunitários de saúde e de agentes de combate às endemias, nos termos do §4º do art. 198 da CF/88, ocorrerá mediante:",
+      "alternativas": {
+        "A": "Livre contratação por indicação política, sem qualquer processo seletivo.",
+        "B": "Processo seletivo público, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação.",
+        "C": "Processo licitatório para seleção de empresas terceirizadas, vedada a contratação direta.",
+        "D": "Concurso público unificado nacional, idêntico para todos os entes federados.",
+        "E": "Contratação temporária e terceirizada irrestrita, a critério de cada gestor local."
+      },
+      "correta": "B",
+      "comentario": "Art. 198, §4º, da CF/88 (EC nº 51/2006): os gestores locais do SUS poderão admitir agentes comunitários de saúde e agentes de combate às endemias por meio de processo seletivo público, de acordo com a natureza e complexidade de suas atribuições e requisitos específicos para sua atuação. O §4º-A (EC nº 140/2026) veda a contratação temporária ou terceirizada, salvo a hipótese de emergência em saúde pública, na forma da lei. A Lei 11.350/2006, art. 9º, detalha o processo seletivo público de provas ou de provas e títulos.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-013",
+      "materia": "especificos",
+      "topico": "CF/88 – Art. 200",
+      "enunciado": "Nos termos do art. 200 da CF/88, compete ao sistema único de saúde:",
+      "alternativas": {
+        "A": "Executar as ações de vigilância sanitária e epidemiológica, bem como as de saúde do trabalhador.",
+        "B": "Administrar a previdência social e conceder auxílios e benefícios previdenciários.",
+        "C": "Executar a política de segurança pública e combater o crime organizado.",
+        "D": "Regular o sistema financeiro nacional e as atividades bancárias.",
+        "E": "Convocar eleições e fiscalizar o cumprimento da legislação eleitoral."
+      },
+      "correta": "A",
+      "comentario": "Art. 200, inciso II, da CF/88: compete ao SUS executar as ações de vigilância sanitária e epidemiológica, bem como as de saúde do trabalhador. Os demais incisos incluem controlar e fiscalizar procedimentos, produtos e substâncias (I); ordenar a formação de recursos humanos na área da saúde (III); participar da formulação da política e execução das ações de saneamento básico (IV); incrementar o desenvolvimento científico e tecnológico e a inovação (V); fiscalizar e inspecionar alimentos, bebidas e águas para consumo humano (VI); participar do controle de substâncias psicoativas, tóxicas e radioativas (VII); colaborar na proteção do meio ambiente, nele compreendido o do trabalho (VIII).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-014",
+      "materia": "especificos",
+      "topico": "PNAB – Portaria 2.436/2017",
+      "enunciado": "Nos termos do art. 2º da Portaria nº 2.436/2017 (PNAB), a Atenção Básica é o conjunto de ações de saúde individuais, familiares e coletivas que envolvem promoção, prevenção, proteção, diagnóstico, tratamento, reabilitação, redução de danos, cuidados paliativos e vigilância em saúde, desenvolvida por meio de práticas de cuidado integrado e gestão qualificada. Sobre a Atenção Básica, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É a principal porta de entrada e centro de comunicação da Rede de Atenção à Saúde (RAS), coordenadora do cuidado e ordenadora das ações e serviços disponibilizados na rede.",
+        "B": "É o nível de atenção de maior complexidade tecnológica, restrito a hospitais de referência terciária.",
+        "C": "A exclusão de usuários por idade, gênero, raça/cor ou condição socioeconômica é permitida, desde que justificada no plano municipal de saúde.",
+        "D": "É oferecida mediante pagamento de taxa moderadora em todos os municípios brasileiros.",
+        "E": "Não se integra à vigilância em saúde, por se tratarem de campos estanques do sistema."
+      },
+      "correta": "A",
+      "comentario": "Art. 2º, §1º, da Portaria 2.436/2017: a Atenção Básica será a principal porta de entrada e centro de comunicação da Rede de Atenção à Saúde, coordenadora do cuidado e ordenadora das ações e serviços disponibilizados na rede. O §2º determina oferta integral e gratuita a todas as pessoas; o §3º proíbe qualquer exclusão baseada em idade, gênero, raça/cor, etnia, crença, nacionalidade, orientação sexual, identidade de gênero, estado de saúde, condição socioeconômica, escolaridade, limitação física/intelectual/funcional e outras. O art. 5º integra vigilância em saúde e Atenção Básica.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-015",
+      "materia": "especificos",
+      "topico": "PNAB – Portaria 2.436/2017",
+      "enunciado": "A Política Nacional de Atenção Básica (Portaria nº 2.436/2017) estabelece os princípios e as diretrizes operacionalizados na Atenção Básica. Assinale a alternativa que NÃO corresponde a uma diretriz da PNAB:",
+      "alternativas": {
+        "A": "Territorialização e população adscrita.",
+        "B": "Cuidado centrado na pessoa e longitudinalidade do cuidado.",
+        "C": "Resolutividade e coordenação do cuidado.",
+        "D": "Ordenação da rede e participação da comunidade.",
+        "E": "Centralização nacional das decisões clínicas e administrativas nas Unidades Básicas de Saúde."
+      },
+      "correta": "E",
+      "comentario": "Art. 3º da Portaria 2.436/2017: princípios — universalidade, equidade e integralidade; diretrizes — regionalização e hierarquização, territorialização, população adscrita, cuidado centrado na pessoa, resolutividade, longitudinalidade do cuidado, coordenação do cuidado, ordenação da rede e participação da comunidade. A centralização nacional não é diretriz da PNAB; ao contrário, SUS e AB se organizam com gestão local, direção única em cada esfera e participação da comunidade.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-016",
+      "materia": "especificos",
+      "topico": "PNAB – Portaria 2.436/2017",
+      "enunciado": "Sobre a composição e a organização da Equipe de Saúde da Família (eSF), nos termos do Anexo à Portaria nº 2.436/2017, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "A eSF é composta, no mínimo, por médico (preferencialmente de família e comunidade), enfermeiro (preferencialmente especialista em saúde da família), auxiliar e/ou técnico de enfermagem e Agente Comunitário de Saúde, podendo o Agente de Combate às Endemias e profissionais de saúde bucal integrar a equipe.",
+        "B": "A eSF é obrigatoriamente composta apenas por médico e enfermeiro, sendo vedada a presença de agentes comunitários.",
+        "C": "A população adscrita por equipe é livremente fixada pelo gestor, sem qualquer parâmetro nacional, podendo chegar a dezenas de milhares de pessoas.",
+        "D": "A carga horária dos profissionais da eSF é de 20 horas semanais, sem exigência de dedicação exclusiva.",
+        "E": "A Estratégia Saúde da Família é uma estratégia complementar e transitória, sem caráter prioritário na PNAB."
+      },
+      "correta": "A",
+      "comentario": "Anexo, item 3.4, da Portaria 2.436/2017: a eSF é composta, no mínimo, por médico (preferencialmente de família e comunidade), enfermeiro (preferencialmente especialista em saúde da família), auxiliar e/ou técnico de enfermagem e ACS; podendo fazer parte o ACE e os profissionais de saúde bucal (cirurgião-dentista, auxiliar/técnico em saúde bucal). Carga horária de 40h semanais; população adscrita recomendada de 2.000 a 3.500 pessoas; em áreas de grande vulnerabilidade, recomenda-se até 750 pessoas por ACS; o teto de equipes é calculado pela fórmula População/2.000. A ESF é a estratégia prioritária da PNAB (art. 4º).",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-017",
+      "materia": "especificos",
+      "topico": "PNAB – Portaria 2.436/2017",
+      "enunciado": "Assinale a alternativa que corresponde ao entendimento correto sobre o financiamento da Atenção Básica:",
+      "alternativas": {
+        "A": "É exclusivamente municipal, sem participação da União e dos Estados.",
+        "B": "É tripartite: União, Estados e Municípios destinam recursos para a Atenção Básica, repassados, entre outras formas, fundo a fundo de modo mensal, regular e automático, previstos os Planos de Saúde.",
+        "C": "É exclusivamente federal, cabendo aos entes locais apenas a execução mediante convênio.",
+        "D": "É vedada a destinação de recursos estaduais e municipais à Atenção Básica por inconstitucionalidade.",
+        "E": "É financiado exclusivamente por contribuições de seguridade social incidentes sobre a folha de salários."
+      },
+      "correta": "B",
+      "comentario": "Arts. 7º e 8º da Portaria 2.436/2017 (e art. 33 da Lei 8.080/90): o financiamento da Atenção Básica é tripartite — União (art. 8º: destinar recursos federais para compor o financiamento, de modo mensal, regular e automático, entre outras formas, fundo a fundo), Estados (art. 9º: destinar recursos estaduais fundo a fundo) e Municípios/DF (art. 10: destinar recursos municipais para compor o financiamento tripartite). O art. 3º da Lei 8.142/90 regula os repasses regulares e automáticos do Fundo Nacional de Saúde.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-018",
+      "materia": "especificos",
+      "topico": "História do SUS",
+      "enunciado": "A construção do SUS foi marcada por um processo histórico. Assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "O SUS surgiu com a Constituição de 1988, sem antecedentes, sendo uma inovação absoluta do constituinte.",
+        "B": "A 8ª Conferência Nacional de Saúde (1986), com o tema 'Saúde: direito de todos, dever do Estado', foi marco decisivo da Reforma Sanitária brasileira, influenciando a Constituição de 1988 e a criação do SUS (regulamentado pelas Leis 8.080 e 8.142, ambas de 1990).",
+        "C": "O INAMPS, criado em 1977, já era um sistema único universal, razão pela qual o SUS consistiu apenas em seu renomeamento.",
+        "D": "As Caixas de Aposentadoria e Pensão (CAPs, 1923) atendiam toda a população brasileira, indistintamente, com acesso universal.",
+        "E": "A Reforma Sanitária brasileira foi liderada exclusivamente pelo setor privado da saúde, sem participação popular."
+      },
+      "correta": "B",
+      "comentario": "A 8ª Conferência Nacional de Saúde (1986) consolidou os princípios da Reforma Sanitária (universalização, integralidade, descentralização, participação social) e embasou o capítulo Saúde da CF/88 e as Leis 8.080 e 8.142/90. CAPs (1923) e IAPs (1933-1966) atendiam apenas categorias profissionais com carteira de trabalho; o INPS (1966) unificou os IAPs e, em 1977, foi criado o INAMPS, restrito a contribuintes. O SUS rompe com esse modelo: cobertura universal, independentemente de contribuição.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-019",
+      "materia": "especificos",
+      "topico": "Vigilância em Saúde",
+      "enunciado": "A Vigilância em Saúde abrange diferentes campos. Sobre a vigilância epidemiológica, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "Tem por objeto apenas as doenças transmissíveis crônicas, excluindo os agravos não infecciosos.",
+        "B": "É o conjunto de ações que proporciona o conhecimento, a detecção ou prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar medidas de prevenção e controle das doenças ou agravos.",
+        "C": "Limita-se à inspeção de portos, aeroportos e fronteiras, sendo exercida apenas pela União.",
+        "D": "Consiste no conjunto de ações de controle de bens de consumo que se relacionam com a saúde, da produção ao consumo.",
+        "E": "Não possui vínculo com a Atenção Básica, por se tratar de campo autônomo e isolado."
+      },
+      "correta": "B",
+      "comentario": "Art. 6º, §2º, da Lei 8.080/90: conceito legal de vigilância epidemiológica. O campo abrange doenças transmissíveis e não transmissíveis, agravos e eventos de interesse para a saúde pública; a vigilância sanitária é que trata de bens de consumo e serviços (§1º); a execução cabe às três esferas, com coordenação nacional (art. 16, III e VI) e a integração VS + AB é essencial segundo o art. 5º da Portaria 2.436/2017.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-020",
+      "materia": "especificos",
+      "topico": "Vigilância em Saúde – Notificação Compulsória",
+      "enunciado": "A notificação compulsória de doenças e agravos:",
+      "alternativas": {
+        "A": "É obrigação exclusiva do médico, estando dispensados os demais profissionais de saúde.",
+        "B": "É obrigatória para os profissionais de saúde e para gestores, abrangendo as doenças e agravos da Lista Nacional de Notificação Compulsória (Portaria de Consolidação nº 4/GM/MS, de 28/09/2017, Anexo 1), tanto na assistência quanto na vigilância, em até 24 (vinte e quatro) horas nos casos de notificação imediata.",
+        "C": "É facultativa e depende de confirmação laboratorial prévia para todos os agravos.",
+        "D": "Deve ser feita apenas por municípios com mais de 100 mil habitantes.",
+        "E": "Substitui a investigação epidemiológica, que passa a ser desnecessária após a notificação."
+      },
+      "correta": "B",
+      "comentario": "Portaria de Consolidação nº 4/GM/MS, de 28/09/2017 (consolida as normas sobre notificações compulsórias; Anexo 1 – Lista Nacional de Notificação Compulsória): a notificação é obrigatória para profissionais de saúde/estabelecimentos de qualquer natureza; há doenças de notificação imediata (comunicação à autoridade sanitária em até 24 horas a partir da suspeita, ex.: febre amarela e raiva humana) e doenças de notificação regular (na semana epidemiológica). A suspeita, não apenas a confirmação, já obriga a notificar; a notificação SUBSIDIA a investigação epidemiológica, não a substitui.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-021",
+      "materia": "especificos",
+      "topico": "Vigilância em Saúde – Surtos",
+      "enunciado": "Sobre a investigação de surtos e epidemias, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "Surto é a ocorrência de um único caso de doença, não exigindo investigação.",
+        "B": "A investigação de um surto deve aguardar a confirmação laboratorial de todos os casos antes de iniciar qualquer medida de controle.",
+        "C": "Surto é a ocorrência de dois ou mais casos de uma doença, agravo ou evento de saúde relacionados entre si ou que apresentem vínculo temporal, espacial ou epidemiológico comum, exigindo resposta imediata de vigilância, com identificação da fonte, dos modos de transmissão e adoção de medidas de controle, mesmo antes da confirmação definitiva dos casos.",
+        "D": "A investigação de surtos é atribuição exclusiva da esfera federal, não podendo ser conduzida por municípios.",
+        "E": "O registro e a comunicação de casos de surto dispensam a notificação compulsória."
+      },
+      "correta": "C",
+      "comentario": "Guia de Vigilância em Saúde/MS: surto é a ocorrência de dois ou mais casos de doença ou agravo relacionados entre si; a investigação epidemiológica não espera confirmação total — as medidas de controle são adotadas de imediato com base em evidências disponíveis. A investigação pode e deve ser conduzida na esfera local (município), em articulação com o estado e a União, e os casos de doença de notificação compulsória envolvidos em surto devem ser notificados normalmente.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-022",
+      "materia": "especificos",
+      "topico": "Vigilância em Saúde – Tipos",
+      "enunciado": "A vigilância sanitária, a vigilância epidemiológica e a vigilância em saúde ambiental possuem objetos distintos. Assinale a alternativa que relaciona CORRETAMENTE cada vigilância ao seu objeto:",
+      "alternativas": {
+        "A": "Vigilância sanitária – fatores determinantes e condicionantes de saúde; vigilância epidemiológica – meio ambiente e saneamento; vigilância ambiental – bens de consumo e serviços.",
+        "B": "Vigilância sanitária – controle de bens de consumo e de prestação de serviços relacionados à saúde, abrangendo todas as etapas, da produção ao consumo; vigilância epidemiológica – mudanças nos fatores determinantes e condicionantes de saúde, com finalidade de recomendar e adotar medidas de prevenção e controle; vigilância em saúde ambiental – fatores ambientais que interferem na saúde humana.",
+        "C": "Vigilância sanitária – doenças de transmissão vetorial; vigilância epidemiológica – produtos industrializados; vigilância ambiental – apenas alimentos.",
+        "D": "Todas possuem o mesmo objeto, variando apenas o nome conforme a esfera de governo.",
+        "E": "Vigilância sanitária – saneamento básico; vigilância epidemiológica – controle de resíduos; vigilância ambiental – inspeção de portos."
+      },
+      "correta": "B",
+      "comentario": "Art. 6º, §1º, da Lei 8.080/90: vigilância sanitária = conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde (controle de bens que se relacionam com a saúde, de produção a consumo, e controle da prestação de serviços relacionados à saúde). §2º: vigilância epidemiológica = detecção de mudanças nos fatores determinantes e condicionantes, recomendando/adotando medidas de prevenção e controle. A vigilância em saúde ambiental (saneamento, vetores, água, ar, solo) integra a vigilância em saúde, conforme a Portaria 2.436/2017 e a Política Nacional de Vigilância em Saúde (Portaria nº 1.378/2013 do MS).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-023",
+      "materia": "especificos",
+      "topico": "Vigilância em Saúde – Controle Social",
+      "enunciado": "O profissional de vigilância em saúde, ao identificar um caso suspeito de doença de notificação compulsória, deve:",
+      "alternativas": {
+        "A": "Registrar o caso apenas no prontuário do paciente, sem comunicação à autoridade sanitária.",
+        "B": "Aguardar a confirmação laboratorial e o surto atingir pelo menos dez casos para, então, notificar.",
+        "C": "Notificar o caso à autoridade sanitária competente no prazo previsto (em geral, imediatamente, em até 24 horas, para agravos de notificação compulsória imediata), registrar no sistema de informação (ex.: SINAN) e comunicar para que sejam adotadas as medidas de controle e investigação epidemiológica.",
+        "D": "Encaminhar o paciente compulsoriamente ao hospital universitário, sem qualquer registro.",
+        "E": "Publicar o nome do paciente em jornal local, como medida de utilidade pública."
+      },
+      "correta": "C",
+      "comentario": "Portaria de Consolidação nº 4/GM/MS, de 2017 (notificação compulsória): a suspeita já obriga a notificação, no prazo previsto na Lista Nacional (em até 24h para os agravos de notificação imediata; na semana epidemiológica para os demais). O registro é feito, em geral, no Sistema de Informação de Agravos de Notificação (SINAN). A lei também assegura a preservação do sigilo das informações (respeito ao direito à intimidade do usuário).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-024",
+      "materia": "especificos",
+      "topico": "Vigilância em Saúde – SINAN",
+      "enunciado": "O Sistema de Informação de Agravos de Notificação (SINAN) tem como finalidade:",
+      "alternativas": {
+        "A": "Pagar benefícios previdenciários a trabalhadores acometidos por doenças.",
+        "B": "Registrar e processar dados referentes a doenças e agravos de notificação compulsória, fornecendo informações para análise do perfil epidemiológico e apoio à tomada de decisão das ações de vigilância.",
+        "C": "Controle de estoque de medicamentos da assistência farmacêutica.",
+        "D": "Cadastrar exclusivamente servidores públicos federais.",
+        "E": "Gerar apenas relatórios financeiros da execução orçamentária da saúde."
+      },
+      "correta": "B",
+      "comentario": "Guia de Vigilância em Saúde/MS e Portaria de Consolidação nº 4/2017: o SINAN é o sistema nacional de registro e processamento dos dados sobre doenças e agravos de notificação compulsória, apoiando a análise epidemiológica e o planejamento das ações de vigilância. Os demais itens descrevem funções de outros sistemas (SISBENEF, HÓRUS/e-Gestor, SIAPE, SIAFI), que não são objeto do SINAN.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-025",
+      "materia": "especificos",
+      "topico": "ACE – Lei 11.350/2006",
+      "enunciado": "A Lei nº 11.350/2006 (Lei Ruth Brilhante) dispõe sobre o aproveitamento de pessoal e regulamenta o §5º do art. 198 da CF/88. Sobre o Agente de Combate às Endemias, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "O ACE exerce suas atividades em qualquer âmbito, inclusive fora do SUS, desde que autorizado pelo gestor.",
+        "B": "O ACE tem como atribuição o exercício de atividades de vigilância, prevenção e controle de doenças e promoção da saúde, desenvolvidas em conformidade com as diretrizes do SUS e sob supervisão do gestor de cada ente federado.",
+        "C": "O ACE atua exclusivamente no âmbito federal, sendo vedada a contratação por Estados e Municípios.",
+        "D": "O ACE é responsável pela direção única do SUS em cada esfera de governo.",
+        "E": "A contratação do ACE é livre e não exige processo seletivo público, por se tratar de função de apoio."
+      },
+      "correta": "B",
+      "comentario": "Art. 2º e art. 4º, caput, da Lei 11.350/2006: as atividades de ACS e ACE regem-se pela lei; o exercício dar-se-á exclusivamente no âmbito do SUS, mediante vínculo direto com órgão/entidade da administração direta, autárquica ou fundacional; o ACE tem como atribuição atividades de vigilância, prevenção e controle de doenças e promoção da saúde, em conformidade com as diretrizes do SUS e sob supervisão do gestor de cada ente federado. A contratação exige processo seletivo público de provas ou provas e títulos (art. 9º).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-026",
+      "materia": "especificos",
+      "topico": "ACE – Lei 11.350/2006",
+      "enunciado": "Nos termos do art. 4º, §1º, da Lei nº 11.350/2006 (redação da Lei nº 13.595/2018), são consideradas atividades TÍPICAS do Agente de Combate às Endemias, EXCETO:",
+      "alternativas": {
+        "A": "Realização de ações de campo para pesquisa entomológica, malacológica e coleta de reservatórios de doenças.",
+        "B": "Cadastramento e atualização da base de imóveis para planejamento e definição de estratégias de prevenção e controle de doenças.",
+        "C": "Execução de ações de prevenção e controle de doenças, com a utilização de medidas de controle químico e biológico, manejo ambiental e outras ações de manejo integrado de vetores.",
+        "D": "Diagnóstico médico de doenças infecciosas e prescrição de medicamentos aos pacientes.",
+        "E": "Identificação de casos suspeitos de doenças e agravos à saúde e encaminhamento, quando indicado, para a unidade de saúde de referência, assim como comunicação do fato à autoridade sanitária responsável."
+      },
+      "correta": "D",
+      "comentario": "Art. 4º, §1º, incisos I a XI, da Lei 11.350/2006: são típicas do ACE as ações educativas e de mobilização da comunidade (I), as ações de prevenção/controle em interação com o ACS e a equipe (II), a identificação de casos suspeitos e encaminhamento/comunicação à autoridade sanitária (III), a divulgação de informações à comunidade (IV), a pesquisa entomológica/malacológica e coleta de reservatórios (V), o cadastramento/atualização de imóveis (VI), o controle químico/biológico, manejo ambiental e manejo integrado de vetores (VII), ações de campo em projetos (VIII), registro de informações (IX), identificação e cadastramento de situações de importância epidemiológica (X) e a mobilização da comunidade para manejo ambiental (XI). Diagnóstico médico e prescrição são atos privativos de profissionais de nível superior (médicos).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-027",
+      "materia": "especificos",
+      "topico": "ACE – Lei 11.350/2006",
+      "enunciado": "São requisitos para o exercício da atividade de Agente de Combate às Endemias, nos termos do art. 7º da Lei nº 11.350/2006 (redação da Lei nº 13.595/2018):",
+      "alternativas": {
+        "A": "Ter concluído, com aproveitamento, curso de formação inicial com carga horária mínima de quarenta horas e ter concluído o ensino médio.",
+        "B": "Ter diploma de nível superior em enfermagem e registro ativo no conselho profissional.",
+        "C": "Ser servidor efetivo há, no mínimo, cinco anos e possuir certificado de especialização.",
+        "D": "Residir, obrigatoriamente, na comunidade em que atua, com casa própria na área do território.",
+        "E": "Ter experiência comprovada de dez anos em combate a endemias, independentemente de escolaridade."
+      },
+      "correta": "A",
+      "comentario": "Art. 7º da Lei 11.350/2006 (redação pela Lei 13.595/2018): o ACE deverá ter concluído, com aproveitamento, curso de formação inicial com carga horária mínima de 40 (quarenta) horas (inciso I) e ter concluído o ensino médio (inciso II). Se não houver candidato inscrito com ensino médio, admite-se a contratação de candidato com ensino fundamental, que deverá comprovar a conclusão do ensino médio no prazo máximo de três anos (§1º). O ACS é quem deve residir na área da comunidade em que atua (art. 6º, I); para o ACE, essa exigência não se aplica.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-028",
+      "materia": "especificos",
+      "topico": "ACE – Lei 11.350/2006 e 13.708/2018",
+      "enunciado": "Sobre o piso salarial profissional nacional dos Agentes Comunitários de Saúde e dos Agentes de Combate às Endemias, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "Foi fixado, pela Lei nº 13.708/2018, em R$ 1.550,00 mensais para a jornada de 40 horas semanais, com reajuste anual em 1º de janeiro a partir de 2022, e a Emenda Constitucional nº 120/2022 estabeleceu que o vencimento não será inferior a 2 (dois) salários mínimos, repassados pela União.",
+        "B": "É de livre fixação por cada município, sem qualquer parâmetro nacional.",
+        "C": "Foi fixado em um salário mínimo, sem possibilidade de reajuste.",
+        "D": "É devido apenas quando o agente completar dez anos de efetivo exercício.",
+        "E": "É custeado exclusivamente com recursos estaduais, não havendo assistência financeira complementar da União."
+      },
+      "correta": "A",
+      "comentario": "Art. 9º-A da Lei 11.350/2006 (redação da Lei 13.708/2018): piso fixado em R$ 1.550,00 mensais (escalonado em 2019/2020/2021), para jornada de 40 horas semanais, com reajuste anual em 1º de janeiro a partir de 2022 (§5º). A EC nº 120/2022 (art. 198, §9º, da CF/88) estabeleceu que o vencimento dos ACS e ACE não será inferior a 2 (dois) salários mínimos, repassados pela União aos Estados, DF e Municípios (§7º a §9º). O art. 9º-C da Lei 11.350/2006 prevê assistência financeira complementar da União (95% do piso).",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-029",
+      "materia": "especificos",
+      "topico": "ACE – Lei 11.350/2006",
+      "enunciado": "A Lei nº 11.350/2006 estabelece que a contratação de Agentes Comunitários de Saúde e de Agentes de Combate às Endemias deverá ser precedida de:",
+      "alternativas": {
+        "A": "Nomeação política direta, a critério do prefeito.",
+        "B": "Processo seletivo público de provas ou de provas e títulos, de acordo com a natureza e a complexidade de suas atribuições e requisitos específicos para o exercício das atividades, que atenda aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+        "C": "Sorteio entre os moradores do território.",
+        "D": "Entrevista pessoal e análise de currículo, sem provas.",
+        "E": "Terceirização por meio de pregão eletrônico, independentemente de qualificação dos profissionais."
+      },
+      "correta": "B",
+      "comentario": "Art. 9º da Lei 11.350/2006: a contratação de ACS e ACE deverá ser precedida de processo seletivo público de provas ou de provas e títulos, de acordo com a natureza e a complexidade de suas atribuições e requisitos específicos, atendendo aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência. O art. 16 da mesma lei veda a contratação temporária ou terceirizada, salvo na hipótese de combate a surtos epidêmicos.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-030",
+      "materia": "especificos",
+      "topico": "ACE – Lei 13.595/2018",
+      "enunciado": "A Lei nº 13.595/2018 reformulou as atribuições dos ACS e ACE. Sobre as inovações trazidas, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "Vedou expressamente a atuação dos agentes fora do SUS e extinguiu todas as suas atividades típicas.",
+        "B": "Instituiu a Educação Popular em Saúde como referencial das atividades; estabeleceu a jornada de 40 horas semanais dedicadas integralmente às ações e aos serviços de promoção da saúde, de vigilância epidemiológica e ambiental e de combate a endemias; e previu cursos bienais de aperfeiçoamento organizados e financiados tripartite.",
+        "C": "Permitiu que os agentes exerçam atividades médicas de forma autônoma, sem supervisão.",
+        "D": "Revogou integralmente a Lei nº 11.350/2006, substituindo-a por um novo regime jurídico.",
+        "E": "Extinguiu a obrigatoriedade de registro das atividades executadas pelos agentes."
+      },
+      "correta": "B",
+      "comentario": "A Lei 13.595/2018: (i) reformulou o art. 3º da Lei 11.350/2006 adotando a Educação Popular em Saúde como referencial; (ii) no art. 4º, acresceu os §§1º a 3º (atividades típicas, atividades assistidas por profissional de nível superior e participação mediante treinamento); (iii) acresceu o art. 4º-A (atividades integradas ACS/ACE) e o art. 4º-B (EPI e exames de saúde ocupacional); (iv) no art. 9º-A, §2º, dedicou as 40h semanais integralmente às ações mencionadas; (v) no art. 5º, §§2º e 2º-A, previu cursos bienais de aperfeiçoamento, organizados e financiados de modo tripartite (União, Estados, DF e Municípios). Não extinguiu a Lei 11.350, apenas a alterou.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-031",
+      "materia": "especificos",
+      "topico": "ACE – Lei 13.595/2018",
+      "enunciado": "Nos termos do art. 4º, §2º, da Lei nº 11.350/2006 (incluído pela Lei nº 13.595/2018), são atividades dos Agentes de Combate às Endemias, assistidas por profissional de nível superior e condicionadas à estrutura de vigilância epidemiológica e ambiental e de atenção básica:",
+      "alternativas": {
+        "A": "Prescrever antibióticos para tratamento de infecções respiratórias em escolas.",
+        "B": "Participar no planejamento, execução e avaliação das ações de vacinação animal contra zoonoses de relevância para a saúde pública, bem como na notificação e na investigação de eventos adversos temporalmente associados a essas vacinações.",
+        "C": "Realizar cirurgias de pequeno porte em animais domésticos com anestesia geral.",
+        "D": "Conceder alvarás sanitários para estabelecimentos de saúde.",
+        "E": "Exercer o poder de polícia sanitária com aplicação de multas e interdições."
+      },
+      "correta": "B",
+      "comentario": "Art. 4º, §2º, inciso I, da Lei 11.350/2006: é atividade do ACE, assistida por profissional de nível superior e condicionada à estrutura de vigilância epidemiológica e ambiental e de atenção básica, a participação no planejamento, execução e avaliação das ações de vacinação animal contra zoonoses de relevância para a saúde pública normatizadas pelo Ministério da Saúde, bem como na notificação e na investigação de eventos adversos temporalmente associados a essas vacinações. Os demais incisos incluem coleta/acondicionamento/transporte de amostras animais, necropsia, diagnóstico laboratorial de zoonoses e ações excepcionais de controle da população de animais, sempre sob supervisão.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-032",
+      "materia": "especificos",
+      "topico": "ACE – Educação Popular em Saúde",
+      "enunciado": "A Educação Popular em Saúde, referencial adotado pela Lei nº 13.595/2018 para as atividades dos ACS e dos ACE, caracteriza-se por:",
+      "alternativas": {
+        "A": "Práticas político-pedagógicas que estimulam o autocuidado, a prevenção de doenças e a promoção da saúde individual e coletiva a partir do diálogo sobre a diversidade de saberes culturais, sociais e científicos e da valorização dos saberes populares, com vistas à ampliação da participação popular no SUS e ao fortalecimento do vínculo entre os trabalhadores da saúde e os usuários do SUS.",
+        "B": "Transmissão unilateral de conhecimentos científicos pelo profissional, vedada a participação comunitária.",
+        "C": "Programa de ensino formal substituto à pós-graduação para profissionais de nível superior.",
+        "D": "Estratégia restrita à educação em saúde bucal em escolas de ensino médio.",
+        "E": "Conjunto de palestras obrigatórias com frequência mínima de 95% e controle de presença pelos gestores."
+      },
+      "correta": "A",
+      "comentario": "Art. 3º, §1º, da Lei 11.350/2006 (redação da Lei 13.595/2018): Educação Popular em Saúde são as práticas político-pedagógicas decorrentes das ações de promoção, proteção e recuperação da saúde, estimulando o autocuidado, a prevenção de doenças e a promoção da saúde individual e coletiva a partir do diálogo sobre a diversidade de saberes culturais, sociais e científicos e a valorização dos saberes populares, com vistas à ampliação da participação popular no SUS e ao fortalecimento do vínculo entre os trabalhadores da saúde e os usuários do SUS.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-033",
+      "materia": "especificos",
+      "topico": "Raiva",
+      "enunciado": "Sobre a raiva humana, é CORRETO afirmar que:",
+      "alternativas": {
+        "A": "É doença de notificação compulsória imediata (suspeita já obriga a notificar), causada por vírus do gênero Lyssavirus (família Rhabdoviridae), transmitida principalmente pela saliva de animais infectados por mordedura, arranhadura ou lambedura de pele lesada e mucosas; possui letalidade próxima de 100% após o início dos sintomas.",
+        "B": "É doença de transmissão aérea, cujo reservatório exclusivo é o ser humano.",
+        "C": "É causada por bactéria transmitida pela ingestão de leite cru, sem qualquer participação de animais.",
+        "D": "Não exige notificação, por ser erradicada no Brasil há décadas.",
+        "E": "É tratada exclusivamente com soro antitetânico, sem vacina disponível."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS e Portaria de Consolidação nº 4/2017 (Anexo 1): a raiva (hidrofobia) é doença de notificação compulsória imediata. Agente: vírus do gênero Lyssavirus (Rhabdoviridae). Transmissão: saliva de animal infectado (cão, gato, morcego, carnívoros silvestres, herbívoros em surtos por Desmodus rotundus) por mordedura/arranhadura/lambedura de mucosas e pele lesada. Período de incubação: média de 20 a 90 dias. Letalidade de 100% após sintomas. Prevenção: vacinação de cães e gatos, profilaxia pós-exposição (vacina ± soro/imunoglobulina).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-034",
+      "materia": "especificos",
+      "topico": "Raiva",
+      "enunciado": "A conduta adequada do ACE, ao constatar, em visita domiciliar, um cão agressor com sinais compatíveis com raiva e uma criança mordida, inclui:",
+      "alternativas": {
+        "A": "Observar o animal por 10 dias, administrar vacina antirrábica humana por conta própria e não registrar o caso.",
+        "B": "Orientar a família a levar imediatamente a criança à unidade de saúde para avaliação e profilaxia pós-exposição, comunicar o caso à autoridade sanitária (notificação compulsória) e orientar a observação do animal por 10 dias (quando canino/felino sadio) ou encaminhamento para eutanásia e diagnóstico conforme protocolo, sem manusear o animal.",
+        "C": "Capturar e conduzir o cão para sacrifício imediato na frente da família, como medida educativa.",
+        "D": "Aguardar o aparecimento dos sintomas na criança para iniciar a profilaxia.",
+        "E": "Administrar o soro antirrábico na própria residência e encerrar o caso."
+      },
+      "correta": "B",
+      "comentario": "Guia de Vigilância em Saúde/MS: a profilaxia pós-exposição (limpeza do ferimento, vacina e, em casos graves, soro ou imunoglobulina) deve ser iniciada imediatamente após o acidente. Cães e gatos agressores devem ser observados por 10 dias; suspeita de raiva animal deve ser comunicada à autoridade sanitária (notificação compulsória). O ACE não administra vacina/soro em humanos nem executa eutanásia por conta própria; atua na orientação, comunicação e ações de controle sob supervisão.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-035",
+      "materia": "especificos",
+      "topico": "Esquistossomose",
+      "enunciado": "Sobre a esquistossomose no Brasil, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "O agente etiológico é o Schistosoma mansoni, trematódeo cujo hospedeiro intermediário são caramujos do gênero Biomphalaria; a transmissão ocorre pelo contato da pele com água contaminada por cercárias eliminadas pelo caramujo; o diagnóstico é feito, entre outros, pela pesquisa de ovos nas fezes (método de Kato-Katz).",
+        "B": "O agente é um protozoário transmitido pela ingestão de carne de porco mal cozida, com o caramujo atuando como vetor biológico.",
+        "C": "A transmissão ocorre exclusivamente por via aérea, não havendo envolvimento de coleções hídricas.",
+        "D": "O homem é hospedeiro intermediário, e o caramujo o hospedeiro definitivo.",
+        "E": "A doença é exclusiva da Região Norte, sem ocorrência em outras regiões brasileiras."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: esquistossomose mansoni — agente Schistosoma mansoni (trematódeo). Hospedeiro definitivo: homem. Hospedeiro intermediário: caramujos Biomphalaria (B. glabrata, B. straminea, B. tenagophila). Cercárias penetram a pele íntegra em contato com água infestada. Período de incubação: cerca de 2 a 6 semanas. Diagnóstico: pesquisa de ovos (método de Kato-Katz). Controle: saneamento, combate ao caramujo, tratamento de portadores com praziquantel. O ACE atua na coleta de caramujos (malacologia) e em ações educativas/manejo ambiental.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-036",
+      "materia": "especificos",
+      "topico": "Esquistossomose",
+      "enunciado": "Entre as medidas de controle da esquistossomose voltadas à atuação do ACE, destaca-se:",
+      "alternativas": {
+        "A": "A vacinação em massa da população contra o Schistosoma.",
+        "B": "A identificação de focos e a coleta de caramujos (pesquisa malacológica), orientação à comunidade sobre saneamento e evitar contato com coleções hídricas contaminadas, além de encaminhamento de casos suspeitos à unidade de saúde para diagnóstico (Kato-Katz) e tratamento.",
+        "C": "A administração domiciliar de praziquantel pelo ACE, sem prescrição médica.",
+        "D": "A aplicação de inseticidas de ação residual em domicílios da área de transmissão.",
+        "E": "O descarte de alimentos expostos nas residências da área endêmica."
+      },
+      "correta": "B",
+      "comentario": "Guia de Vigilância em Saúde/MS e Lei 11.350/2006, art. 4º, §1º, V: cabe ao ACE realizar ações de campo para pesquisa entomológica, MALACOLÓGICA e coleta de reservatórios de doenças. O controle da esquistossomose inclui vigilância malacológica (coleta de caramujos Biomphalaria), educação em saúde, saneamento básico, manejo ambiental e encaminhamento de casos suspeitos. Praziquantel é medicamento de uso sob prescrição e dispensação da rede de saúde; inseticidas e vacinas não são medidas contra a esquistossomose (não há vacina disponível).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-037",
+      "materia": "especificos",
+      "topico": "Doença de Chagas",
+      "enunciado": "Sobre a doença de Chagas (tripanossomíase americana), é CORRETO afirmar:",
+      "alternativas": {
+        "A": "O agente etiológico é o Trypanosoma cruzi, protozoário flagelado; no ciclo domiciliar os vetores são triatomíneos (barbeiros — ex.: Triatoma infestans, Panstrongylus megistus e Rhodnius prolixus), e a transmissão vetorial ocorre pelas fezes do barbeiro que contaminam o local da picada, a pele lesada ou mucosas.",
+        "B": "O agente é um vírus transmitido pela mordida de morcegos hematófagos.",
+        "C": "A transmissão ocorre exclusivamente por transfusão de sangue, não havendo transmissão vetorial.",
+        "D": "O reservatório exclusivo é o ser humano, sem participação de animais.",
+        "E": "O caramujo do gênero Biomphalaria é o hospedeiro intermediário do parasita."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: doença de Chagas — agente Trypanosoma cruzi. Vetores: triatomíneos (Triatoma infestans, Panstrongylus megistus, Rhodnius prolixus e outras espécies). Transmissão: vetorial (fezes do barbeiro), oral (alimentos contaminados, como açaí e caldo de cana — comum na Região Norte), congênita, transfusional e transplantes. Reservatórios: humanos e animais domésticos e silvestres (gambá, tatu). Manifestações: sinal de Romaña (edema palpebral), febre; forma crônica: cardiomiopatia, megaesôfago, megacólon. Controle: inseticidas, melhoria habitacional, vigilância vetorial.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-038",
+      "materia": "especificos",
+      "topico": "Doença de Chagas",
+      "enunciado": "Na vigilância da doença de Chagas na área de atuação do ACE, incluem-se:",
+      "alternativas": {
+        "A": "A aplicação de larvicides em criadouros de Aedes aegypti.",
+        "B": "A inspeção domiciliar para identificação de triatomíneos (barbeiros), coleta dos insetos para identificação, borrifação residual com inseticida nas unidades domiciliares positivas, orientação sobre melhoria das condições de habitação (vedação de rachaduras) e encaminhamento de moradores com sinais/sintomas à unidade de saúde.",
+        "C": "A coleta de amostras de sangue de todos os moradores a cada seis meses.",
+        "D": "A sacrifício de cães soropositivos da área.",
+        "E": "A instalação de criadouros de mosquitos palha para monitoramento."
+      },
+      "correta": "B",
+      "comentario": "Guia de Vigilância em Saúde/MS: o controle da transmissão vetorial baseia-se na identificação e controle dos triatomíneos intradomiciliares (inspeção, coleta, identificação taxonômica, borrifação com inseticidas de ação residual), melhoria habitacional (reboco, vedação de frestas), educação ambiental e vigilância entomológica continuada. Em áreas sem transmissão domiciliar estabelecida, mantém-se a vigilância passiva com postos de informação. O manejo do material químico é por equipe capacitada; o ACE participa das ações de campo e educativas.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-039",
+      "materia": "especificos",
+      "topico": "Dengue",
+      "enunciado": "Sobre a dengue, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "É causada por um bactéria do tipo espiroqueta transmitida por carrapatos do gênero Amblyomma.",
+        "B": "É causada pelo vírus da dengue (DENV; sorotipos 1 a 4 circulantes no Brasil), arbovirose transmitida principalmente pela fêmea do mosquito Aedes aegypti; o período de incubação varia de 3 a 15 dias (média de 5 a 6 dias), e o quadro típico inclui febre de início súbito, cefaleia, dor retro-orbitária e mialgia.",
+        "C": "É uma zoonose com reservatório exclusivo em aves silvestres, sem transmissão urbana.",
+        "D": "É doença parasitária transmitida por água contaminada com ovos de Schistosoma.",
+        "E": "Sua transmissão ocorre exclusivamente por contato sexual desprotegido."
+      },
+      "correta": "B",
+      "comentario": "Guia de Vigilância em Saúde/MS: dengue — agente vírus da dengue (DENV 1, 2, 3 e 4 circulantes no Brasil). Vetor principal: Aedes aegypti (A. albopictus é potencial). Incubação: 3 a 15 dias (média 5 a 6). Sintomas clássicos: febre alta de início súbito, cefaleia, dor retro-orbitária, mialgia, artralgia, exantema. Diagnóstico: prova do laço (triagem), plaquetopenia, testes NS1, ELISA, RT-PCR. Controle: eliminação de criadouros de Aedes, larvicidas, borrifação de inseticidas, educação e mobilização comunitária. Notificação compulsória.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-040",
+      "materia": "especificos",
+      "topico": "Dengue",
+      "enunciado": "Sobre a atuação do ACE no combate à dengue e o controle do vetor Aedes aegypti, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "O controle do Aedes aegypti depende exclusivamente do uso de inseticidas químicos em todo o território, dispensando ações de manejo ambiental.",
+        "B": "O ACE deve realizar visitas domiciliares para identificar e eliminar criadouros (água parada em vasos, pneus, caixas d'água, calhas e vasilhas), orientar a população sobre medidas de proteção e prevenção, realizar pesquisa larvária e participar de ações de bloqueio quando notificado caso suspeito, em articulação com a vigilância epidemiológica.",
+        "C": "A vacinação em massa contra a dengue é suficiente para controlar a transmissão, dispensando o controle vetorial.",
+        "D": "O ACE deve coletar amostras de sangue dos moradores para diagnóstico laboratorial de rotina.",
+        "E": "Fumar o interior das residências com tabaco é medida eficaz recomendada pelo Ministério da Saúde."
+      },
+      "correta": "B",
+      "comentario": "Guia de Vigilância em Saúde/MS e Lei 11.350/2006, art. 4º, §1º (inciso VII — controle químico e biológico, manejo ambiental e manejo integrado de vetores; inciso VI — cadastramento e atualização de imóveis): a eliminação de criadouros é a principal estratégia de controle (80% dos criadouros estão nos domicílios). Ações: visita domiciliar, inspeção em imóveis (incluindo terrenos baldios comerciais), eliminação ou tratamento de criadouros, larvicidas (quando indicado), orientação à comunidade, pesquisa larvária e ações de bloqueio de transmissão após notificação de caso suspeito/confirmado.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-041",
+      "materia": "especificos",
+      "topico": "Dengue",
+      "enunciado": "Sobre os sinais de alarme e as formas graves da dengue, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "Dor abdominal intensa e contínua, vômitos persistentes, sangramento, mucosas pálidas, hepatomegalia, aumento do hematócrito com queda de plaquetas e queda de pressão arterial são sinais de alarme que indicam a necessidade de avaliação/imediata assistência em unidade de saúde.",
+        "B": "A dengue grave ocorre apenas em pessoas com mais de 80 anos, não afetando crianças e adultos jovens.",
+        "C": "Petéquias e sangramentos são normais e esperados, não exigindo acompanhamento.",
+        "D": "O choque por dengue é sempre assintomático, detectável apenas por exames de imagem.",
+        "E": "Não existe dengue grave; todas as formas da doença são leves e autolimitadas."
+      },
+      "correta": "A",
+      "comentario": "Ministério da Saúde — Dengue: sinais e sintomas e classificação de risco (Guia de Vigilância em Saúde; Manual de Manejo de Dengue Grave): os sinais de alarme incluem dor abdominal intensa e contínua, vômitos persistentes, acúmulo de líquidos (ascite, derrame), sangramento, hipotensão postural, hepatomegalia, letargia/agitação, aumento de hematócrito com queda rápida de plaquetas. Dengue grave: choque, hemorragia grave e comprometimento grave de órgãos. A identificação precoce desses sinais pelo ACE, com encaminhamento à unidade de saúde, salva vidas.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-042",
+      "materia": "especificos",
+      "topico": "Febre Amarela",
+      "enunciado": "Sobre a febre amarela no Brasil, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É doença viral causada por vírus do gênero Flavivirus, transmitida por mosquitos; no ciclo silvestre, os vetores são mosquitos dos gêneros Haemagogus e Sabethes, tendo primatas não humanos como principais hospedeiros de amplificação; o último caso de febre amarela urbana no Brasil foi registrado em 1942.",
+        "B": "É transmitida por carrapatos do gênero Amblyomma, como a febre maculosa.",
+        "C": "É doença exclusivamente urbana, transmitida pelo Aedes aegypti no Brasil atual, não existindo ciclo silvestre.",
+        "D": "É causada por bactéria espiroqueta transmitida por contato com água contaminada.",
+        "E": "Não possui vacina disponível, sendo o controle exclusivamente vetorial."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: febre amarela — vírus do gênero Flavivirus (família Flaviviridae). Ciclo silvestre: vetores Haemagogus e Sabethes; macacos são hospedeiros de amplificação (a epizootia em primatas não humanos é importante alerta epidemiológico). Ciclo urbano (vetor Aedes aegypti): não há casos urbanos no Brasil desde 1942. Incubação: 3 a 6 dias. Forma grave: icterícia, manifestações hemorrágicas e insuficiência renal. Notificação compulsória imediata (suspeita). Vacina 17DD (dose única). Letalidade da forma grave: 20 a 50%.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-043",
+      "materia": "especificos",
+      "topico": "Febre Amarela",
+      "enunciado": "É medida de prevenção e controle da febre amarela:",
+      "alternativas": {
+        "A": "A vacinação com a vacina 17DD (dose única), a notificação imediata de casos suspeitos em humanos e de epizootias em primatas não humanos (macacos encontrados mortos), e a vigilância entomológica.",
+        "B": "O sacrifício de macacos em áreas endêmicas.",
+        "C": "A administração de soro antirrábico em moradores da área.",
+        "D": "A eliminação de criadouros de Aedes aegypti como medida única e suficiente.",
+        "E": "O uso de antibióticos profiláticos em toda a população."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: a vacina 17DD é a principal medida de prevenção (dose única confere proteção duradoura). A morte de macacos (epizootia) deve ser notificada imediatamente à vigilância — é o sentinela epidemiológico da circulação viral, dispensando qualquer agressão ou matança desses animais, que são protegidos. Casos humanos suspeitos exigem notificação imediata. Na atuação do ACE: orientação à população sobre vacinação, comunicação de epizootias e casos suspeitos.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-044",
+      "materia": "especificos",
+      "topico": "Febre Maculosa",
+      "enunciado": "Sobre a febre maculosa brasileira, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É causada por Rickettsia rickettsii, bactéria intracelular transmitida por carrapatos, principalmente o Amblyomma sculptum (o 'carrapato-estrela'); o homem é hospedeiro acidental; a transmissão ocorre pela picada do carrapato infectado, em geral após fixação prolongada; e o tratamento precoce com doxiciclina é decisivo, sendo a letalidade elevada sem tratamento.",
+        "B": "É causada por vírus transmitido pelo mosquito Aedes aegypti.",
+        "C": "É transmitida por pulgas de roedores, com reservatório exclusivo em gatos.",
+        "D": "Não possui tratamento, sendo sempre fatal, independentemente da abordagem.",
+        "E": "É doença parasitária intestinal transmitida por ingestão de carne bovina crua."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS (Febre Maculosa Brasileira): agente Rickettsia rickettsii (bactéria intracelular obrigatória, transmitida por carrapatos, sobretudo Amblyomma sculptum — nova denominação do complexo A. cajennense). Capivaras, equídeos e cães atuam como amplificadores; carrapatos mantêm o ciclo por transmissão transovarial. Incubação: 2 a 14 dias (média 7). Sintomas: febre alta, cefaleia, mialgia, exantema 2 a 5 dias após o início (macular de início nos pulsos/tornozelos, evoluindo centripetamente para petéquias). Tratamento: doxiciclina, iniciada precocemente (não aguardar confirmação). Letalidade sem tratamento: 30% ou mais.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-045",
+      "materia": "especificos",
+      "topico": "Febre Maculosa",
+      "enunciado": "São medidas de prevenção e controle da febre maculosa voltadas à população e à atuação do ACE:",
+      "alternativas": {
+        "A": "Uso de roupas que cubram o corpo, atravessar apenas trilhas abertas, uso de repelente, inspeção corporal após frequentar áreas de vegetação/pastagens, cuidados com capivaras e equídeos, controle de carrapatos e comunicação de casos suspeitos à vigilância (notificação compulsória).",
+        "B": "Evacuação definitiva de todos os municípios brasileiros com presença de carrapatos.",
+        "C": "Vacinação de rotina contra rickettsioses em toda a população.",
+        "D": "Proibição de banhos em rios e lagos urbanos.",
+        "E": "Eliminação de caixas d'água descobertas."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: prevenção da febre maculosa — evitar áreas infestadas por carrapatos, roupas protetoras (calças e mangas compridas, de preferência claras para facilitar a visualização), repelentes, inspeção e remoção de carrapatos o quanto antes, manejo ambiental (poda, limpeza de pastagens), controle de animais (capivaras, equinos, cães), atenção a trabalhadores rurais, turistas e moradores de margens de rios e lagoas. O ACE orienta a população, identifica áreas de risco e comunica casos suspeitos à autoridade sanitária (notificação compulsória).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-046",
+      "materia": "especificos",
+      "topico": "Influenza",
+      "enunciado": "Sobre a influenza (gripe), é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É causada por vírus influenza (tipos A, B, C e D; os tipos A e B são os de maior relevância em saúde pública), transmitida por gotículas respiratórias e contato com secreções; o período de incubação é curto (1 a 4 dias, média de 2); o início é súbito, com febre, mialgia, cefaleia e tosse seca; pode evoluir para complicações graves, como pneumonia.",
+        "B": "É bactéria transmitida por água contaminada, tratada com soro antiofídico.",
+        "C": "É arbovirose transmitida pelo Aedes aegypti, com febre e artralgia intensa.",
+        "D": "Não possui vacina, sendo os antibióticos a única medida preventiva.",
+        "E": "É doença fúngica oportunista restrita a pessoas imunocomprometidas."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS e Ministério da Saúde (Influenza — Manejo de Síndrome Gripal): agentes — vírus influenza A, B, C e D; o tipo A subdivide-se em subtipos (H1N1, H3N2 etc.). Transmissão: gotículas/aerossóis e contato direto/indireto com secreções (mãos, superfícies). Incubação: 1 a 4 dias (média 2). Quadro: início súbito, febre, mialgia, cefaleia, coriza, tosse seca, prostração; complicações: pneumonia viral/bacteriana, descompensação de doenças crônicas. Controle: vacinação anual (grupos prioritários), etiqueta respiratória, higiene das mãos, antiviral (oseltamivir) em casos graves/com risco. Casos de SRAG são de notificação compulsória.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-047",
+      "materia": "especificos",
+      "topico": "Influenza",
+      "enunciado": "São medidas de prevenção e controle da influenza:",
+      "alternativas": {
+        "A": "Vacinação anual contra a gripe para os grupos prioritários, higiene frequente das mãos, etiqueta respiratória (cobrir nariz e boca ao tossir/espirrar), evitar aglomerações em períodos de circulação viral e ventilação dos ambientes.",
+        "B": "Uso de repelentes tópicos em pernas e braços, como nas arboviroses.",
+        "C": "Controle químico de carrapatos e eliminação de roedores.",
+        "D": "Vacinação com a vacina 17DD (antiamarílica) a cada 10 anos.",
+        "E": "Uso de praziquantel em dose única como quimioprofilaxia."
+      },
+      "correta": "A",
+      "comentario": "Ministério da Saúde (Influenza — Manejo de Síndrome Gripal; Campanha Nacional de Vacinação contra a Influenza): a vacinação anual é a principal medida de prevenção (grupos prioritários: idosos, crianças, gestantes, puérperas, trabalhadores de saúde, indígenas, professores, doentes crônicos, entre outros). Complementam: higiene das mãos, etiqueta respiratória, isolamento relativo de casos, ventilação e antiviral nos casos indicados. As demais alternativas referem-se a arboviroses (repelente), febre maculosa (carrapatos), leptospirose (roedores), febre amarela (17DD) e esquistossomose (praziquantel).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-048",
+      "materia": "especificos",
+      "topico": "Chikungunya",
+      "enunciado": "Sobre a chikungunya, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É arbovirose causada pelo vírus chikungunya (CHIKV, um Alphavirus da família Togaviridae), transmitida por fêmeas de Aedes aegypti e Aedes albopictus; caracteriza-se por febre de início súbito e artralgia intensa e incapacitante, que pode persistir por meses ou anos (fase crônica), especialmente em idosos.",
+        "B": "É causada por bactéria do gênero Rickettsia, transmitida por carrapatos.",
+        "C": "É transmitida por água contaminada com cercárias de Schistosoma.",
+        "D": "Não acomete as articulações, manifestando-se apenas por diarreia.",
+        "E": "É exclusiva de regiões frias, não ocorrendo em áreas tropicais."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: chikungunya — vírus CHIKV (Alphavirus, Togaviridae). Vetores: Aedes aegypti e Aedes albopictus. Incubação: 1 a 12 dias (média 3 a 7). Sintomas: febre alta de início súbito, poliartralgia intensa e simétrica (mãos, punhos, tornozelos, pés), edema articular, exantema; fase crônica em 30 a 60% dos casos com persistência de artralgia por meses/anos. Diagnóstico: RT-PCR, sorologia (IgM/IgG). Controle: combate ao Aedes (mesmas medidas da dengue), proteção individual, mobilização comunitária. Letalidade baixa. Notificação compulsória.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-049",
+      "materia": "especificos",
+      "topico": "Chikungunya",
+      "enunciado": "O quadro clínico que distingue, classicamente, a chikungunya da dengue é:",
+      "alternativas": {
+        "A": "A presença de febre.",
+        "B": "A artralgia intensa e persistente, frequentemente incapacitante, podendo evoluir para fase crônica em idosos e em pessoas com comorbidades articulares.",
+        "C": "O exantema maculopapular.",
+        "D": "A dor retro-orbitária.",
+        "E": "A plaquetopenia."
+      },
+      "correta": "B",
+      "comentario": "Ministério da Saúde — diferenciação entre dengue, zika e chikungunya (Guia de Vigilância em Saúde): todas as três são arboviroses transmitidas pelo Aedes e podem cursar com febre e exantema. A chikungunya destaca-se pela artralgia intensa, simétrica e duradoura, por vezes incapacitante, que pode se cronificar. Na dengue, sobressaem febre alta, dor retro-orbitária, mialgia, plaquetopenia e possibilidade de formas graves hemorrágicas/choque; na zika, predominam exantema pruriginoso, febre baixa ou ausente, conjuntivite não purulenta e risco de síndrome congênita.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-050",
+      "materia": "especificos",
+      "topico": "Zika",
+      "enunciado": "Sobre a infecção pelo vírus Zika, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É causada por vírus do gênero Flavivirus, transmitido principalmente pela picada de fêmeas do mosquito Aedes aegypti; cerca de 80% dos casos são assintomáticos; quando sintomática, predomina febre baixa, exantema maculopapular pruriginoso, conjuntivite não purulenta e artralgia.",
+        "B": "É causada por bactéria transmitida por contato sexual exclusivo, sem vetor.",
+        "C": "Não possui nenhuma forma de transmissão além da picada do mosquito, sendo impossível a transmissão vertical.",
+        "D": "É transmitida exclusivamente pelo Culex, com quadros sempre graves.",
+        "E": "Não exige notificação compulsória em nenhuma hipótese."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: Zika — vírus ZIKV (Flavivirus, Flaviviridae). Vetor principal: Aedes aegypti. Outras formas: sexual, vertical (transplacentária — risco de síndrome congênita do Zika, incluindo microcefalia), transfusão e transplante. Incubação: 3 a 14 dias. Assintomática em ~80%; sintomática: febre baixa, exantema pruriginoso, conjuntivite não purulenta, mialgia/artralgia. Associação com síndrome de Guillain-Barré. Notificação compulsória (inclusive gestantes com suspeita, notificadas imediatamente). Controle: combate ao Aedes, preservativos, proteção de gestantes.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-051",
+      "materia": "especificos",
+      "topico": "Zika",
+      "enunciado": "O maior impacto em saúde pública da infecção pelo vírus Zika refere-se a:",
+      "alternativas": {
+        "A": "A ocorrência endêmica de febres hemorrágicas em adultos jovens.",
+        "B": "A síndrome de Guillain-Barré em todos os casos e a hepatite fulminante em crianças.",
+        "C": "A síndrome congênita do Zika (infecção fetal por transmissão vertical durante a gestação), que pode causar microcefalia e outras malformações do sistema nervoso central e do aparelho auditivo e visual.",
+        "D": "A falência renal em trabalhadores expostos a pesticidas.",
+        "E": "A mortalidade de 90% em idosos institucionalizados."
+      },
+      "correta": "C",
+      "comentario": "Ministério da Saúde e OMS: o vírus Zika atravessou a barreira placentária e causa a síndrome congênita do Zika — microcefalia, calcificações cerebrais, alterações oculares e auditivas e artrogripose. Neurotropicismo fetal evidente no surto brasileiro de 2015-2016. Gestantes com suspeita devem ser notificadas imediatamente e acompanhadas em pré-natal de alto risco; a prevenção baseia-se no combate ao Aedes e na proteção individual (repelentes, mosquiteiros, roupas) e sexual (preservativo) de gestantes e parceiros.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-052",
+      "materia": "especificos",
+      "topico": "Leptospirose",
+      "enunciado": "Sobre a leptospirose, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É causada por espiroquetas do gênero Leptospira, transmitida principalmente pelo contato da pele lesada ou mucosas com água, solo ou lama contaminados pela urina de animais infectados (sobretudo roedores, como a ratazana Rattus norvegicus), sendo enchentes um importante cenário de risco.",
+        "B": "É causada por vírus transmitido pelo mosquito Culex, tendo as aves como reservatório.",
+        "C": "É transmitida por picada de carrapatos Amblyomma em áreas rurais.",
+        "D": "É doença exclusiva de primatas silvestres, sem ocorrência urbana.",
+        "E": "Não possui relação com enchentes e saneamento, sendo sua transmissão exclusivamente alimentar."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: leptospirose — bactéria Leptospira interrogans e outras espécies patogênicas (espiroqueta). Reservatórios/hospedeiros: roedores sinantrópicos (Rattus norvegicus — ratazana) e outros animais (bovinos, suínos, cães). Transmissão: contato com água, solo, lama ou alimentos contaminados pela urina de animal infectado; pele lesada ou mucosas (ojos, nariz, boca). Incubação: 1 a 30 dias (média 5 a 14). Sintomas: febre, cefaleia, mialgia (panturrilhas), injeção conjuntival; forma grave: síndrome de Weil (icterícia, insuficiência renal e hemorragias). Notificação compulsória.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-053",
+      "materia": "especificos",
+      "topico": "Leptospirose",
+      "enunciado": "Após enchentes em um município, o ACE deve orientar a população, entre outras medidas:",
+      "alternativas": {
+        "A": "Entrar desprotegida nas águas e na lama para recuperar objetos, pois o vírus não sobrevive nessas condições.",
+        "B": "Evitar o contato com água e lama das enchentes, usar botas e luvas de borracha na limpeza, lavar e desinfetar com água sanitária (hipoclorito) superfícies, móveis e utensílios, e procurar a unidade de saúde em caso de febre, cefaleia, mialgia ou outros sintomas nos dias seguintes ao contato.",
+        "C": "Tomar antibióticos de forma preventiva por conta própria antes de qualquer contato com a água.",
+        "D": "Dar alimentos a roedores para que se afastem das casas.",
+        "E": "Suspender toda a vacinação infantil até o fim do período chuvoso."
+      },
+      "correta": "B",
+      "comentario": "Guia de Vigilância em Saúde/MS — leptospirose pós-enchentes: evitar contato com águas de enchente/lama; usar EPI (botas, luvas) na limpeza; remoção de lixo e entulhos; vedação de caixas d'água; destino adequado do lixo; controle de roedores; desinfecção de ambientes com água sanitária. Sintomas (febre, cefaleia, mialgia de panturrilhas, injeção conjuntival) exigem busca imediata da unidade de saúde — o tratamento precoce reduz a morbimortalidade. Notificação compulsória de casos suspeitos.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "esp-054",
+      "materia": "especificos",
+      "topico": "Leishmaniose Tegumentar",
+      "enunciado": "Sobre a leishmaniose tegumentar americana, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É causada por protozoários do gênero Leishmania (no Brasil, principalmente Leishmania braziliensis, L. guyanensis e L. amazonensis), transmitidos pela picada de fêmeas de flebotomíneos (mosquito-palha, ex.: Lutzomyia whitmani, L. intermedia); as lesões cutâneas são classicamente úlceras com borda elevada ('úlcera de Bauru'), com período de incubação de semanas a meses.",
+        "B": "É causada por bactéria transmitida por contato com lesões cutâneas de cães infectados.",
+        "C": "É transmitida por Aedes aegypti em áreas urbanas, com ciclo igual ao da dengue.",
+        "D": "Não possui vetor conhecido, sendo de transmissão exclusivamente congênita.",
+        "E": "Acomete apenas órgãos internos, sem lesões na pele."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: leishmaniose tegumentar americana — agentes Leishmania (Viannia) braziliensis, L. braziliensis guyanensis, L. amazonensis e outras espécies. Vetor: flebotomíneos (gênero Lutzomyia) — 'mosquito-palha' ou 'birigui'. Reservatórios: animais silvestres e domésticos (cão, roedores, marsupiais), além do próprio homem. Incubação: 2 semanas a 3 meses (média 1 a 3 meses). Diagnóstico: Intradermorreação de Montenegro, pesquisa direta do parasita, histopatologia, PCR, cultura. Tratamento: antimoniato de meglumina e outros esquemas. Controle: telagem, mosquiteiros, limpeza de quintais, manejo ambiental, EPI para trabalhadores de mata. Notificação compulsória.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-055",
+      "materia": "especificos",
+      "topico": "Leishmaniose Visceral",
+      "enunciado": "Sobre a leishmaniose visceral (calazar) no Brasil, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É causada pela Leishmania infantum (sin. L. chagasi), transmitida pela fêmea de Lutzomyia longipalpis (principal vetor no Brasil); o cão doméstico é o principal reservatório do parasita na área urbana; se não tratada, é potencialmente fatal, provocando febre prolongada, hepatoesplenomegalia e pancitopenia.",
+        "B": "É causada por Rickettsia e transmitida por carrapatos, com exantema centrípeto.",
+        "C": "O reservatório urbano exclusivo é o gambá, sendo o cão apenas hospedeiro acidental.",
+        "D": "É sempre autolimitada, nunca necessitando de tratamento.",
+        "E": "É transmitida pela água contaminada com cercárias de Schistosoma mansoni."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: leishmaniose visceral — agente Leishmania infantum (sin. L. chagasi). Vetor principal: Lutzomyia longipalpis ('mosquito-palha'; em algumas áreas, L. cruzi). Reservatório urbano: cão doméstico; silvestres: gambás, raposas. Incubação: 2 a 6 meses (média 2 a 4 meses). Sintomas: febre de evolução prolongada, esplenomegalia, hepatomegalia, emagrecimento, palidez, pancitopenia; letal se não tratada. Diagnóstico: sorologia (rK39, ELISA), punção de medula/baço/fígado, PCR; a Intradermorreação de Montenegro é geralmente negativa na doença ativa. Controle: detecção e tratamento de cães infectados (eutanásia conforme critério técnico), colar repelente, borrifação domiciliar com piretroides, telagem. Notificação compulsória.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-056",
+      "materia": "especificos",
+      "topico": "Malária",
+      "enunciado": "Sobre a malária no Brasil, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É causada por protozoários do gênero Plasmodium (no Brasil, principalmente P. vivax e P. falciparum; também P. malariae), transmitida pela picada de fêmeas de anofelinos, sobretudo Anopheles darlingi; a lesão básica é a febre periódica com calafrios, e o diagnóstico é feito classicamente pela gota espessa (microscopia).",
+        "B": "É causada por bactéria espiroqueta transmitida por carrapatos, com exantema centrífugo.",
+        "C": "É causada por vírus do gênero Flavivirus, transmitido por Aedes aegypti.",
+        "D": "É doença exclusiva da Região Sul, não ocorrendo na Amazônia.",
+        "E": "O reservatório principal é o caramujo Biomphalaria, e o diagnóstico é feito por Kato-Katz."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: malária — agentes Plasmodium vivax (mais frequente no Brasil), P. falciparum, P. malariae e P. ovale (raro; importado). Vetor: anofelinos — Anopheles darlingi (principal no Brasil). Incubação: P. falciparum 7 a 14 dias; P. vivax 12 a 30 dias (e formas hipnozoítas que podem causar recaídas meses após). Sintomas: febre periódica intermitente com calafrios (paroxismos), cefaleia, mialgia, anemia, esplenomegalia. Diagnóstico: gota espessa/distendido (microscopia), testes rápidos, PCR. Controle: tratamento oportuno e radical (primaquina para formas hepáticas de vivax), manejo ambiental, borrifação domiciliar, mosquiteiros impregnados, vigilância epidemiológica na Amazônia. Notificação compulsória.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-057",
+      "materia": "especificos",
+      "topico": "Malária",
+      "enunciado": "A atuação do ACE na prevenção e no controle da malária inclui:",
+      "alternativas": {
+        "A": "A identificação de criadouros de anofelinos e áreas de transmissão, orientação sobre uso de mosquiteiros impregnados com inseticida, roupas protetoras e repelentes, mobilização comunitária, encaminhamento de pessoas com febre e história de exposição à unidade de saúde para teste diagnóstico (gota espessa) e comunicação dos casos à vigilância (notificação compulsória).",
+        "B": "A administração de quinino em massa para toda a população do município.",
+        "C": "A eliminação de criadouros de Aedes aegypti como principal medida de controle da malária.",
+        "D": "A aplicação de carrapaticidas em bovinos em áreas de transmissão.",
+        "E": "A vacinação universal com a vacina 17DD."
+      },
+      "correta": "A",
+      "comentario": "Guia de Vigilância em Saúde/MS: o controle da malária combina diagnóstico e tratamento oportuno e completo (incluindo a primaquina para eliminar as formas hepáticas do P. vivax), mosquiteiros impregnados com inseticida de longa duração, telagem, manejo de criadouros de anofelinos, borrifação intradomiciliar com inseticida residual, uso de repelentes e roupas protetoras e mobilização social em áreas de transmissão (concentração amazônica). O ACE atua na vigilância entomológica, identificação de criadouros, educação e comunicação de casos suspeitos à autoridade sanitária.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "esp-058",
+      "materia": "especificos",
+      "topico": "COVID-19",
+      "enunciado": "Sobre a COVID-19, é CORRETO afirmar:",
+      "alternativas": {
+        "A": "É causada pelo vírus SARS-CoV-2 (um coronavírus), transmitido principalmente por gotículas e aerossóis respiratórios e pelo contato com superfícies contaminadas; o período de incubação é, em geral, de 2 a 14 dias (média de ~5 dias); pode cursar de forma assintomática até síndrome respiratória aguda grave (SRAG).",
+        "B": "É causada por bactéria do gênero Leptospira, transmitida por contato com urina de roedores.",
+        "C": "É transmitida exclusivamente pela picada de Aedes aegypti, sendo arbovirose.",
+        "D": "Não possui forma de transmissão entre pessoas, sendo zoonose de ocorrência exclusivamente animal.",
+        "E": "Não possui vacina no Brasil, sendo o isolamento a única medida disponível."
+      },
+      "correta": "A",
+      "comentario": "Ministério da Saúde (Protocolo de Manejo da COVID-19) e OMS: agente SARS-CoV-2 (coronavírus, família Coronaviridae). Transmissão: gotículas respiratórias, aerossóis (ambientes fechados) e contato com secreções/superfícies. Incubação: 2 a 14 dias (média ~5 dias). Quadro: assintomático a grave (febre, tosse, cansaço, anosmia/ageusia, hipoxemia, SRAG, óbito). Diagnóstico: RT-PCR, teste de antígeno. Controle: vacinação, máscara em ambientes de risco, etiqueta respiratória, ventilação, isolamento de casos. SRAG por coronavírus é de notificação compulsória.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-059",
+      "materia": "especificos",
+      "topico": "COVID-19",
+      "enunciado": "Entre as medidas de prevenção e controle da COVID-19, destacam-se:",
+      "alternativas": {
+        "A": "Vacinação conforme o calendário nacional, etiqueta respiratória, higiene das mãos com água e sabão ou álcool 70%, ventilação e arejamento dos ambientes, uso de máscara em ambientes fechados/aglomerados quando indicado e isolamento domiciliar dos casos suspeitos e confirmados.",
+        "B": "Controle químico de mosquitos e eliminação de criadouros de água parada.",
+        "C": "Uso de antimaláricos como profilaxia de rotina em toda a população.",
+        "D": "Vacinação única e definitiva da população com a vacina 17DD.",
+        "E": "Tratamento de todos os contactantes assintomáticos com antibióticos de largo espectro."
+      },
+      "correta": "A",
+      "comentario": "Ministério da Saúde (Guia de Vigilância em Saúde e protocolos da COVID-19): as medidas de prevenção e controle em serviços de saúde e na comunidade incluem vacinação, etiqueta respiratória, higienização das mãos, ventilação de ambientes, uso de máscaras quando indicado, isolamento de casos, rastreamento de contatos e vigilância laboratorial. As demais alternativas correspondem a arboviroses/dengue (B), malária (C), febre amarela (D) e não têm indicação para COVID-19 (E).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "esp-060",
+      "materia": "especificos",
+      "topico": "ACE – Integração com ACS e PNAB",
+      "enunciado": "Nos termos da Portaria nº 2.436/2017 (PNAB), sobre a atuação integrada de ACS e ACE, assinale a alternativa CORRETA:",
+      "alternativas": {
+        "A": "O ACE e o ACS devem ter atribuições totalmente estanques, sendo proibida qualquer integração entre as equipes de Atenção Básica e de vigilância.",
+        "B": "A PNAB orienta que as atividades específicas dos ACS e ACE devem ser integradas, seguindo o pressuposto de que Atenção Básica e Vigilância em Saúde devem se unir para adequada identificação de problemas de saúde e planejamento de estratégias de intervenção; o ACE, quando não houver equipe de AB/eSF, vincula-se à equipe de vigilância em saúde do município, sob supervisão técnica.",
+        "C": "O ACE atua exclusivamente em gabinete, sem ações de campo ou territorialização.",
+        "D": "A PNAB veda que o ACE participe de ações de vacinação animal ou de pesquisa entomológica.",
+        "E": "O ACS deve ser substituído pelo ACE em todas as suas atribuições, nos termos da PNAB."
+      },
+      "correta": "B",
+      "comentario": "Portaria nº 2.436/2017 (Anexo, item 4.2.6, alínea 'c', e disposições finais): as atividades específicas dos ACS e ACE devem ser integradas; há atribuições comuns (diagnóstico territorial, promoção, prevenção, visitas, registro, orientação, identificação de casos suspeitos, mobilização da comunidade) e atribuições específicas do ACE (ações de campo para pesquisa entomológica/malacológica/coleta de reservatórios; cadastramento/atualização de imóveis; mapas e croquis; controle químico/biológico, manejo ambiental; projetos de novas metodologias). Localidades sem eAB/eSF: o ACE vincula-se à equipe de vigilância em saúde do município, com supervisão técnica (alínea 'c', in fine).",
+      "dificuldade": "dificil"
+    }
+  ]
+}

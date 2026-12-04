@@ -1,0 +1,964 @@
+{
+  "questoes": [
+    {
+      "id": "leg-001",
+      "materia": "legislacao",
+      "topico": "Lei Orgânica de Porto Velho",
+      "enunciado": "Nos termos da Lei Orgânica do Município de Porto Velho, o Município de Porto Velho é:",
+      "alternativas": {
+        "A": "parte integrante e autônoma apenas do Estado de Rondônia, desvinculada da República Federativa do Brasil",
+        "B": "parte integrante do Estado de Rondônia, porém sem autonomia política, administrativa e financeira própria",
+        "C": "parte integrante e autônoma do Estado de Rondônia e da República Federativa do Brasil, regendo-se por sua Lei Orgânica e demais leis que adotar, observadas as Constituições Federal e Estadual",
+        "D": "uma unidade administrativa subordinada diretamente à União, sem vínculo com o Estado de Rondônia",
+        "E": "um ente federativo autônomo equiparado ao Estado e à União, nos termos da Constituição Estadual"
+      },
+      "correta": "C",
+      "comentario": "Lei Orgânica do Município de Porto Velho, art. 1º: o Município é parte integrante e autônoma do Estado de Rondônia e da República Federativa do Brasil, regendo-se por sua Lei Orgânica, observadas as Constituições Federal e Estadual.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-002",
+      "materia": "legislacao",
+      "topico": "Lei Orgânica de Porto Velho",
+      "enunciado": "Entre as competências privativas do Município de Porto Velho, previstas na sua Lei Orgânica, está a de:",
+      "alternativas": {
+        "A": "declarar guerra e celebrar a paz em nome da República Federativa do Brasil",
+        "B": "legislar sobre águas, energia, informática e telecomunicações",
+        "C": "legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual, no que couber",
+        "D": "emitir moeda e gerir o sistema financeiro nacional",
+        "E": "legislar sobre direito penal e direito eleitoral, no âmbito de seu território"
+      },
+      "correta": "C",
+      "comentario": "Lei Orgânica de Porto Velho, art. 7º, incisos X e XI: compete ao Município legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual, no que couber. Penal, eleitoral, emissão de moeda e telecomunicações são matérias da União.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-003",
+      "materia": "legislacao",
+      "topico": "Lei Orgânica de Porto Velho",
+      "enunciado": "Sobre a prestação de serviços públicos de interesse local pelo Município de Porto Velho, a Lei Orgânica dispõe que:",
+      "alternativas": {
+        "A": "podem ser prestados pela Câmara Municipal, independentemente de licitação",
+        "B": "podem ser prestados livremente por particulares, sem necessidade de licitação",
+        "C": "são da competência privativa da União",
+        "D": "devem ser prestados diretamente pelo Estado, sendo vedada a concessão ou permissão",
+        "E": "podem ser prestados diretamente ou sob regime de concessão ou permissão, sempre mediante licitação"
+      },
+      "correta": "E",
+      "comentario": "Lei Orgânica de Porto Velho, art. 7º, inciso V: compete ao Município organizar e prestar diretamente ou sob regime de concessão ou permissão os serviços públicos de interesse local, sempre através de licitação.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-004",
+      "materia": "legislacao",
+      "topico": "Lei Orgânica de Porto Velho",
+      "enunciado": "O processo legislativo municipal de Porto Velho compreende a elaboração dos seguintes atos, EXCETO:",
+      "alternativas": {
+        "A": "medidas provisórias",
+        "B": "decretos legislativos",
+        "C": "leis complementares à Lei Orgânica",
+        "D": "emenda à Lei Orgânica",
+        "E": "leis ordinárias"
+      },
+      "correta": "A",
+      "comentario": "Lei Orgânica de Porto Velho, art. 61: o processo legislativo no Município compreende a elaboração de emenda à Lei Orgânica, leis complementares, leis ordinárias, decretos legislativos e resoluções. Não há medida provisória no âmbito municipal portovelhense.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-005",
+      "materia": "legislacao",
+      "topico": "Lei Orgânica de Porto Velho",
+      "enunciado": "A Lei Orgânica de Porto Velho pode ser emendada mediante proposta, entre outros, de um terço, no mínimo, dos membros da Câmara Municipal. Sobre a sua aprovação, é correto afirmar que a proposta será discutida e votada em:",
+      "alternativas": {
+        "A": "turno único, por dois terços dos membros da Câmara",
+        "B": "dois turnos, com interstício mínimo de dez dias, considerando-se aprovada quando obtiver, em ambas as votações, o voto favorável de dois terços dos membros da Câmara",
+        "C": "três turnos, com interstício mínimo de dez dias, por maioria simples",
+        "D": "dois turnos, com interstício mínimo de cinco dias, por maioria absoluta",
+        "E": "turno único, por maioria simples dos presentes"
+      },
+      "correta": "B",
+      "comentario": "Lei Orgânica de Porto Velho, art. 62 (iniciativa: 1/3 dos vereadores, Prefeito, 50+ entidades associativas ou 5% dos eleitores) e art. 63: discussão e votação em dois turnos, interstício mínimo de dez dias, aprovação por dois terços dos membros da Câmara. A LO não pode ser emendada na vigência de intervenção federal ou estadual, estado de defesa ou estado de sítio.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "leg-006",
+      "materia": "legislacao",
+      "topico": "Lei Orgânica de Porto Velho",
+      "enunciado": "Segundo a Lei Orgânica de Porto Velho, constitui bem natural integrante do patrimônio do Município:",
+      "alternativas": {
+        "A": "o pirarucu do Baixo Madeira",
+        "B": "a onça-pintada do Vale do Jamari",
+        "C": "o tuiuiú do Rio Machado",
+        "D": "o boto que viva e habite nas águas do Rio Madeira e seus afluentes, nos limites do território do Município",
+        "E": "a arara-azul do Parque Nacional de Pacaás Novos"
+      },
+      "correta": "D",
+      "comentario": "Lei Orgânica de Porto Velho, art. 5º, inciso VII: o boto, que viva e habite nas águas do Rio Madeira e seus afluentes, nos limites do território do Município, é bem natural integrante do patrimônio municipal. Os demais animais citados não constam do dispositivo.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-007",
+      "materia": "legislacao",
+      "topico": "Regime Jurídico dos Servidores (LC 385/2010)",
+      "enunciado": "Conforme a Lei Complementar nº 385/2010 (Regime Jurídico dos Servidores Públicos Municipais de Porto Velho), são requisitos básicos para investidura em cargo público, entre outros:",
+      "alternativas": {
+        "A": "nacionalidade brasileira nata e idade mínima de 21 anos",
+        "B": "nacionalidade brasileira nata, escolaridade superior e residência mínima de 2 anos no Município",
+        "C": "idade mínima de 16 anos e quitação das obrigações eleitorais",
+        "D": "nacionalidade brasileira ou situação equivalente, idade mínima de 18 anos, gozo dos direitos políticos e quitação das obrigações militares e eleitorais",
+        "E": "gozo dos direitos políticos, escolaridade superior e aptidão física e mental"
+      },
+      "correta": "D",
+      "comentario": "LC 385/2010, art. 4º: requisitos básicos — nacionalidade brasileira ou situação equivalente; idade mínima de 18 anos; gozo dos direitos políticos; quitação das obrigações militares e eleitorais; escolaridade exigida para o cargo; aptidão física e mental. As atribuições do cargo podem justificar outros requisitos em lei (§ único).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-008",
+      "materia": "legislacao",
+      "topico": "Regime Jurídico dos Servidores (LC 385/2010)",
+      "enunciado": "Sobre o cargo em comissão, nos termos da LC 385/2010:",
+      "alternativas": {
+        "A": "é de livre nomeação e exoneração, preenchido, no percentual mínimo de cinquenta por cento, por servidores de cargo efetivo, destinando-se apenas às atribuições de direção, chefia e assessoramento",
+        "B": "é provido mediante concurso público e destina-se exclusivamente a atividades técnicas",
+        "C": "deve ser preenchido integralmente por servidores efetivos, sem limite de percentual",
+        "D": "é provido por eleição direta e confere estabilidade após três anos de exercício",
+        "E": "é privativo de brasileiros natos e exige escolaridade superior completa"
+      },
+      "correta": "A",
+      "comentario": "LC 385/2010, art. 2º, inciso II, alínea b: o cargo em comissão é de livre nomeação e exoneração, preenchido no percentual mínimo de 50% por servidores de cargo efetivo e destinado apenas às atribuições de direção, chefia e assessoramento. Função de confiança é exercida exclusivamente por servidores efetivos (inciso III).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-009",
+      "materia": "legislacao",
+      "topico": "Regime Jurídico dos Servidores (LC 385/2010)",
+      "enunciado": "Nos termos da LC 385/2010, são formas de provimento de cargo público todas as seguintes, EXCETO:",
+      "alternativas": {
+        "A": "reintegração e reversão",
+        "B": "remoção",
+        "C": "aproveitamento e readaptação",
+        "D": "recondução",
+        "E": "nomeação e promoção"
+      },
+      "correta": "B",
+      "comentario": "LC 385/2010, art. 7º: são formas de provimento a nomeação, a promoção, a reintegração, a reversão, o aproveitamento, a readaptação e a recondução. A remoção é deslocamento do servidor no âmbito do quadro (não provimento), tratada em capítulo próprio.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-010",
+      "materia": "legislacao",
+      "topico": "Regime Jurídico dos Servidores (LC 385/2010)",
+      "enunciado": "Segundo a LC 385/2010, o prazo para o servidor empossado entrar em exercício, contado da data da posse, é de:",
+      "alternativas": {
+        "A": "60 dias",
+        "B": "30 dias",
+        "C": "15 dias",
+        "D": "5 dias",
+        "E": "10 dias"
+      },
+      "correta": "C",
+      "comentario": "LC 385/2010, art. 16, § 1º: é de 15 dias o prazo para o servidor empossado entrar em exercício, contado da posse. Lembre-se: a posse ocorre no prazo de 30 dias contados da publicação do ato de provimento (art. 12, § 1º), e não havendo posse, o ato se torna sem efeito.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "leg-011",
+      "materia": "legislacao",
+      "topico": "Regime Jurídico dos Servidores (LC 385/2010)",
+      "enunciado": "O estágio probatório do servidor nomeado para cargo de provimento efetivo, nos termos da LC 385/2010, tem duração de:",
+      "alternativas": {
+        "A": "3 anos",
+        "B": "1 ano",
+        "C": "5 anos",
+        "D": "2 anos",
+        "E": "4 anos"
+      },
+      "correta": "A",
+      "comentario": "LC 385/2010, art. 23: ao entrar em exercício, o servidor nomeado para cargo efetivo fica sujeito a estágio probatório de 3 anos, avaliados os fatores assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade. Não aprovado, será exonerado ou, se estável, reconduzido ao cargo anterior.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-012",
+      "materia": "legislacao",
+      "topico": "Regime Jurídico dos Servidores (LC 385/2010)",
+      "enunciado": "Constitui dever do servidor municipal de Porto Velho, segundo a LC 385/2010:",
+      "alternativas": {
+        "A": "guardar sigilo apenas sobre assuntos da sua chefia imediata",
+        "B": "zelar pelo patrimônio público apenas quando expressamente designado",
+        "C": "representar contra ilegalidade somente através de meio de comunicação social",
+        "D": "cumprir as ordens superiores, exceto quando manifestamente ilegais",
+        "E": "cumprir toda e qualquer ordem superior, ainda que manifestamente ilegal"
+      },
+      "correta": "D",
+      "comentario": "LC 385/2010, art. 140, inciso IV: o servidor deve cumprir as ordens superiores, exceto quando manifestamente ilegais. Deve, ainda, observar as normas legais, atender com presteza ao público, levar ao conhecimento da autoridade superior as irregularidades de que tiver conhecimento e representar contra ilegalidade, omissão ou abuso de poder (via hierárquica).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-013",
+      "materia": "legislacao",
+      "topico": "Regime Jurídico dos Servidores (LC 385/2010)",
+      "enunciado": "Conforme a LC 385/2010, a responsabilidade administrativa do servidor será afastada no caso de:",
+      "alternativas": {
+        "A": "arquivamento do inquérito policial",
+        "B": "absolvição criminal que negue a existência do fato ou sua autoria",
+        "C": "pagamento de indenização ao erário",
+        "D": "absolvição criminal por falta de provas",
+        "E": "prescrição da pretensão punitiva no juízo criminal"
+      },
+      "correta": "B",
+      "comentario": "LC 385/2010, art. 150: as sanções civis, penais e administrativas podem cumular-se e são independentes. O art. 151 prevê que a responsabilidade administrativa só é afastada quando a absolvição criminal negar a existência do fato ou a sua autoria. As esferas são independentes entre si.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "leg-014",
+      "materia": "legislacao",
+      "topico": "CF/88 – Princípios fundamentais (arts. 1º a 4º)",
+      "enunciado": "Nos termos do art. 1º da Constituição Federal de 1988, são fundamentos da República Federativa do Brasil todos os seguintes, EXCETO:",
+      "alternativas": {
+        "A": "a erradicação da pobreza e da marginalização",
+        "B": "a cidadania e a dignidade da pessoa humana",
+        "C": "os valores sociais do trabalho e da livre iniciativa",
+        "D": "o pluralismo político",
+        "E": "a soberania"
+      },
+      "correta": "A",
+      "comentario": "CF/88, art. 1º: fundamentos — soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político. A erradicação da pobreza e da marginalização e a redução das desigualdades sociais e regionais são objetivos fundamentais (art. 3º, inciso III), não fundamentos.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-015",
+      "materia": "legislacao",
+      "topico": "CF/88 – Princípios fundamentais (arts. 1º a 4º)",
+      "enunciado": "De acordo com o art. 2º da Constituição Federal de 1988, são Poderes da União, independentes e harmônicos entre si:",
+      "alternativas": {
+        "A": "o Legislativo, o Executivo e o Ministério Público",
+        "B": "o Executivo, o Legislativo e os Tribunais de Contas",
+        "C": "o Legislativo, o Executivo e o Judiciário",
+        "D": "o Executivo, o Judiciário e o Tribunal de Contas",
+        "E": "o Legislativo, o Judiciário e a Defensoria Pública"
+      },
+      "correta": "C",
+      "comentario": "CF/88, art. 2º: são Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário. O Ministério Público e os Tribunais de Contas exercem funções essenciais à justiça/controle, mas não são Poderes da União.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-016",
+      "materia": "legislacao",
+      "topico": "CF/88 – Princípios fundamentais (arts. 1º a 4º)",
+      "enunciado": "Constitui objetivo fundamental da República Federativa do Brasil, nos termos do art. 3º da Constituição Federal de 1988:",
+      "alternativas": {
+        "A": "construir uma sociedade livre, justa e solidária",
+        "B": "promover a concentração de renda para acelerar o desenvolvimento",
+        "C": "garantir a supremacia do interesse privado sobre o público",
+        "D": "assegurar a intervenção estatal irrestrita na vida privada",
+        "E": "estabelecer a censura prévia para garantir a ordem pública"
+      },
+      "correta": "A",
+      "comentario": "CF/88, art. 3º, inciso I: constitui objetivo fundamental construir uma sociedade livre, justa e solidária. Também: garantir o desenvolvimento nacional (II); erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais (III); promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação (IV).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-017",
+      "materia": "legislacao",
+      "topico": "CF/88 – Direitos individuais (art. 5º)",
+      "enunciado": "Segundo o caput do art. 5º da Constituição Federal de 1988, todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à:",
+      "alternativas": {
+        "A": "saúde",
+        "B": "educação",
+        "C": "propriedade",
+        "D": "moradia",
+        "E": "previdência"
+      },
+      "correta": "C",
+      "comentario": "CF/88, art. 5º, caput: são garantidos a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade. Educação, saúde, moradia e previdência são direitos sociais (art. 6º), embora também fundamentais.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-018",
+      "materia": "legislacao",
+      "topico": "CF/88 – Direitos individuais (art. 5º)",
+      "enunciado": "Ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei. Esse enunciado do art. 5º, inciso II, da Constituição Federal consagra o princípio da:",
+      "alternativas": {
+        "A": "anterioridade tributária",
+        "B": "presunção de inocência",
+        "C": "irretroatividade da lei penal",
+        "D": "legalidade",
+        "E": "indelegabilidade de jurisdição"
+      },
+      "correta": "D",
+      "comentario": "CF/88, art. 5º, inciso II: ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei — consagra o princípio da legalidade, aplicável não apenas ao direito penal, mas a todas as obrigações impostas pelo Estado.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-019",
+      "materia": "legislacao",
+      "topico": "CF/88 – Direitos sociais (arts. 6º e 7º)",
+      "enunciado": "Nos termos do art. 6º da Constituição Federal de 1988, são direitos sociais:",
+      "alternativas": {
+        "A": "vida, liberdade, igualdade, segurança e propriedade",
+        "B": "educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados",
+        "C": "voto secreto, alistamento eleitoral e elegibilidade",
+        "D": "livre iniciativa, propriedade privada e concorrência",
+        "E": "soberania, cidadania e dignidade da pessoa humana"
+      },
+      "correta": "B",
+      "comentario": "CF/88, art. 6º: são direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância e a assistência aos desamparados. A redação foi ampliada pelas EC 26/2000, 64/2010 e 90/2015 (moradia, transporte e alimentação).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-020",
+      "materia": "legislacao",
+      "topico": "CF/88 – Municípios (arts. 29 a 31)",
+      "enunciado": "Nos termos do art. 29 da Constituição Federal de 1988, o Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por:",
+      "alternativas": {
+        "A": "maioria simples dos membros da Câmara Municipal, que a promulgará",
+        "B": "dois terços dos membros da Câmara Municipal, promulgada pelo Prefeito",
+        "C": "maioria absoluta dos membros da Câmara Municipal, promulgada pelo Prefeito",
+        "D": "unanimidade dos membros da Câmara Municipal",
+        "E": "dois terços dos membros da Câmara Municipal, que a promulgará"
+      },
+      "correta": "E",
+      "comentario": "CF/88, art. 29, caput: a lei orgânica é votada em dois turnos, com interstício mínimo de dez dias, aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos na CF e na Constituição do respectivo Estado.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-021",
+      "materia": "legislacao",
+      "topico": "CF/88 – Municípios (arts. 29 a 31)",
+      "enunciado": "Nos termos do art. 29 da Constituição Federal de 1988, a eleição do Prefeito, do Vice-Prefeito e dos Vereadores ocorre para mandato de:",
+      "alternativas": {
+        "A": "quatro anos",
+        "B": "três anos",
+        "C": "cinco anos",
+        "D": "seis anos",
+        "E": "dois anos"
+      },
+      "correta": "A",
+      "comentario": "CF/88, art. 29, inciso I: eleição do Prefeito, do Vice-Prefeito e dos Vereadores para mandato de quatro anos, mediante pleito direto e simultâneo realizado em todo o País. A posse do Prefeito e do Vice-Prefeito ocorre no dia 1º de janeiro do ano subsequente ao da eleição (inciso III).",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-022",
+      "materia": "legislacao",
+      "topico": "CF/88 – Municípios (arts. 29 a 31)",
+      "enunciado": "Não é competência dos Municípios, nos termos do art. 30 da Constituição Federal de 1988:",
+      "alternativas": {
+        "A": "suplementar a legislação federal e a estadual, no que couber",
+        "B": "legislar privativamente sobre direito penal e direito processual penal",
+        "C": "criar, organizar e suprimir distritos, observada a legislação estadual",
+        "D": "legislar sobre assuntos de interesse local",
+        "E": "instituir e arrecadar os tributos de sua competência, bem como aplicar as suas rendas"
+      },
+      "correta": "B",
+      "comentario": "CF/88, art. 30: compete ao Município legislar sobre assuntos de interesse local; suplementar a legislação federal e estadual no que couber; instituir e arrecadar tributos de sua competência; criar, organizar e suprimir distritos. Direito penal e processual penal são de competência privativa da União (art. 22, I).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-023",
+      "materia": "legislacao",
+      "topico": "CF/88 – Municípios (arts. 29 a 31)",
+      "enunciado": "Nos termos do art. 31 da Constituição Federal de 1988, a fiscalização do Município será exercida:",
+      "alternativas": {
+        "A": "pela Câmara Municipal, mediante controle externo, com o auxílio do Tribunal de Contas do Estado ou do órgão competente",
+        "B": "pela Controladoria-Geral da União, em controle interno",
+        "C": "pelo Ministério Público Federal, exclusivamente",
+        "D": "pelo Tribunal de Contas da União, com exclusividade",
+        "E": "pelo próprio Poder Executivo municipal, em autocontrole"
+      },
+      "correta": "A",
+      "comentario": "CF/88, art. 31: a fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, com o auxílio do Tribunal de Contas do Estado ou do órgão competente; as contas do Prefeito e da Câmara serão julgadas pela Câmara (art. 71) à vista da apreciação do Tribunal de Contas.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-024",
+      "materia": "legislacao",
+      "topico": "CF/88 – Administração Pública (art. 37)",
+      "enunciado": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência. A sigla LIMPE representa:",
+      "alternativas": {
+        "A": "legalidade, impessoalidade, moralidade, publicidade e eficiência",
+        "B": "licitação, impessoalidade, moralidade, publicidade e economicidade",
+        "C": "legalidade, impessoalidade, mérito, probidade e eficiência",
+        "D": "legalidade, imparcialidade, moralidade, privacidade e eficácia",
+        "E": "legalidade, independência, moralidade, publicidade e economicidade"
+      },
+      "correta": "A",
+      "comentario": "CF/88, art. 37, caput: a administração pública direta e indireta de qualquer dos Poderes obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE). A eficiência foi incluída pela Emenda Constitucional nº 19/1998.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-025",
+      "materia": "legislacao",
+      "topico": "CF/88 – Administração Pública (art. 37)",
+      "enunciado": "Nos termos do art. 37, inciso III, da Constituição Federal de 1988, o prazo de validade do concurso público será de:",
+      "alternativas": {
+        "A": "até 3 anos, improrrogável",
+        "B": "até 4 anos, prorrogável uma única vez por igual período",
+        "C": "até 2 anos, prorrogável indefinidamente",
+        "D": "até 1 ano, prorrogável uma única vez por igual período",
+        "E": "até 2 anos, prorrogável uma única vez por igual período"
+      },
+      "correta": "E",
+      "comentario": "CF/88, art. 37, incisos II e III: a investidura em cargo ou emprego público depende de aprovação prévia em concurso público (ressalvados os cargos em comissão), e o prazo de validade do concurso será de até 2 anos, prorrogável uma única vez, por igual período.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-026",
+      "materia": "legislacao",
+      "topico": "CF/88 – Administração Pública (art. 37)",
+      "enunciado": "Nos termos do art. 37, inciso XI, da Constituição Federal de 1988, o teto remuneratório dos servidores públicos de todos os entes federativos é o:",
+      "alternativas": {
+        "A": "valor fixado anualmente pelo Congresso Nacional, sem critério constitucional",
+        "B": "subsídio do Presidente da República",
+        "C": "salário mínimo nacional multiplicado por cem",
+        "D": "subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal",
+        "E": "subsídio do Prefeito do maior Município do País"
+      },
+      "correta": "D",
+      "comentario": "CF/88, art. 37, inciso XI: a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, ativos e inativos, e ainda as vantagens de qualquer espécie, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-027",
+      "materia": "legislacao",
+      "topico": "CF/88 – Administração Pública (arts. 38 e 39; art. 41)",
+      "enunciado": "Nos termos do art. 41 da Constituição Federal de 1988, o servidor público nomeado para cargo de provimento efetivo em virtude de concurso adquire estabilidade:",
+      "alternativas": {
+        "A": "na data da posse",
+        "B": "após 1 ano de efetivo exercício",
+        "C": "após 2 anos de efetivo exercício",
+        "D": "após 5 anos de efetivo exercício",
+        "E": "após 3 anos de efetivo exercício"
+      },
+      "correta": "E",
+      "comentario": "CF/88, art. 41: a estabilidade é adquirida após 3 anos de efetivo exercício, mediante avaliação especial de desempenho (Emenda 19/98). O servidor estável só perde o cargo: em virtude de sentença judicial transitada em julgado; mediante processo administrativo em que lhe seja assegurada ampla defesa; ou mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-028",
+      "materia": "legislacao",
+      "topico": "Lei 14.133/2021 – Visão geral",
+      "enunciado": "A Lei nº 14.133/2021 dispõe sobre:",
+      "alternativas": {
+        "A": "o processo administrativo no âmbito da administração pública federal",
+        "B": "a organização da Advocacia-Geral da União",
+        "C": "as normas gerais sobre consórcios públicos",
+        "D": "o regime jurídico único dos servidores públicos da União",
+        "E": "licitações e contratos administrativos no âmbito da Administração Pública direta e indireta de todos os Poderes e entes federativos"
+      },
+      "correta": "E",
+      "comentario": "Lei 14.133/2021, art. 1º: aplica-se às licitações e contratos administrativos no âmbito da Administração Direta, Autárquica e Fundacional de todos os Poderes e entes federados; subsidiariamente, aos fundos especiais e demais entidades controladas. Substituiu a Lei 8.666/93, a Lei do Pregão (10.520/2002) e o RDC (12.462/2011), revogadas integralmente a partir de 30/12/2023.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-029",
+      "materia": "legislacao",
+      "topico": "Lei 14.133/2021 – Modalidades",
+      "enunciado": "Nos termos do art. 28 da Lei 14.133/2021, são modalidades de licitação:",
+      "alternativas": {
+        "A": "convite, tomada de preços, concorrência, pregão e concurso",
+        "B": "pregão, tomada de preços, concorrência e leilão",
+        "C": "pregão, concorrência, concurso, leilão e diálogo competitivo",
+        "D": "concorrência, concurso, leilão e consulta",
+        "E": "pregão, convite, diálogo competitivo e concurso"
+      },
+      "correta": "C",
+      "comentario": "Lei 14.133/2021, art. 28: são modalidades de licitação o pregão, a concorrência, o concurso, o leilão e o diálogo competitivo. É vedada a criação de outras modalidades ou a combinação das existentes (§ 2º). Convite e tomada de preços eram modalidades da antiga Lei 8.666/93 e foram extintos.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-030",
+      "materia": "legislacao",
+      "topico": "Lei 14.133/2021 – Pregão",
+      "enunciado": "Sobre o pregão na Lei 14.133/2021, é correto afirmar:",
+      "alternativas": {
+        "A": "é modalidade aplicável apenas a obras e serviços de engenharia especiais",
+        "B": "tem como critério de julgamento obrigatoriamente a melhor técnica",
+        "C": "é modalidade opcional, cabível apenas para obras de grande porte",
+        "D": "é modalidade obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento pode ser o de menor preço ou o de maior desconto",
+        "E": "é exclusivo da União, sendo vedado aos Municípios"
+      },
+      "correta": "D",
+      "comentario": "Lei 14.133/2021, art. 6º, inciso XLI: pregão é a modalidade de licitação obrigatória para aquisição de bens e serviços comuns, cujo critério de julgamento pode ser o de menor preço ou o de maior desconto. O art. 29 estabelece que pregão e concorrência seguem o rito comum, adotando-se o pregão quando o objeto possui padrões de desempenho e qualidade objetivamente definidos.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-031",
+      "materia": "legislacao",
+      "topico": "Lei 14.133/2021 – Contratação direta",
+      "enunciado": "Sobre dispensa e inexigibilidade de licitação na Lei 14.133/2021, é correto afirmar:",
+      "alternativas": {
+        "A": "a dispensa ocorre quando a competição é inviável; a inexigibilidade ocorre nas hipóteses de valor baixo",
+        "B": "a inexigibilidade ocorre quando a competição é inviável, como na aquisição de materiais ou serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivo; a dispensa ocorre nas hipóteses previstas em lei, ainda que viável a competição",
+        "C": "a dispensa somente é admitida para contratações acima de R$ 10 milhões",
+        "D": "tanto a dispensa quanto a inexigibilidade exigem prévia licitação fracassada",
+        "E": "a inexigibilidade depende sempre de autorização do Tribunal de Contas"
+      },
+      "correta": "B",
+      "comentario": "Lei 14.133/2021, art. 74: é inexigível a licitação quando inviável a competição (produtor exclusivo, profissional do setor artístico, serviços técnicos especializados de natureza singular etc.). O art. 75 enumera as hipóteses de dispensa (valor inferior a R$ 100 mil para obras e serviços de engenharia; R$ 50 mil para outros serviços e compras; emergência; guerra etc.). Ambas exigem processo instruído (art. 72) e publicação em sítio oficial.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "leg-032",
+      "materia": "legislacao",
+      "topico": "Lei 14.133/2021 – Princípios",
+      "enunciado": "Entre os princípios que regem as licitações e contratos, nos termos do art. 5º da Lei 14.133/2021, encontram-se:",
+      "alternativas": {
+        "A": "legalidade, impessoalidade, moralidade, publicidade, eficiência, planejamento, transparência, motivação, segurança jurídica e desenvolvimento nacional sustentável",
+        "B": "celeridade, economicidade e privilégio do contratado nacional",
+        "C": "legalidade, pessoalidade, sigilo e livre convicção do pregoeiro",
+        "D": "supremacia do interesse privado e autonomia da vontade",
+        "E": "sigilo, discricionariedade irrestrita, pessoalidade e conveniência"
+      },
+      "correta": "A",
+      "comentario": "Lei 14.133/2021, art. 5º: as licitações observarão, entre outros, os princípios da legalidade, impessoalidade, moralidade, publicidade, eficiência, segurança jurídica, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, razoabilidade, proporcionalidade, celeridade, economicidade, e o desenvolvimento nacional sustentável.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-033",
+      "materia": "legislacao",
+      "topico": "LAI – Lei 12.527/2011",
+      "enunciado": "Nos termos da Lei nº 12.527/2011 (Lei de Acesso à Informação), os procedimentos nela previstos destinam-se a assegurar o direito fundamental de acesso à informação e devem ser executados com observância de qual diretriz central?",
+      "alternativas": {
+        "A": "a restrição de acesso aos órgãos de controle interno",
+        "B": "a obrigatoriedade de autorização judicial para todo acesso",
+        "C": "a publicidade como preceito geral e o sigilo como exceção",
+        "D": "o sigilo como preceito geral e a publicidade como exceção",
+        "E": "a divulgação apenas mediante solicitação fundamentada"
+      },
+      "correta": "C",
+      "comentario": "Lei 12.527/2011, art. 3º, inciso I: observância da publicidade como preceito geral e do sigilo como exceção; inciso II: divulgação de informações de interesse público independentemente de solicitações. A LAI regulamenta o art. 5º, inciso XXXIII, da CF/88.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-034",
+      "materia": "legislacao",
+      "topico": "LAI – Lei 12.527/2011",
+      "enunciado": "Não sendo possível conceder o acesso imediato à informação disponível, o órgão ou entidade que receber o pedido deverá, nos termos da LAI, em prazo não superior a:",
+      "alternativas": {
+        "A": "20 dias, prorrogável por mais 10 dias, mediante justificativa expressa",
+        "B": "5 dias úteis, sem prorrogação",
+        "C": "60 dias, prorrogável por mais 30 dias",
+        "D": "30 dias, prorrogável por mais 30 dias",
+        "E": "10 dias, sem possibilidade de prorrogação"
+      },
+      "correta": "A",
+      "comentario": "Lei 12.527/2011, art. 11, § 1º: não sendo possível conceder o acesso imediato, o órgão deverá, em prazo não superior a 20 dias, comunicar a data, local e modo de consulta ou conceder a informação; o prazo pode ser prorrogado por mais 10 dias, mediante justificativa expressa (art. 11, § 2º), devendo o requerente ser cientificado.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-035",
+      "materia": "legislacao",
+      "topico": "LAI – Lei 12.527/2011",
+      "enunciado": "No caso de indeferimento de acesso à informação, o interessado pode interpor recurso, nos termos da LAI, no prazo de:",
+      "alternativas": {
+        "A": "48 horas, dirigido ao Chefe do Poder Executivo",
+        "B": "5 dias, dirigido diretamente ao Poder Judiciário",
+        "C": "30 dias, dirigido ao Ministério Público",
+        "D": "15 dias, dirigido ao Tribunal de Contas",
+        "E": "10 dias, dirigido à autoridade hierarquicamente superior à que exarou a decisão impugnada"
+      },
+      "correta": "E",
+      "comentario": "Lei 12.527/2011, art. 15: o recurso é interposto no prazo de 10 dias da ciência da decisão, dirigido à autoridade hierarquicamente superior à que exarou a decisão impugnada, que deverá se manifestar em 5 dias. Permanecendo a negativa no âmbito do Executivo federal, cabe recurso à Controladoria-Geral da União (art. 16). O pedido não pode exigir motivação (art. 10, § 3º), e a identificação não pode inviabilizar a solicitação (art. 10, § 1º).",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "leg-036",
+      "materia": "legislacao",
+      "topico": "LAI – Lei 12.527/2011",
+      "enunciado": "Segundo a LAI, a informação classificada como ultrassecreta tem prazo máximo de restrição ao acesso de:",
+      "alternativas": {
+        "A": "25 anos",
+        "B": "15 anos",
+        "C": "10 anos",
+        "D": "5 anos",
+        "E": "50 anos"
+      },
+      "correta": "A",
+      "comentario": "Lei 12.527/2011, art. 24, § 1º: os prazos máximos de restrição são — ultrassecreta: 25 anos; secreta: 15 anos; reservada: 5 anos. Findo o prazo, a informação torna-se de acesso público. Somente podem ser classificadas como ultrassecretas e secretas autoridades definidas em lei; o sigilo não pode ser imposto a documento que trata de violação de direitos humanos.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-037",
+      "materia": "legislacao",
+      "topico": "LBI – Lei 13.146/2015",
+      "enunciado": "Nos termos do art. 2º da Lei Brasileira de Inclusão (Lei nº 13.146/2015), considera-se pessoa com deficiência aquela que tem:",
+      "alternativas": {
+        "A": "impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas",
+        "B": "incapacidade para os atos da vida civil, ainda que transitória",
+        "C": "impedimento de natureza física ou mental incapacitante para o trabalho, atestado por perícia judicial",
+        "D": "qualquer limitação de mobilidade, ainda que temporária, que exija atendimento prioritário",
+        "E": "incapacidade civil absoluta reconhecida por sentença"
+      },
+      "correta": "A",
+      "comentario": "Lei 13.146/2015, art. 2º: pessoa com deficiência é a que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial que, em interação com uma ou mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas. O modelo adotado é o biopsicossocial, e não o meramente médico.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "leg-038",
+      "materia": "legislacao",
+      "topico": "LBI – Lei 13.146/2015",
+      "enunciado": "Nos termos do art. 6º da Lei Brasileira de Inclusão, a deficiência:",
+      "alternativas": {
+        "A": "suspende a capacidade de fato, mas não a de direito",
+        "B": "afeta a plena capacidade civil apenas para casamento e união estável",
+        "C": "impede o exercício de direitos políticos enquanto perdurar",
+        "D": "não afeta a plena capacidade civil da pessoa, inclusive para casar-se e constituir união estável, exercer direitos sexuais e reprodutivos e decidir sobre o número de filhos",
+        "E": "exige, sempre, a curatela como regra geral"
+      },
+      "correta": "D",
+      "comentario": "Lei 13.146/2015, art. 6º: a deficiência não afeta a plena capacidade civil da pessoa, inclusive para casar-se e constituir união estável; exercer direitos sexuais e reprodutivos; decidir sobre o número de filhos; exercer o direito à guarda, à tutela, à curatela e à adoção. A curatela deve ser proporcional e pelo menor tempo possível (art. 84 e seguintes).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-039",
+      "materia": "legislacao",
+      "topico": "LBI – Lei 13.146/2015",
+      "enunciado": "Nos termos do art. 4º da Lei Brasileira de Inclusão, a pessoa com deficiência tem direito à igualdade de oportunidades com as demais pessoas e:",
+      "alternativas": {
+        "A": "não sofrerá discriminação apenas no âmbito da saúde pública",
+        "B": "dependerá sempre de laudo médico para exercer direitos",
+        "C": "sofrerá discriminação apenas quando houver prejuízo econômico comprovado",
+        "D": "não sofrerá nenhuma espécie de discriminação; considera-se discriminação toda forma de distinção, restrição ou exclusão, por ação ou omissão, que tenha o propósito ou o efeito de prejudicar, impedir ou anular o reconhecimento ou o exercício de direitos",
+        "E": "terá tratamento diferenciado obrigatório em toda situação, ainda que desnecessário"
+      },
+      "correta": "D",
+      "comentario": "Lei 13.146/2015, art. 4º, caput e § 1º: a pessoa com deficiência tem direito à igualdade de oportunidades com as demais pessoas e não sofrerá nenhuma espécie de discriminação. Discriminação é toda forma de distinção, restrição ou exclusão, por ação ou omissão, com propósito ou efeito de prejudicar, impedir ou anular direitos. Negar adaptações razoáveis também constitui discriminação (art. 4º, § 1º).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "leg-040",
+      "materia": "legislacao",
+      "topico": "LBI – Lei 13.146/2015",
+      "enunciado": "Sobre o Estatuto da Pessoa com Deficiência, é correto afirmar:",
+      "alternativas": {
+        "A": "é a Convenção Internacional sobre os Direitos das Pessoas com Deficiência, sem internalização no Brasil",
+        "B": "é a Lei nº 7.853, de 1989, revogada integralmente em 2015",
+        "C": "é a Lei nº 10.098, de 2000, que trata exclusivamente de acessibilidade arquitetônica",
+        "D": "é decreto do Poder Executivo sem status legal",
+        "E": "é a Lei nº 13.146, de 6 de julho de 2015, que institui a Lei Brasileira de Inclusão da Pessoa com Deficiência, também conhecida como Estatuto da Pessoa com Deficiência, assegurando e promovendo o exercício dos direitos e liberdades fundamentais pelas pessoas com deficiência, visando à sua inclusão social e cidadania"
+      },
+      "correta": "E",
+      "comentario": "Lei 13.146/2015: a Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência) regulamenta internamente a Convenção sobre os Direitos das Pessoas com Deficiência (ONU), internalizada pelo Decreto nº 6.949/2009, com status de emenda constitucional. A Lei 7.853/89 continua em vigor no que não conflita; a Lei 10.098/2000 trata de acessibilidade.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-001",
+      "materia": "conhecimentos-gerais",
+      "topico": "Porto Velho e Rondônia – história",
+      "enunciado": "A origem do núcleo de Porto Velho está associada à construção, no início do século XX, de uma ferrovia que ligava o Alto Rio Madeira, na região de Porto Velho, a Guajará-Mirim, no Alto Rio Mamoré, para escoamento da produção de borracha boliviana até o Atlântico. Trata-se da:",
+      "alternativas": {
+        "A": "Ferrovia Transamazônica, inaugurada em 1972",
+        "B": "Estrada de Ferro Carajás, inaugurada em 1985",
+        "C": "Estrada de Ferro Madeira-Mamoré, inaugurada em 1912",
+        "D": "Ferrovia Norte-Sul, inaugurada em 1991",
+        "E": "Estrada de Ferro Noroeste do Brasil, inaugurada em 1906"
+      },
+      "correta": "C",
+      "comentario": "A Estrada de Ferro Madeira-Mamoré foi construída entre 1907 e 1912 para escoar a borracha da Bolívia e do Acre, superando o trecho encachoeirado dos rios Madeira e Mamoré. O acampamento de trabalhadores deu origem ao povoado de Porto Velho. A estrada de ferro é um dos maiores símbolos históricos da cidade.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-002",
+      "materia": "conhecimentos-gerais",
+      "topico": "Porto Velho e Rondônia – história e administração",
+      "enunciado": "Sobre a criação do Estado de Rondônia e de Porto Velho, é correto afirmar que:",
+      "alternativas": {
+        "A": "Rondônia foi criada por decreto de 1912, com a inauguração da Madeira-Mamoré, e tem Cacoal como capital",
+        "B": "Porto Velho sempre foi capital do Amazonas e tornou-se capital de Rondônia em 1990",
+        "C": "Rondônia surgiu da divisão do Estado do Mato Grosso em 1988",
+        "D": "Rondônia é um Estado criado em 1960, junto com Brasília, e tem Ji-Paraná como capital",
+        "E": "Rondônia foi elevada à categoria de Estado em 1982, por desmembramento do território federal do Guaporé, criado em 1943, e tem Porto Velho como capital"
+      },
+      "correta": "E",
+      "comentario": "O Território Federal do Guaporé foi criado em 1943; em 1956, passou a se chamar Território Federal de Rondônia. Pela Lei Complementar nº 41/1981, foi elevado à categoria de Estado, instalado em 1982, com capital em Porto Velho. O nome homenageia o Marechal Cândido Rondon.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-003",
+      "materia": "conhecimentos-gerais",
+      "topico": "Porto Velho e Rondônia – demografia",
+      "enunciado": "Segundo o Censo Demográfico do IBGE de 2022, a população de Porto Velho é de:",
+      "alternativas": {
+        "A": "cerca de 100 mil habitantes",
+        "B": "cerca de 2 milhões de habitantes",
+        "C": "cerca de 460 mil habitantes",
+        "D": "cerca de 1 milhão de habitantes",
+        "E": "cerca de 250 mil habitantes"
+      },
+      "correta": "C",
+      "comentario": "O Censo 2022 (IBGE) apontou 460.434 habitantes em Porto Velho, sendo a capital e o município mais populoso de Rondônia. O Estado de Rondônia soma cerca de 1,58 milhão de habitantes (Censo 2022). Porto Velho concentra a maior parte da população e da atividade administrativa e de serviços do Estado.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-004",
+      "materia": "conhecimentos-gerais",
+      "topico": "Porto Velho e Rondônia – energia e ambiente",
+      "enunciado": "O rio Madeira, que atravessa o território de Porto Velho, abriga duas das maiores usinas hidrelétricas do Brasil:",
+      "alternativas": {
+        "A": "Furnas e Três Marias",
+        "B": "Santo Antônio e Jirau",
+        "C": "Tucuruí e Sobradinho",
+        "D": "Itaipu e Belo Monte",
+        "E": "Balbina e Samuel"
+      },
+      "correta": "B",
+      "comentario": "As usinas hidrelétricas de Santo Antônio e Jirau, no rio Madeira, no trecho de Porto Velho, figuram entre as maiores do país e tornaram Rondônia um polo estratégico de geração de energia. A Usina de Samuel, também em Rondônia, é de menor porte. O rio Madeira é um dos principais afluentes do rio Amazonas.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-005",
+      "materia": "conhecimentos-gerais",
+      "topico": "Porto Velho e Rondônia – infraestrutura",
+      "enunciado": "A principal rodovia federal que atravessa Porto Velho e conecta Rondônia ao Centro-Sul e ao Acre é a:",
+      "alternativas": {
+        "A": "BR-153",
+        "B": "BR-116",
+        "C": "BR-163",
+        "D": "BR-364",
+        "E": "BR-101"
+      },
+      "correta": "D",
+      "comentario": "A BR-364 é o principal eixo rodoviário de Rondônia, ligando Porto Velho a Rio Branco (AC) e, ao sul/sudeste, a Cuiabá (MT) e ao restante do país, sendo fundamental para o escoamento da produção agropecuária e o abastecimento do Estado.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-006",
+      "materia": "conhecimentos-gerais",
+      "topico": "Porto Velho e Rondônia – economia",
+      "enunciado": "A economia de Rondônia caracteriza-se principalmente por:",
+      "alternativas": {
+        "A": "agronegócio (soja, milho, pecuária bovina de corte e leite), além da indústria madeireira e de energia hidrelétrica",
+        "B": "mineração de ferro e siderurgia integrada à exportação",
+        "C": "produção de petróleo e gás natural em larga escala offshore",
+        "D": "monocultura da cana-de-açúcar para etanol",
+        "E": "indústria automobilística de grande escala e turismo de praia"
+      },
+      "correta": "A",
+      "comentario": "O agronegócio é o motor da economia rondoniense: destaque para soja, milho e pecuária (Rondônia é um dos maiores rebanhos bovinos do país), além da indústria de laticínios, madeira e da geração hidrelétrica no rio Madeira. Porto Velho concentra serviços, comércio e administração pública.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-007",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – política nacional",
+      "enunciado": "Nas eleições presidenciais de 2022 no Brasil:",
+      "alternativas": {
+        "A": "Luiz Inácio Lula da Silva foi eleito no segundo turno, com posse em 1º de janeiro de 2023",
+        "B": "Jair Bolsonaro foi reeleito no primeiro turno",
+        "C": "Simone Tebet foi eleita presidente no segundo turno",
+        "D": "Luiz Inácio Lula da Silva foi eleito no primeiro turno, com ampla vantagem",
+        "E": "o pleito foi anulado pelo Tribunal Superior Eleitoral e novas eleições foram convocadas"
+      },
+      "correta": "A",
+      "comentario": "Luiz Inácio Lula da Silva foi eleito presidente da República em 2022, em segundo turno, derrotando o incumbente Jair Bolsonaro, e tomou posse em 1º de janeiro de 2023. Foi a eleição mais disputada da história do país.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-008",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – política nacional",
+      "enunciado": "Em 8 de janeiro de 2023, o Brasil testemunhou um episódio marcante:",
+      "alternativas": {
+        "A": "a posse do novo presidente da República em Brasília",
+        "B": "a invasão e a depredação das sedes dos Três Poderes (Palácio do Planalto, Congresso Nacional e Supremo Tribunal Federal) por apoiadores do ex-presidente derrotado",
+        "C": "a abertura da Copa do Mundo de 2022",
+        "D": "o julgamento do Mensalão no STF",
+        "E": "a promulgação da reforma tributária"
+      },
+      "correta": "B",
+      "comentario": "Em 8 de janeiro de 2023, uma semana após a posse do presidente eleito, milhares de apoiadores do ex-presidente invadiram e depredaram os prédios dos Três Poderes em Brasília. O episódio foi amplamente condenado no país e no mundo e levou a investigações e condenações judiciais.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-009",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – economia e relações internacionais",
+      "enunciado": "Em novembro de 2024, o Brasil presidiu a Cúpula de Líderes do G20, realizada no Rio de Janeiro, e lançou, por iniciativa sua, a:",
+      "alternativas": {
+        "A": "União Sul-Americana de Nações",
+        "B": "Comunidade dos Países de Língua Portuguesa",
+        "C": "Aliança para o Sahel",
+        "D": "Aliança Global contra a Fome e a Pobreza",
+        "E": "Organização Mundial do Comércio reformada"
+      },
+      "correta": "D",
+      "comentario": "Durante a presidência brasileira do G20, a Cúpula de Líderes do Rio de Janeiro (novembro de 2024) lançou a Aliança Global contra a Fome e a Pobreza, iniciativa para acelerar o cumprimento do ODS 1 e ODS 2 (erradicação da pobreza e da fome), com apoio de dezenas de países.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-010",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – meio ambiente e clima",
+      "enunciado": "A COP30, 30ª Conferência da ONU sobre Mudança do Clima, foi sediada pelo Brasil em:",
+      "alternativas": {
+        "A": "Rio de Janeiro (RJ), em 2022",
+        "B": "São Paulo (SP), em 2024",
+        "C": "Belém (PA), em novembro de 2025, a primeira COP realizada na Amazônia",
+        "D": "Manaus (AM), em 2026",
+        "E": "Brasília (DF), em 2023"
+      },
+      "correta": "C",
+      "comentario": "A COP30 foi realizada em Belém (PA), entre 10 e 21 de novembro de 2025, a primeira conferência climática da ONU sediada na Amazônia. A conferência aprovou o chamado Pacote de Belém e debateu a transição para longe dos combustíveis fósseis e o financiamento climático.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-011",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – economia",
+      "enunciado": "Sobre o agronegócio brasileiro nos últimos anos, é correto afirmar:",
+      "alternativas": {
+        "A": "a agricultura brasileira depende exclusivamente da importação de insumos e não exporta commodities",
+        "B": "o Brasil é o maior importador mundial de soja",
+        "C": "o Brasil está entre os maiores produtores e exportadores mundiais de soja, milho, café, açúcar e carnes, com safras recorde na primeira metade da década de 2020",
+        "D": "a pecuária bovina brasileira representa menos de 1% das exportações do país",
+        "E": "a soja brasileira é cultivada apenas no Sul do país"
+      },
+      "correta": "C",
+      "comentario": "O Brasil é um dos maiores produtores e exportadores mundiais de soja, milho, café, açúcar e proteínas animais. As safras brasileiras bateram recordes sucessivos, com o agro respondendo por parcela expressiva do PIB e das exportações. Em 2025, a Organização Mundial de Saúde Animal (OMSA) reconheceu o Brasil como livre de febre aftosa sem vacinação.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-012",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – meio ambiente e tragédias climáticas",
+      "enunciado": "Em abril e maio de 2024, o Brasil viveu uma das maiores tragédias climáticas de sua história recente:",
+      "alternativas": {
+        "A": "a queimada da Amazônia, que destruiu 90% da floresta",
+        "B": "o tsunami no litoral do Nordeste",
+        "C": "o terremoto de magnitude 9 no Acre",
+        "D": "a erupção de um vulcão no Pantanal",
+        "E": "as enchentes e os deslizamentos no Rio Grande do Sul, que deixaram centenas de milhares de desabrigados e mais de uma centena de mortos"
+      },
+      "correta": "E",
+      "comentario": "O Rio Grande do Sul foi atingido em abril-maio de 2024 por chuvas e enchentes históricas — o maior desastre natural do Estado —, afetando a maior parte dos municípios gaúchos, com centenas de mortos e centenas de milhares de pessoas fora de suas casas, e prejuízos bilionários.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-013",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – saúde",
+      "enunciado": "Sobre a dengue no Brasil em 2024:",
+      "alternativas": {
+        "A": "a vacina da dengue foi proibida pela Anvisa",
+        "B": "não houve registros de dengue no país",
+        "C": "a dengue tornou-se doença exclusiva de áreas rurais",
+        "D": "a doença foi erradicada do país",
+        "E": "o Brasil enfrentou uma epidemia recorde de dengue, com milhões de casos prováveis, e incorporou a vacina ao SUS para grupos prioritários"
+      },
+      "correta": "E",
+      "comentario": "Em 2024, o Brasil registrou a maior epidemia de dengue da história, com milhões de casos prováveis e milhares de mortes. O Ministério da Saúde incorporou a vacina contra a dengue (Qdenga) ao SUS, inicialmente para adolescentes de 10 a 14 anos em municípios prioritários, e a vacinação em massa tornou-se estratégia de enfrentamento.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-014",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – agropecuária e sanidade",
+      "enunciado": "Em maio de 2025, um marco sanitário histórico para a pecuária brasileira foi o reconhecimento, pela Organização Mundial de Saúde Animal (OMSA), de que o Brasil:",
+      "alternativas": {
+        "A": "está livre de brucelose e tuberculose",
+        "B": "está livre de febre aftosa sem vacinação",
+        "C": "está livre de gripe aviária",
+        "D": "foi excluído do comércio internacional de carne",
+        "E": "erradicou a peste suína clássica na Ásia"
+      },
+      "correta": "B",
+      "comentario": "Em maio de 2025, a OMSA reconheceu o Brasil como livre de febre aftosa sem vacinação, elevando o status sanitário do rebanho nacional e ampliando o acesso a mercados exigentes; mais de 80% do rebanho bovino das Américas passou a ter esse status. O marco é relevante para as exportações de carne, inclusive as de Rondônia.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-015",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – mundo",
+      "enunciado": "Sobre a política dos Estados Unidos nos últimos anos:",
+      "alternativas": {
+        "A": "o sistema eleitoral americano foi abolido em 2025",
+        "B": "Kamala Harris foi eleita presidente em 2024",
+        "C": "os Estados Unidos adotaram o socialismo democrático em 2025",
+        "D": "Donald Trump foi eleito em novembro de 2024 e tomou posse em janeiro de 2025 para um segundo mandato, adotando política de tarifas sobre importações",
+        "E": "Joe Biden foi eleito para segundo mandato em 2024"
+      },
+      "correta": "D",
+      "comentario": "Donald Trump venceu as eleições presidenciais americanas de novembro de 2024 e assumiu seu segundo mandato em janeiro de 2025. Sob o novo governo, os EUA adotaram política de altas tarifas de importação, afetando parceiros comerciais, incluindo o Brasil.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-016",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – mundo e religião",
+      "enunciado": "Em abril-maio de 2025, a Igreja Católica viveu um momento histórico:",
+      "alternativas": {
+        "A": "o papa Francisco foi canonizado ainda em vida",
+        "B": "o papa Francisco renunciou ao pontificado e retirou-se para a Argentina",
+        "C": "o papado foi transferido para a África",
+        "D": "o conclave não conseguiu eleger um sucessor e a Sé permaneceu vacante",
+        "E": "o papa Francisco faleceu em 21 de abril de 2025 e o cardeal norte-americano Robert Prevost foi eleito Leão XIV, o primeiro papa nascido nos Estados Unidos"
+      },
+      "correta": "E",
+      "comentario": "O papa Francisco morreu em 21 de abril de 2025, aos 88 anos. Em 8 de maio de 2025, o cardeal Robert Francis Prevost, nascido em Chicago (EUA) e com longa atuação missionária no Peru, foi eleito papa com o nome de Leão XIV — o primeiro pontífice nascido nos Estados Unidos.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-017",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – mundo e geopolítica",
+      "enunciado": "Sobre os conflitos internacionais recentes, é correto afirmar:",
+      "alternativas": {
+        "A": "a China anexou Taiwan em 2025",
+        "B": "a Guerra do Iraque recomeçou em 2023 com a invasão dos EUA",
+        "C": "a Coreia do Norte invadiu a Coreia do Sul em 2024",
+        "D": "a Guerra da Rússia contra a Ucrânia começou com a invasão russa em fevereiro de 2022 e permaneceu em curso nos anos seguintes",
+        "E": "o conflito Israel-Hamas iniciou-se em 2019 e terminou em 2021"
+      },
+      "correta": "D",
+      "comentario": "A Rússia invadiu a Ucrânia em fevereiro de 2022, no maior conflito armado na Europa desde a Segunda Guerra Mundial, com enormes impactos energéticos, econômicos e diplomáticos globais e sanções ocidentais sem precedentes contra a Rússia.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "ger-018",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – mundo e clima",
+      "enunciado": "Segundo os serviços europeus de monitoramento climático (Copernicus), 2024 foi marcante porque:",
+      "alternativas": {
+        "A": "o Acordo de Paris foi revogado pelas Nações Unidas",
+        "B": "foi o primeiro ano civil em que a temperatura média global superou 1,5 °C acima dos níveis pré-industriais",
+        "C": "as emissões globais de CO2 caíram 50% em um único ano",
+        "D": "foi o ano mais frio registrado desde a Revolução Industrial",
+        "E": "a camada de ozônio foi completamente restaurada"
+      },
+      "correta": "B",
+      "comentario": "Monitoramentos climáticos internacionais (Copernicus/C3S e WMO) apontaram 2024 como o primeiro ano civil com temperatura média global acima de 1,5 °C em relação aos níveis pré-industriais — limite de referência do Acordo de Paris —, acompanhado de eventos extremos (enchentes no RS, secas e queimadas na Amazônia e no Pantanal).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-019",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – esportes",
+      "enunciado": "Nos Jogos Olímpicos de Paris 2024:",
+      "alternativas": {
+        "A": "o Brasil não conquistou nenhuma medalha de ouro",
+        "B": "a ginasta Rebeca Andrade conquistou medalhas de ouro (salto e solo) e tornou-se a maior medalhista olímpica brasileira em número de medalhas",
+        "C": "os Jogos foram boicotados por toda a Europa",
+        "D": "o Brasil sediou os Jogos de Paris",
+        "E": "a delegação brasileira foi desclassificada por doping em massa"
+      },
+      "correta": "B",
+      "comentario": "Em Paris 2024, Rebeca Andrade foi campeã olímpica no salto e no solo (e ainda levou prata no trave e bronze por equipes), consolidando-se como a maior medalhista olímpica do Brasil em número de medalhas. O Brasil teve seu melhor desempenho em Olimpíadas sediadas fora do país em várias modalidades, como skate e surfe.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "ger-020",
+      "materia": "conhecimentos-gerais",
+      "topico": "Atualidades – tecnologia",
+      "enunciado": "Sobre a tecnologia da informação nos últimos anos:",
+      "alternativas": {
+        "A": "o 5G foi desligado no Brasil em 2023",
+        "B": "os smartphones deixaram de existir com a chegada dos telefones fixos",
+        "C": "o Brasil proibiu totalmente o uso de computadores em escolas públicas em 2025",
+        "D": "a inteligência artificial generativa, popularizada pelo lançamento do ChatGPT no fim de 2022, impulsionou uma corrida global por modelos de IA e debates sobre regulação, inclusive no Brasil",
+        "E": "a internet foi desativada globalmente em 2024 para manutenção"
+      },
+      "correta": "D",
+      "comentario": "O ChatGPT, lançado em novembro de 2022 pela OpenAI, popularizou a IA generativa e disparou investimentos e debates regulatórios no mundo. No Brasil, o PL 2.338/2023 (marco legal da inteligência artificial) avançou no Senado em 2024. O 5G foi licitado em 2021 e implantado no país a partir de 2022.",
+      "dificuldade": "facil"
+    }
+  ]
+}

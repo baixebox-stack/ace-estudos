@@ -1,0 +1,644 @@
+{
+  "questoes": [
+    {
+      "id": "por-001",
+      "materia": "portugues",
+      "topico": "Interpretação de texto",
+      "enunciado": "Leia o texto a seguir.\n\"A Secretaria Municipal de Saúde intensificou as visitas domiciliares dos agentes comunitários no bairro Novo Horizonte. O objetivo é orientar famílias sobre a prevenção da dengue, identificar focos do mosquito Aedes aegypti e encaminhar casos suspeitos às unidades básicas. Segundo o diretor da vigilância, as ações preventivas custam menos aos cofres públicos do que o tratamento de pacientes hospitalizados.\"\nDe acordo com o texto, a principal finalidade das visitas domiciliares é:",
+      "alternativas": {
+        "A": "combater a dengue exclusivamente com a internação de pacientes graves.",
+        "B": "orientar famílias, identificar focos do mosquito e encaminhar casos suspeitos.",
+        "C": "substituir os hospitais por unidades básicas de saúde na região.",
+        "D": "reduzir custos por meio da contratação de novos agentes comunitários.",
+        "E": "eliminar o Aedes aegypti exclusivamente com o uso de fumacê químico."
+      },
+      "correta": "B",
+      "comentario": "O texto afirma explicitamente que a finalidade das visitas é \"orientar famílias sobre a prevenção da dengue, identificar focos do mosquito Aedes aegypti e encaminhar casos suspeitos às unidades básicas\" — exatamente a alternativa B. A alternativa A contradiz o texto, que prioriza a prevenção, não a internação. A alternativa C não é mencionada: as unidades básicas recebem os casos, mas não substituem hospitais. A alternativa D distorce o argumento econômico: o texto diz que ações preventivas custam menos que hospitalizações, não que a contratação de agentes é o meio de reduzir custos. A alternativa E inventa o \"fumacê químico\", que não aparece no texto.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-002",
+      "materia": "portugues",
+      "topico": "Interpretação de texto",
+      "enunciado": "Leia o texto a seguir.\n\"Apesar de o município ter ampliado a cobertura vacinal nos últimos cinco anos, ainda há registros de surtos de doenças evitáveis por vacina em comunidades rurais, principalmente entre adultos que não completaram o esquema vacinal na infância.\"\nÉ correto inferir do texto que:",
+      "alternativas": {
+        "A": "as vacinas são ineficazes contra doenças evitáveis por imunização.",
+        "B": "a ampliação da cobertura vacinal eliminou os surtos nas comunidades rurais.",
+        "C": "a incompletude do esquema vacinal na infância contribui para a persistência de surtos entre adultos.",
+        "D": "as comunidades rurais recusam-se a vacinar por motivos religiosos.",
+        "E": "o esquema vacinal infantil garante imunidade permanente na fase adulta."
+      },
+      "correta": "C",
+      "comentario": "A conjunção concessiva \"apesar de\" introduz um fato que não impede o outro: a cobertura aumentou, mas os surtos persistem, especialmente entre adultos com esquema incompleto. Logo, a alternativa C é a única inferência legítima. A alternativa A contradiz a lógica do texto (doenças evitáveis por vacina pressupõem eficácia vacinal). A alternativa B nega a informação explícita de que \"ainda há registros de surtos\". As alternativas D e E introduzem informações inexistentes no texto — \"recusa por motivos religiosos\" não é citada, e o texto indica justamente o oposto de E ao associar surtos a esquema incompleto.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-003",
+      "materia": "portugues",
+      "topico": "Interpretação de texto",
+      "enunciado": "Leia o texto a seguir.\n\"O agente comunitário de saúde é a ponte entre o posto e a comunidade: é ele quem ouve, orienta e acompanha de perto cada família.\"\nA expressão \"ponte entre o posto e a comunidade\" foi empregada com o sentido de:",
+      "alternativas": {
+        "A": "construção de obras de infraestrutura viária ligando bairros.",
+        "B": "elo de ligação e comunicação entre o serviço de saúde e a população.",
+        "C": "obstáculo físico que dificulta o acesso da população ao posto.",
+        "D": "autoridade fiscalizadora que pune irregularidades sanitárias.",
+        "E": "distância intransponível entre o poder público e os moradores."
+      },
+      "correta": "B",
+      "comentario": "No contexto, \"ponte\" está em sentido figurado (conotativo) e metafórico: designa o elo que conecta duas partes — o posto de saúde e a comunidade. O próprio texto explica a metáfora com os verbos \"ouve, orienta e acompanha\". As alternativas A e C tomam a palavra no sentido denotativo ou invertido; D e E inventam funções (punição, distância) que não constam do texto e contradizem a ideia de ligação.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-004",
+      "materia": "portugues",
+      "topico": "Interpretação de texto",
+      "enunciado": "Leia o texto a seguir.\n\"Não jogue água parada em vasos e pneus. Um foco do mosquito hoje pode virar uma epidemia amanhã. Faça a sua parte!\"\nA função de linguagem predominante no trecho é:",
+      "alternativas": {
+        "A": "poética, pois há preocupação estética com a forma da mensagem.",
+        "B": "fática, pois o foco é abrir e manter o canal de comunicação.",
+        "C": "conativa (apelativa), pois busca convencer e mobilizar o receptor.",
+        "D": "metalinguística, pois o código é usado para explicar o próprio código.",
+        "E": "referencial, pois transmite apenas informações objetivas e neutras."
+      },
+      "correta": "C",
+      "comentario": "A função conativa (ou apelativa) centra-se no receptor e busca influenciá-lo: os imperativos \"Não jogue\" e \"Faça a sua parte!\" e a interpelação direta ao leitor caracterizam o apelo à ação. A função poética (A) privilegia a elaboração estética; a fática (B) testa ou mantém o canal (\"alô?\"); a metalinguística (D) explica o código (\"o que significa 'epidemia'?\"); a referencial (E) informa de modo neutro, sem interpelar o leitor. Embora haja conteúdo informativo, a finalidade persuasiva domina.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-005",
+      "materia": "portugues",
+      "topico": "Gêneros e tipos textuais",
+      "enunciado": "A receita médica, a certidão de nascimento, o alvará de funcionamento e o ofício são exemplos de textos pertencentes ao gênero:",
+      "alternativas": {
+        "A": "literário, pois empregam linguagem figurada e ficcional.",
+        "B": "publicitário, pois têm a finalidade de vender produtos e serviços.",
+        "C": "oficial/documental, pois são emitidos por autoridades e têm valor jurídico ou administrativo.",
+        "D": "jornalístico, pois circulam exclusivamente em veículos de imprensa.",
+        "E": "didático, pois têm por objetivo ensinar conteúdos escolares."
+      },
+      "correta": "C",
+      "comentario": "Receitas, certidões, alvarás e ofícios são gêneros da esfera oficial/documental: são produzidos por órgãos e profissionais habilitados, seguem modelos padronizados e têm valor administrativo ou jurídico. A alternativa A é incorreta porque linguagem figurada não é sua marca. A alternativa B confunde com texto publicitário. A alternativa D é incorreta: não dependem de imprensa. A alternativa E descreve o gênero didático (manuais, apostilas), que não é o caso.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-006",
+      "materia": "portugues",
+      "topico": "Gêneros e tipos textuais",
+      "enunciado": "\"Primeiramente, lave as mãos com água e sabão; em seguida, calce as luvas descartáveis; por fim, aplique o soro fisiológico na ferida.\"\nNesse trecho, predomina a tipologia textual:",
+      "alternativas": {
+        "A": "narrativa, pois apresenta personagens e enredo.",
+        "B": "descritiva, pois enumera características de um objeto.",
+        "C": "dissertativa-argumentativa, pois defende um ponto de vista.",
+        "D": "injuntiva (instrucional), pois orienta a realização de ações em sequência.",
+        "E": "expositiva, pois explica um conceito sem ordenar ações."
+      },
+      "correta": "D",
+      "comentario": "A tipologia injuntiva (também chamada instrucional ou prescritiva) caracteriza-se por verbos no imperativo ou no infinitivo e pela enumeração ordenada de procedimentos, como em receitas, manuais e normas — é exatamente o caso do trecho (\"lave\", \"calce\", \"aplique\", com \"primeiramente/em seguida/por fim\"). A alternativa A exige personagens e enredo; a B descreve qualidades estáticas; a C exige tese e argumentação; a E informa sem ordenar ações.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-007",
+      "materia": "portugues",
+      "topico": "Significação das palavras",
+      "enunciado": "No contexto de uma campanha municipal de saúde, a palavra \"campanha\" foi empregada com o sentido de:",
+      "alternativas": {
+        "A": "movimento militar organizado por um exército em guerra.",
+        "B": "ação organizada de forma sistemática para atingir um objetivo determinado.",
+        "C": "período de colheita e trabalho na agricultura.",
+        "D": "festa popular realizada anualmente em praça pública.",
+        "E": "conjunto de derrotas sucessivas em competições esportivas."
+      },
+      "correta": "B",
+      "comentario": "Trata-se de polissemia: \"campanha\" tem vários sentidos (militar, agrícola, publicitária...) e o contexto determina o significado. Em \"campanha municipal de saúde\", o sentido é o de ação organizada e sistemática com finalidade definida (conscientização e prevenção). As demais alternativas são outros significados possíveis da palavra, mas incompatíveis com o contexto apresentado — por isso estão erradas nesta questão.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-008",
+      "materia": "portugues",
+      "topico": "Significação das palavras",
+      "enunciado": "Assinale a alternativa que apresenta um sinônimo da palavra \"sucinto\":",
+      "alternativas": {
+        "A": "extenso",
+        "B": "prolixo",
+        "C": "conciso",
+        "D": "detalhado",
+        "E": "minucioso"
+      },
+      "correta": "C",
+      "comentario": "\"Sucinto\" significa breve, resumido, contido em poucas palavras. Seu sinônimo exato é \"conciso\" (alternativa C). As alternativas A, D e E são antônimos ou quase antônimos (extenso, detalhado, minucioso = com muitos detalhes). A alternativa B, \"prolixo\", é também antônimo: designa quem se perde em palavras em excesso. Lembre-se: sinônimo preserva o sentido; antônimo se opõe a ele.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-009",
+      "materia": "portugues",
+      "topico": "Significação das palavras",
+      "enunciado": "Assinale a alternativa em que a palavra \"coração\" foi empregada em sentido CONOTATIVO:",
+      "alternativas": {
+        "A": "O coração da cidade parou durante a greve dos transportes.",
+        "B": "O coração bombeia sangue para todo o corpo humano.",
+        "C": "O médico auscultou o coração do paciente com o estetoscópio.",
+        "D": "O transplante de coração foi bem-sucedido.",
+        "E": "O coração humano possui quatro cavidades."
+      },
+      "correta": "A",
+      "comentario": "Denotação é o sentido literal e objetivo do dicionário; conotação é o sentido figurado, subjetivo ou ampliado. Na alternativa A, \"coração\" significa a parte central e vital da cidade — sentido figurado (conotativo). Nas alternativas B, C, D e E, \"coração\" refere-se literalmente ao órgão muscular, em sentido denotativo, como ocorre em textos médicos e científicos — registro típico de textos referenciais e da prova de saúde pública.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-010",
+      "materia": "portugues",
+      "topico": "Figuras de linguagem",
+      "enunciado": "\"Aquele político é uma raposa.\"\nNo período acima, a figura de linguagem empregada é:",
+      "alternativas": {
+        "A": "metáfora, pois um termo é usado por outro em razão de semelhança, sem conectivo comparativo.",
+        "B": "metonímia, pois há substituição da parte pelo todo.",
+        "C": "comparação, pois estabelece paralelo explícito com \"como\".",
+        "D": "hipérbole, pois há exagero intencional da qualidade.",
+        "E": "eufemismo, pois suaviza uma expressão desagradável."
+      },
+      "correta": "A",
+      "comentario": "A metáfora é uma comparação abreviada, sem o conectivo \"como\": o ser humano foi identificado diretamente com a raposa (astúcia). Se houvesse \"como uma raposa\", seria comparação (alternativa C). A metonímia (B) opera por contiguidade lógica (parte/todo, continente/conteúdo, autor/obra), não por semelhança. A hipérbole (D) exagera; o eufemismo (E) atenua — nenhuma das duas se aplica aqui.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-011",
+      "materia": "portugues",
+      "topico": "Figuras de linguagem",
+      "enunciado": "\"O paciente bebeu o copo inteiro de água após o procedimento.\"\nNa oração em destaque, a figura de linguagem presente é:",
+      "alternativas": {
+        "A": "metáfora, pois há substituição por semelhança.",
+        "B": "metonímia, pois o continente foi usado pelo conteúdo.",
+        "C": "catacrese, pois há emprego impróprio por falta de termo específico.",
+        "D": "sinestesia, pois funde sensações de sentidos diferentes.",
+        "E": "antítese, pois aproxima ideias opostas."
+      },
+      "correta": "B",
+      "comentario": "Na metonímia, substitui-se um termo por outro com o qual mantém relação de contiguidade lógica. \"Bebeu o copo\" usa o continente (copo) pelo conteúdo (água) — caso clássico coberto pelos manuais. A metáfora (A) exige semelhança; a catacrese (C) é metáfora desgastada de uso obrigatório (\"braço da cadeira\"); a sinestesia (D) mistura sentidos (\"voz doce\"); a antítese (E) opõe ideias (\"amor e ódio\").",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-012",
+      "materia": "portugues",
+      "topico": "Figuras de linguagem",
+      "enunciado": "\"Suba lá em cima e aguarde a sua vez na fila.\"\nA expressão \"suba lá em cima\" constitui:",
+      "alternativas": {
+        "A": "pleonasmo, pois repete uma ideia já contida no verbo.",
+        "B": "elipse, pois omite um termo facilmente subentendido.",
+        "C": "hipérbato, pois inverte a ordem natural dos termos.",
+        "D": "ironia, pois diz o contrário do que se quer dizer.",
+        "E": "prosopopeia, pois atribui ação a ser inanimado."
+      },
+      "correta": "A",
+      "comentario": "Pleonasmo é a repetição de uma ideia já expressa: \"subir\" já implica \"ir para cima\"; acrescentar \"lá em cima\" é redundância (pleonasmo), embora seja de uso comum na linguagem oral. A elipse (B) omite termos; o hipérbato (C) inverte a ordem direta; a ironia (D) diz o contrário do sentido literal; a prosopopeia (E) personifica coisas. Nota: o pleonasmo literário pode ser intencional e expressivo (\"vi com meus próprios olhos\"), mas o de \"suba lá em cima\" é o vicioso.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-013",
+      "materia": "portugues",
+      "topico": "Figuras de sintaxe",
+      "enunciado": "\"Maria prefere chá; João, café.\"\nNa segunda oração, a omissão do verbo \"prefere\", já mencionado na oração anterior, caracteriza:",
+      "alternativas": {
+        "A": "elipse, pois o termo omitido nunca havia aparecido no período.",
+        "B": "zeugma, pois o termo omitido já fora expresso anteriormente.",
+        "C": "anacoluto, pois a oração fica truncada e sem ligação sintática.",
+        "D": "hipérbato, pois a ordem direta dos termos foi invertida.",
+        "E": "silepse, pois a concordância se faz pelo sentido, não pela forma."
+      },
+      "correta": "B",
+      "comentario": "Zeugma é a figura de sintaxe que omite um termo já enunciado no período (\"João, café\" = \"João prefere café\"). A elipse (A) omite termo nunca mencionado, facilmente subentendido pelo contexto situacional (\"Na sala, apenas três cadeiras\" = \"havia apenas três cadeiras\"). O anacoluto (C) deixa a oração solta; o hipérbato (D) inverte a ordem; a silepse (E) é concordância ideológica (\"A gente vamos\" no registro popular, ou \"Sua Excelência parece preocupado\").",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-014",
+      "materia": "portugues",
+      "topico": "Coesão e coerência textual",
+      "enunciado": "\"O paciente chegou ao hospital com febre alta. Ele relatou ter sido picado por mosquito na zona rural.\"\nNo segundo período, o pronome \"Ele\" retoma, por coesão referencial:",
+      "alternativas": {
+        "A": "o hospital.",
+        "B": "o paciente.",
+        "C": "a febre alta.",
+        "D": "a zona rural.",
+        "E": "o mosquito."
+      },
+      "correta": "B",
+      "comentario": "Trata-se de coesão referencial por anáfora: o pronome \"Ele\" retoma um termo já citado (o referente \"o paciente\"), evitando repetição. Retomar \"o hospital\" (A) quebraria a coerência semântica (hospital não relata sintomas). As demais alternativas indicam referentes incompatíveis com o sentido do texto. Na prova, identifique sempre o referente mais próximo compatível em gênero, número e sentido.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-015",
+      "materia": "portugues",
+      "topico": "Coesão e coerência textual",
+      "enunciado": "\"O paciente foi medicado corretamente, portanto a febre deveria ceder em algumas horas.\"\nO operador sequencial \"portanto\" estabelece, entre as orações, uma relação de:",
+      "alternativas": {
+        "A": "adição, somando uma informação à outra.",
+        "B": "oposição, contrastando ideias adversas.",
+        "C": "conclusão, apresentando uma consequência lógica da afirmação anterior.",
+        "D": "explicação, esclarecendo a causa de um fato.",
+        "E": "condição, introduzindo uma hipótese."
+      },
+      "correta": "C",
+      "comentario": "\"Portanto\" é conjunção coordenativa conclusiva (sinônimos: logo, por isso, pois, assim, consequentemente): introduz a conclusão ou consequência lógica extraída da oração anterior. Explicação (D) seria \"porque/pois/que\" (anteposto). Oposição (B) seria \"mas/porém/todavia/contudo/entretanto\". Adição (A) seria \"e/nem/também\". Condição (E) seria \"se/caso/desde que\".",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-016",
+      "materia": "portugues",
+      "topico": "Coesão e coerência textual",
+      "enunciado": "Assinale a alternativa que completa o período de forma coerente e coesa:\n\"A dengue é transmitida pelo mosquito Aedes aegypti; ______, eliminar os focos de água parada é fundamental para controlar a doença.\"",
+      "alternativas": {
+        "A": "porém",
+        "B": "portanto",
+        "C": "embora",
+        "D": "ainda que",
+        "E": "todavia"
+      },
+      "correta": "B",
+      "comentario": "A segunda oração é a conclusão lógica e necessária da primeira: se a transmissão ocorre por focos de água parada, eliminá-los é fundamental. O conector conclusivo \"portanto\" (B) garante coesão e coerência. \"Porém\" (A) e \"todavia\" (E) são adversativos e criariam contradição. \"Embora\" (C) e \"ainda que\" (D) são concessivos e subordinativos: exigiriam reestruturação da frase, pois introduzem uma oração adverbial concessiva, não uma conclusão.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-017",
+      "materia": "portugues",
+      "topico": "Classes de palavras",
+      "enunciado": "\"O andar dos pacientes pelo corredor era lento e cuidadoso.\"\nNa oração, a palavra \"andar\" é classificada como:",
+      "alternativas": {
+        "A": "verbo no infinitivo.",
+        "B": "substantivo.",
+        "C": "adjetivo.",
+        "D": "advérbio.",
+        "E": "pronome demonstrativo."
+      },
+      "correta": "B",
+      "comentario": "Embora \"andar\" seja verbo na sua origem, aqui ele foi substantivado: é precedido pelo artigo definido \"o\", admite adjunto adnominal (\"dos pacientes\") e exerce a função de núcleo do sujeito (\"O andar ... era lento\"). Verbos em infinitivo antecedidos por artigo funcionam como substantivos (derivação imprópria). Não é adjetivo (não caracteriza substantivo) nem advérbio (não modifica verbo/adjetivo/advérbio).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-018",
+      "materia": "portugues",
+      "topico": "Classes de palavras",
+      "enunciado": "Assinale a alternativa em que o termo destacado exerce a função de artigo definido:",
+      "alternativas": {
+        "A": "Um paciente chegou atrasado à consulta.",
+        "B": "O paciente chegou atrasado à consulta.",
+        "C": "Este paciente chegou atrasado à consulta.",
+        "D": "Aquele paciente chegou atrasado à consulta.",
+        "E": "Algum paciente chegou atrasado à consulta."
+      },
+      "correta": "B",
+      "comentario": "Artigo definido é \"o, a, os, as\": determina o substantivo como conhecido ou já referido (\"O paciente\" = aquele de que já se falou ou que é conhecido). \"Um\" (A) é artigo indefindo. \"Este\" (C) e \"Aquele\" (D) são pronomes demonstrativos. \"Algum\" (E) é pronome indefinido. Dica: artigo sempre acompanha substantivo; pronome acompanha ou substitui substantivo, mas não é artigo.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-019",
+      "materia": "portugues",
+      "topico": "Classes de palavras",
+      "enunciado": "\"O agente comunitário chegou cedo e iniciou as visitas.\"\nA palavra \"cedo\" classifica-se como:",
+      "alternativas": {
+        "A": "adjetivo, pois qualifica o substantivo \"agente\".",
+        "B": "advérbio de tempo, pois modifica o verbo \"chegou\".",
+        "C": "substantivo, pois nomeia uma parte do dia.",
+        "D": "preposição, pois relaciona termos da oração.",
+        "E": "conjunção, pois liga orações coordenadas."
+      },
+      "correta": "B",
+      "comentario": "\"Cedo\" é invariável (não sofre flexão de gênero ou número) e modifica o verbo \"chegou\", indicando circunstância de tempo — portanto, advérbio de tempo. Adjetivo (A) flexionaria e concordaria com substantivo (\"agente cedo\" não existe). Substantivo (C) designa \"a manhã\" apenas em usos como \"o cedo\", que não é o caso. Preposição (D) e conjunção (E) têm funções de conexão, não de circunstância.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-020",
+      "materia": "portugues",
+      "topico": "Formação de palavras",
+      "enunciado": "A palavra \"entardecer\" é formada pelo processo de:",
+      "alternativas": {
+        "A": "derivação sufixal.",
+        "B": "derivação prefixal.",
+        "C": "derivação parassintética.",
+        "D": "composição por justaposição.",
+        "E": "composição por aglutinação."
+      },
+      "correta": "C",
+      "comentario": "Parassíntese (ou derivação parassintética) é o acréscimo simultâneo e obrigatório de prefixo (en-) e sufixo (-ecer) a um radical (tarde): não existe \"*entarde\" nem \"*tardecir\" com esse sentido, e a palavra só se completa com os dois afixos juntos — marca da parassíntese. Derivação sufixal (A) usa só sufixo (\"felizmente\"); prefixal (B), só prefixo (\"infeliz\"); justaposição (D) une radicais sem perda fonética (\"couve-flor\"); aglutinação (E) une com perda fonética (\"planalto\" = plano + alto).",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-021",
+      "materia": "portugues",
+      "topico": "Verbos: correlação entre tempos e modos",
+      "enunciado": "Assinale a alternativa que completa corretamente a lacuna:\n\"Se eu ______ mais cedo, teria conseguido a senha para a consulta.\"",
+      "alternativas": {
+        "A": "chegava",
+        "B": "tivesse chegado",
+        "C": "chegue",
+        "D": "chegaria",
+        "E": "chego"
+      },
+      "correta": "B",
+      "comentario": "A correlação verbal padrão para hipótese não realizada no passado é: pretérito mais-que-perfeito composto do subjuntivo (ou imperfeito do subjuntivo composto, \"tivesse chegado\") na oração condicional + futuro do pretérito composto do indicativo (\"teria conseguido\") na oração principal. As alternativas A (imperfeito do indicativo), C (presente do subjuntivo), D (futuro do pretérito) e E (presente do indicativo) rompem a correlação e são rejeitadas pela norma-padrão em períodos hipotéticos irreais.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-022",
+      "materia": "portugues",
+      "topico": "Verbos: vozes verbais",
+      "enunciado": "\"As amostras de água foram analisadas pelo laboratório municipal.\"\nA oração acima está na voz:",
+      "alternativas": {
+        "A": "ativa, pois o sujeito pratica a ação.",
+        "B": "passiva analítica, pois o sujeito paciente recebe a ação e há locução com particípio + agente da passiva.",
+        "C": "passiva sintética, pois há pronome apassivador \"se\".",
+        "D": "reflexiva, pois o sujeito pratica e recebe a ação.",
+        "E": "recíproca, pois a ação é trocada entre os sujeitos."
+      },
+      "correta": "B",
+      "comentario": "Voz passiva analítica = verbo ser (ou estar/ficar) + particípio (\"foram analisadas\") +, opcionalmente, agente da passiva introduzido por \"por\" (\"pelo laboratório\"). O sujeito (\"As amostras\") é paciente: sofre a ação. A passiva sintética (C) usaria \"Analisaram-se as amostras\"; a ativa (A), \"O laboratório analisou as amostras\"; a reflexiva (D), \"O paciente medicou-se\"; a recíproca (E), \"Os agentes abraçaram-se\".",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-023",
+      "materia": "portugues",
+      "topico": "Verbos: flexão e conjugação",
+      "enunciado": "Assinale a alternativa que completa corretamente a lacuna:\n\"É necessário que ele ______ o relatório das visitas até amanhã.\"",
+      "alternativas": {
+        "A": "faz",
+        "B": "faça",
+        "C": "fez",
+        "D": "fará",
+        "E": "faria"
+      },
+      "correta": "B",
+      "comentario": "Expressões como \"é necessário que\", \"é preciso que\", \"convém que\" exigem o verbo da oração subordinada substantiva no presente do subjuntivo, pois indicam necessidade ou hipótese, não fato consumado. \"Faça\" é a 3ª pessoa do singular do presente do subjuntivo de \"fazer\". \"Faz\" (A) é indicativo; \"fez\" (C), pretérito perfeito; \"fará\" (D), futuro do presente; \"faria\" (E), futuro do pretérito — nenhum expressa a modalidade de necessidade exigida pela matriz.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-024",
+      "materia": "portugues",
+      "topico": "Verbos: flexão e conjugação",
+      "enunciado": "Assinale a alternativa em que a forma verbal destacada está corretamente flexionada:\n\"O relatório final foi ______ pelos agentes comunitários.\"",
+      "alternativas": {
+        "A": "fazido",
+        "B": "feito",
+        "C": "fazia",
+        "D": "fazendo",
+        "E": "fizer"
+      },
+      "correta": "B",
+      "comentario": "\"Fazer\" tem particípio irregular: \"feito\" (e não \"fazido\"). Na voz passiva analítica exige-se o particípio (\"foi feito\"). \"Fazido\" (A) não existe; \"fazia\" (C) é pretérito imperfeito do indicativo; \"fazendo\" (D) é gerúndio, inadequado após \"foi\"; \"fizer\" (E) é futuro do subjuntivo. Outros particípios irregulares frequentes em prova: \"escrito\", \"posto\", \"dito\", \"visto\", \"aberto\", \"entregue/entregado\" (este com duas formas aceitas, \"entregue\" e \"entregado\").",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-025",
+      "materia": "portugues",
+      "topico": "Concordância verbal",
+      "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão:",
+      "alternativas": {
+        "A": "Houveram muitos casos de dengue no último verão.",
+        "B": "Houve muitos casos de dengue no último verão.",
+        "C": "Houveram muitos casos de dengue no último verões.",
+        "D": "Houveram-se muitos casos de dengue no último verão.",
+        "E": "Haveram muitos casos de dengue no último verão."
+      },
+      "correta": "B",
+      "comentario": "O verbo \"haver\" no sentido de \"existir\" ou \"ocorrer\" é impessoal: fica na 3ª pessoa do singular e não tem sujeito. Por isso, \"Houve muitos casos\" (B) está correto. As alternativas A, D e E flexionam o verbo no plural indevidamente; a alternativa C ainda contém erro nominal (\"no último verões\"). Regra de ouro: \"há/houve/haverá\" + objeto = sempre singular. Já no sentido de \"ter\" (auxiliar), o verbo flexiona normalmente (\"Eles hão de vencer\").",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-026",
+      "materia": "portugues",
+      "topico": "Concordância verbal",
+      "enunciado": "Assinale a alternativa correta quanto à concordância verbal:\n\"______ dois meses que o paciente iniciou o tratamento da tuberculose.\"",
+      "alternativas": {
+        "A": "Fazem",
+        "B": "Faz",
+        "C": "Fizeram",
+        "D": "Fazemos",
+        "E": "Fazer"
+      },
+      "correta": "B",
+      "comentario": "O verbo \"fazer\" indicando tempo decorrido é impessoal e permanece na 3ª pessoa do singular: \"Faz dois meses que...\" (B). O mesmo vale para \"haver\" temporal (\"Há dois meses...\"). As alternativas A e C flexionam indevidamente no plural; D e E não se adequam à estrutura impessoal exigida. Nas locuções, o auxiliar acompanha a impessoalidade: \"Vai fazer dois meses\", \"Deve haver dois meses\".",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-027",
+      "materia": "portugues",
+      "topico": "Concordância verbal",
+      "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão:\n\"Mais de um paciente ______ na unidade básica de saúde na manhã de hoje.\"",
+      "alternativas": {
+        "A": "compareceram",
+        "B": "compareceu",
+        "C": "comparecerem",
+        "D": "comparecerão",
+        "E": "compareciam"
+      },
+      "correta": "B",
+      "comentario": "Com a expressão \"mais de um\", o verbo concorda, em regra, no singular: \"Mais de um paciente compareceu\" (B). O plural só aparece quando a expressão se repete ou há reciprocidade (\"Mais de um aluno se abraçaram\" / \"Mais de um candidato e mais de uma candidata\"), o que não ocorre no período. As alternativas A, C, D e E empregam plural ou tempos/modos incompatíveis com o contexto de fato passado singular.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-028",
+      "materia": "portugues",
+      "topico": "Concordância nominal",
+      "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão:\n\"Os agentes comunitários de saúde estavam ______ durante a visita ao bairro.\"",
+      "alternativas": {
+        "A": "alerta",
+        "B": "alertas",
+        "C": "alertadas",
+        "D": "alertamente",
+        "E": "alertazes"
+      },
+      "correta": "A",
+      "comentario": "\"Alerta\", quando adjetivo, é invariável: \"estavam alerta\" (= atentos), independentemente de gênero e número (A). O plural \"alertas\" (B) só é admitido quando \"alerta\" é substantivo (\"os alertas de tempestade\"). \"Alertadas\" (C) mudaria a classe e a concordância para feminino plural; \"alertamente\" (D) não existe como forma correta no sentido pedido; \"alertazes\" (E) não existe como forma nominal. Outras invariantes frequentes: \"menos\", \"a salvo\", \"em anexo\".",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-029",
+      "materia": "portugues",
+      "topico": "Concordância nominal",
+      "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão:\n\"É ______ a entrada de pessoas não autorizadas na área de isolamento.\"",
+      "alternativas": {
+        "A": "proibido",
+        "B": "proibida",
+        "C": "proibidos",
+        "D": "proibidas",
+        "E": "proibidíssimo"
+      },
+      "correta": "B",
+      "comentario": "Com a construção \"é + particípio/adjetivo\", a concordância com o substantivo depende da presença de determinante: sem artigo/pronome antes do substantivo, o predicativo fica no masculino singular (\"É proibido entrada de...\" — raro e evitado); havendo artigo definido antes do substantivo (\"a entrada\"), o predicativo concorda com ele: \"É proibida a entrada\" (B). \"Proibido\" (A) ficaria correto apenas sem o artigo (\"É proibido entrada\"), mas a frase traz \"a entrada\". C e D erram o número/gênero; E é exagero inadequado.",
+      "dificuldade": "dificil"
+    },
+    {
+      "id": "por-030",
+      "materia": "portugues",
+      "topico": "Regência verbal",
+      "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão:\n\"Os agentes de saúde ______ o plantão do diretor ontem à tarde.\"",
+      "alternativas": {
+        "A": "assistiram o",
+        "B": "assistiram ao",
+        "C": "assistiram no",
+        "D": "assistiram com o",
+        "E": "assistiram do"
+      },
+      "correta": "B",
+      "comentario": "O verbo \"assistir\" no sentido de \"ver, presenciar\" é transitivo indireto e exige a preposição \"a\": \"assistiram ao plantão\" (B). No sentido de \"prestar assistência\", admite objeto direto (\"assistiram o enfermo\") — mas o contexto de \"presenciar o plantão\" pede o transitivo indireto. \"Assistir no\" (C) seria \"morar\" (sentido arcaico, \"assiste no Recife\"); \"assistir com\" (D) e \"assistir do\" (E) não existem na regência do verbo.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-031",
+      "materia": "portugues",
+      "topico": "Regência verbal",
+      "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão:\n\"Os agentes comunitários aspiram ______ cargo de supervisor de equipe.\"",
+      "alternativas": {
+        "A": "ao",
+        "B": "o",
+        "C": "para o",
+        "D": "pelo",
+        "E": "no"
+      },
+      "correta": "A",
+      "comentario": "\"Aspirar\" no sentido de \"almejar, desejar ardentemente\" é transitivo indireto e exige \"a\": \"aspiram ao cargo\" (A, a + o cargo). No sentido de \"sorver, respirar\", é transitivo direto (\"aspirar o ar puro\"). \"Aspirar o cargo\" (B) é o erro clássico cobrado em prova por analogia com o sentido de sorver. As alternativas C, D e E usam preposições alheias à regência do verbo.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-032",
+      "materia": "portugues",
+      "topico": "Regência nominal",
+      "enunciado": "Assinale a alternativa que está de acordo com a norma-padrão:\n\"O paciente é ______ a medicamentos de uso contínuo.\"",
+      "alternativas": {
+        "A": "avesso de",
+        "B": "avesso a",
+        "C": "avesso com",
+        "D": "avesso para",
+        "E": "avesso em"
+      },
+      "correta": "B",
+      "comentario": "O adjetivo \"avesso\" rege a preposição \"a\": \"avesso a medicamentos\" (= contrário, hostil a algo). Regências nominais são fixas e devem ser memorizadas — \"avesso de/com/para/em\" (A, C, D, E) não são admitidos pela norma. Outras regências nominais frequentes: \"apto a/para\", \"ávido de/por\", \"ciente de\", \"compatível com\", \"favorável a\", \"nocivo a\", \"relativo a\", \"sensível a\".",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-033",
+      "materia": "portugues",
+      "topico": "Crase",
+      "enunciado": "Assinale a alternativa que preenche corretamente a lacuna:\n\"O agente comunitário foi ______ comunidade orientar as famílias sobre a vacinação.\"",
+      "alternativas": {
+        "A": "a",
+        "B": "à",
+        "C": "há",
+        "D": "á",
+        "E": "às"
+      },
+      "correta": "B",
+      "comentario": "Crase = preposição \"a\" + artigo feminino \"a(s)\". Em \"foi à comunidade\", o verbo \"ir\" rege \"a\" (quem vai, vai a algum lugar) e \"comunidade\" admite artigo feminino \"a\": a + a = à (B). \"A\" (A) ignoraria o artigo; \"há\" (C) é verbo haver (existir/tempo); \"á\" (D) não é forma da língua; \"às\" (E) exigiria substantivo plural. Regra prática: substitua o substantivo feminino por um masculino — se aparecer \"ao\", use \"à\" (\"foi ao bairro\" → \"foi à comunidade\").",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-034",
+      "materia": "portugues",
+      "topico": "Crase",
+      "enunciado": "Assinale a alternativa em que a crase foi empregada corretamente:",
+      "alternativas": {
+        "A": "Irei à Brasília amanhã para o congresso de saúde.",
+        "B": "Cheguei à tarde para a reunião da equipe.",
+        "C": "Cheguei à pé e encontrei a unidade fechada.",
+        "D": "Cheguei à cedo e precisei aguardar na recepção.",
+        "E": "Cheguei à cavalo na fazenda onde mora o paciente."
+      },
+      "correta": "B",
+      "comentario": "\"Cheguei à tarde\" está correta: trata-se de locução adverbial feminina de tempo (\"à tarde\", como \"à noite\", \"à noitinha\"), caso clássico de crase. A alternativa A erra porque topônimos como Brasília não admitem artigo em \"ir a Brasília\" (se admitissem, seria \"à\" — mas o teste padrão é \"vou a/aponho a\": \"vou a Brasília\", sem artigo). As alternativas C e E erram porque \"pé\" e \"cavalo\" são masculinos (\"a pé\", \"a cavalo\", sem crase). A alternativa D erra porque \"cedo\" é advérbio, e advérbios não admitem crase.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-035",
+      "materia": "portugues",
+      "topico": "Crase",
+      "enunciado": "Assinale a alternativa que preenche corretamente a lacuna:\n\"O atendimento na unidade básica de saúde funciona de segunda ______ sexta-feira.\"",
+      "alternativas": {
+        "A": "à",
+        "B": "a",
+        "C": "às",
+        "D": "há",
+        "E": "á"
+      },
+      "correta": "B",
+      "comentario": "Em correlações \"de ... a ...\" envolvendo dias, horas ou outras expressões sem artigo no segundo termo, não há crase: \"de segunda a sexta\", \"de 8h a 12h\", \"de janeiro a dezembro\" — o segundo termo não admite artigo feminino. \"À\" (A) e \"às\" (C) pressuporiam artigo; \"há\" (D) é verbo; \"á\" (E) não existe. Dica do par \"de ... a\": se o primeiro elemento vier com preposição \"de\", o segundo fica com preposição \"a\" pura, sem crase.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-036",
+      "materia": "portugues",
+      "topico": "Pontuação",
+      "enunciado": "Assinale a alternativa em que a vírgula foi empregada corretamente:",
+      "alternativas": {
+        "A": "O médico, atendeu o paciente com febre alta.",
+        "B": "O médico atendeu, o paciente com febre alta.",
+        "C": "A paciente com febre, atendeu o médico.",
+        "D": "A paciente, que estava febril, foi medicada imediatamente.",
+        "E": "A paciente que, estava febril, foi medicada."
+      },
+      "correta": "D",
+      "comentario": "Em D, as vírgulas isolam a oração adjetiva explicativa \"que estava febril\" (informação acessória, não restritiva) — uso correto. A alternativa A separa sujeito (\"O médico\") do verbo, o que é proibido. B separa verbo (\"atendeu\") do objeto direto (\"o paciente\"), também proibido. C inverte a lógica e ainda coloca vírgula inadequada entre sujeito e predicado. E isola \"estava febril\" do pronome relativo \"que\", quebrando o vínculo entre o relativo e a oração que introduz — erro de pontuação.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-037",
+      "materia": "portugues",
+      "topico": "Pontuação",
+      "enunciado": "Assinale a alternativa em que os dois-pontos foram empregados corretamente:",
+      "alternativas": {
+        "A": "O resultado do exame foi: positivo.",
+        "B": "O agente trouxe três itens para a visita: luvas, máscara e álcool 70%.",
+        "C": "O médico: atendeu o paciente na sala.",
+        "D": "Chegamos: à unidade básica de saúde.",
+        "E": "A equipe: visitou quinze famílias hoje."
+      },
+      "correta": "B",
+      "comentario": "Os dois-pontos introduzem enumeração, esclarecimento, citação ou consequência — em B, anunciam a lista de itens (\"luvas, máscara e álcool 70%\"), uso clássico e correto. A alternativa A coloca dois-pontos entre verbo de ligação (\"foi\") e predicativo (\"positivo\"), separando termos que não se separam. C e E separam sujeito de predicado com dois-pontos. D separa o verbo (\"Chegamos\") de seu complemento circunstancial. Regra: nunca use dois-pontos entre sujeito e verbo, nem entre verbo e seu complemento/predicativo.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "por-038",
+      "materia": "portugues",
+      "topico": "Colocação pronominal",
+      "enunciado": "Assinale a alternativa em que a colocação pronominal está de acordo com a norma-padrão:\n\"Muitos casos de dengue ______ no bairro neste mês.\"",
+      "alternativas": {
+        "A": "se registraram",
+        "B": "registraram-se",
+        "C": "registraram se",
+        "D": "se registraram-se",
+        "E": "registraram-se-se"
+      },
+      "correta": "B",
+      "comentario": "Em início de oração afirmativa, sem palavra atrativa (advérbio negativo, pronome relativo, conjunção subordinativa, etc.) antes do verbo, usa-se a ênclise: \"registraram-se\" (verbo + hífen + pronome). \"Se registraram\" (A) só seria correta com atrator antes do verbo (\"Não se registraram casos...\", \"Os casos que se registraram...\"). \"Registraram se\" (C) está sem hífen. D e E duplicam o pronome e ferem a norma. Macete: começou a frase com o verbo? Pronome depois, com hífen.",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-039",
+      "materia": "portugues",
+      "topico": "Acentuação gráfica e ortografia",
+      "enunciado": "Assinale a alternativa em que todas as palavras estão corretamente acentuadas, segundo o Acordo Ortográfico vigente:",
+      "alternativas": {
+        "A": "saúde, ideia, herói",
+        "B": "saude, idéia, herói",
+        "C": "saúde, jibóia, herói",
+        "D": "saúde, ideia, heroi",
+        "E": "saudê, ideia, herói"
+      },
+      "correta": "A",
+      "comentario": "\"Saúde\" leva acento agudo no \"u\" tônico do hiato (sa-ú-de); \"ideia\" não leva mais acento após o Acordo Ortográfico (ditongo aberto \"ei\" em paroxítona perdeu o acento); \"herói\" leva acento por ser oxítona terminada em ditongo aberto \"ói\". A alternativa B erra em \"saude\" e \"idéia\"; C erra em \"jibóia\" (o correto pós-Acordo é \"jiboia\", sem acento); D erra em \"heroi\" (falta o acento de \"herói\"); E erra em \"saudê\".",
+      "dificuldade": "media"
+    },
+    {
+      "id": "por-040",
+      "materia": "portugues",
+      "topico": "Variação linguística",
+      "enunciado": "Leia a frase: \"Os menor chegou cedo na UBS pra pegar a ficha.\"\nSobre essa frase, é correto afirmar que:",
+      "alternativas": {
+        "A": "obedece integralmente à norma-padrão da língua portuguesa.",
+        "B": "apresenta traços de variação popular, como a falta de concordância nominal em \"os menor\" e o uso de \"pra\" no lugar de \"para\".",
+        "C": "está redigida em registro culto e formal, adequado a documentos oficiais.",
+        "D": "exemplifica arcaísmo, ou seja, palavra em desuso na língua atual.",
+        "E": "constitui regionalismo nordestino exclusivo, incompreensível em outras regiões."
+      },
+      "correta": "B",
+      "comentario": "A frase exemplifica a variação linguística popular/coloquial: \"os menor\" viola a concordância nominal (o correto seria \"os menores\") e \"pra\" é a forma reduzida de \"para\", típica da oralidade. Isso não a torna \"errada\" no sentido de incomunicável ou inexistente — apenas inadequada à norma-padrão exigida em provas e textos oficiais. A alternativa A é falsa; C confunde coloquial com formal; D não há arcaísmo; E exagera: \"pra\" e a não concordância são fenômenos difundidos em todo o Brasil, não exclusivos e nem incompreensíveis.",
+      "dificuldade": "facil"
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "macetes": [
+    {
+      "materia": "especificos",
+      "topico": "Princípios do SUS",
+      "macete": "SUS = \"U-I-E\": Universalidade, Integralidade, Equidade. Decore nessa ordem: todo MUNDO (U), a pessoa INTEIRA (I), quem mais precisa (E).",
+      "id": "mac-001"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Diretrizes do SUS",
+      "macete": "Diretrizes do SUS: \"DAP\" — Descentralização, Atendimento integral, Participação da comunidade. Cai direto da Constituição.",
+      "id": "mac-002"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Lei 8.080/90",
+      "macete": "8.080 = \"Organização\": trata da organização e do funcionamento das ações e serviços de saúde no SUS.",
+      "id": "mac-003"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Lei 8.142/90",
+      "macete": "8.142 = \"Participação + Dinheiro\": conselhos e conferências de saúde e transferências de recursos.",
+      "id": "mac-004"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Lei 11.350/2006",
+      "macete": "11.350 = \"Lei do ACE e do ACS\": rege atribuições, requisitos e jornada desses agentes.",
+      "id": "mac-005"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Dengue",
+      "macete": "Dengue = \"aguinha parada mata\". Sem criadouro, sem mosquito: pneu, lata, vaso — a Aedes gosta de tudo.",
+      "id": "mac-006"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Dengue",
+      "macete": "Aedes aegypti pica de DIA, prefere o entorno da casa e não voa longe: vizinhança limpa protege todo mundo.",
+      "id": "mac-007"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Chikungunya",
+      "macete": "Chikungunya: \"chik-un-gun-ya\" = dor que trava. Febre + dor articular intensa = marca registrada da doença.",
+      "id": "mac-008"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Zika",
+      "macete": "Zika: \"Zika na gravidez = bebê com microcefalia\". Grávida + Aedes = atenção redobrada.",
+      "id": "mac-009"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Febre amarela",
+      "macete": "Febre amarela: macaco morto é ALERTA, não culpa. Vacina é a principal proteção — confira se está imunizada a população.",
+      "id": "mac-010"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Febre maculosa",
+      "macete": "Febre maculosa = CARRAPATO-ESTRELA. Lembre: estrela no campo, febre na cidade.",
+      "id": "mac-011"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Leptospirose",
+      "macete": "Leptospirose = mijo de rato na água. Depois de enchente, bota e luva antes de limpar a lama.",
+      "id": "mac-012"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Leishmaniose visceral",
+      "macete": "Leishmaniose visceral (calazar): \"mosquito-palha + cachorro\". Barriga grande, febre e perda de peso, sem dor.",
+      "id": "mac-013"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Leishmaniose tegumentar",
+      "macete": "Leishmaniose tegumentar: \"ferida que NÃO cura\". Úlcera de pele persistente em zona rural/mata = suspeita.",
+      "id": "mac-014"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Malária",
+      "macete": "Malária = \"febre terçã/quartã\" + ANOFELINO. Na Amazônia (garimpo, mata), toda febre merece teste rápido.",
+      "id": "mac-015"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Doença de Chagas",
+      "macete": "Chagas: o BARBEIRO pica e defeca; esfregando coceira, o parasita entra. \"Barbeiro + esfrega = Chagas\".",
+      "id": "mac-016"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Esquistossomose",
+      "macete": "Esquistossomose = \"xistose\" do caramujo: água doce parada + caramujo = larva penetra na pele — pé em lagoa, risco.",
+      "id": "mac-017"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Raiva",
+      "macete": "Raiva: \"mordida, arranhão ou lambida em pele ferida = lavar já e procurar a UBS\". Cão vacinado salva gente.",
+      "id": "mac-018"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Influenza",
+      "macete": "Influenza: vírus respiratório de inverno; a vacina é ANUAL porque o vírus muda (mutação).",
+      "id": "mac-019"
+    },
+    {
+      "materia": "especificos",
+      "topico": "COVID-19",
+      "macete": "COVID-19 = SARS-CoV-2, transmissão respiratória. Máscara em ambiente fechado e vacina continuam valendo.",
+      "id": "mac-020"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Notificação compulsória",
+      "macete": "Suspeitou, notificou. Não espere o exame: o sistema conta com o olhar do profissional na ponta.",
+      "id": "mac-021"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Endemia, epidemia e pandemia",
+      "macete": "Endemia = constante na casa; Epidemia = passa da conta; Pandemia = espalha pelo mundo.",
+      "id": "mac-022"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Incidência x prevalência",
+      "macete": "Incidência = casos NOVOS (filme); prevalência = estoque TOTAL de casos (fotografia).",
+      "id": "mac-023"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Reservatório e vetor",
+      "macete": "Reservatório mora; vetor VIAJA. O cão mora com a raiva, o mosquito leva a dengue.",
+      "id": "mac-024"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Cadeia de transmissão",
+      "macete": "Cadeia de transmissão: 6 elos — agente, reservatório, saída, caminho, entrada, hospedeiro. Quebre UM elo e a doença para.",
+      "id": "mac-025"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Controle vetorial",
+      "macete": "Controle de vetor: 1º mecânico (tampar, furar), 2º biológico (peixe, bactéria), 3º químico (larvicida). Ordem importa!",
+      "id": "mac-026"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Visita domiciliar do ACE",
+      "macete": "Visita do ACE: \"olha, conversa, elimina, registra\". Sem registro, a visita não existiu para o sistema.",
+      "id": "mac-027"
+    },
+    {
+      "materia": "especificos",
+      "topico": "PNAB e Saúde da Família",
+      "macete": "PNAB/ESF: a porta de entrada do SUS é o posto do bairro — o ACE é o elo entre a casa e o serviço.",
+      "id": "mac-028"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Zoonoses",
+      "macete": "Raiva, leptospirose, leishmaniose, toxoplasmose: se o problema começa no animal, o controle é de Saúde Única (animal + gente + ambiente).",
+      "id": "mac-029"
+    },
+    {
+      "materia": "especificos",
+      "topico": "Saneamento e doenças",
+      "macete": "Sem saneamento: diarreia, verminose, esquistossomose. Saneamento é remédio coletivo número um.",
+      "id": "mac-030"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "LIMPE",
+      "macete": "LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade, Eficiência — art. 37 da Constituição. Pipocou LIMPE = Administração Pública.",
+      "id": "mac-031"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Legalidade x moralidade",
+      "macete": "Legal ≠ moral: o ato pode ser legal e imoral ao mesmo tempo — e nesse caso é nulo do mesmo jeito.",
+      "id": "mac-032"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Concurso público",
+      "macete": "Cargo efetivo = concurso de provas ou provas e títulos; validade de até 2 anos, prorrogável por igual período.",
+      "id": "mac-033"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Art. 29 da CF",
+      "macete": "Art. 29 = \"Município\": Lei Orgânica, Prefeito, Vice e Vereadores. Art. 29 fala da cidade; art. 37 fala de quem trabalha nela.",
+      "id": "mac-034"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Acumulação de cargos",
+      "macete": "Acumulação permitida: professor + professor; professor + técnico/científico; dois da saúde (se regulamentado). Sempre com horário compatível.",
+      "id": "mac-035"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Lei de Acesso à Informação",
+      "macete": "LAI = Lei 12.527/2011: informação é a REGRA, sigilo é a EXCEÇÃO. Pedido respondido em até 20 dias (+10).",
+      "id": "mac-036"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Transparência ativa e passiva",
+      "macete": "Ativa = órgão publica sozinho (portal). Passiva = você pede, o órgão responde. Macete: ativa empurra, passiva espera.",
+      "id": "mac-037"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Lei 14.133/2021",
+      "macete": "14.133/2021 é a nova lei de licitações: revoga a 8.666/93. \"14 = nova\", \"8.666 = antiga\".",
+      "id": "mac-038"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Pregão",
+      "macete": "Pregão = bem ou serviço COMUM, qualquer valor, lances verbais/eletrônicos; vence quem dá o menor preço. Leve sempre o cartão: \"comum? pregão!\"",
+      "id": "mac-039"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Pregão eletrônico",
+      "macete": "Pregão eletrônico = sem fila, sem sala, lances online; mais barato, mais rápido e mais transparente.",
+      "id": "mac-040"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Dispensa x inexigibilidade",
+      "macete": "Dispensa = dá para licitar, mas a lei deixa dispensar. Inexigibilidade = NÃO DÁ para licitar (fornecedor único). Difícil de confundir se lembrar disso.",
+      "id": "mac-041"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Improbidade administrativa",
+      "macete": "Improbidade = três caminhos: enriqueceu, causou prejuízo, violou princípio. Quem mexeu errado com dinheiro público responde.",
+      "id": "mac-042"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Poder de polícia",
+      "macete": "Poder de polícia = Administração LIMITA a liberdade do particular em prol de todos (interdição, multa, lacre).",
+      "id": "mac-043"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Controle interno e externo",
+      "macete": "Interno = o próprio Poder fiscaliza a si mesmo; externo = outro Poder + Tribunal de Contas. Macete: \"interno olha dentro, externo olha de fora\".",
+      "id": "mac-044"
+    },
+    {
+      "materia": "legislacao",
+      "topico": "Princípio da isonomia na licitação",
+      "macete": "Licitação = disputa justa: mesmo edital, mesmas regras, mesmas chances — isonomia do início ao fim.",
+      "id": "mac-045"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Crase",
+      "macete": "Crase básica: \"a + a = à\". Se o termo exige preposição e o seguinte aceita artigo feminino, crase nele.",
+      "id": "mac-046"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Crase",
+      "macete": "Teste do masculino: troque a palavra por uma masculina; se virar \"ao\", então no feminino é \"à\". Foi à escola → foi ao colégio.",
+      "id": "mac-047"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Crase",
+      "macete": "Antes de pronome, nada de crase: \"a ela\", \"a esta\", \"a você\". Pronome não se casa com artigo.",
+      "id": "mac-048"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Verbo haver",
+      "macete": "Haver = existir: verbo NO SINGULAR, sempre. \"Havia filas\", nunca \"haviam filas\".",
+      "id": "mac-049"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Verbo fazer",
+      "macete": "Fazer indicando tempo = SINGULAR: \"Faz dez anos\". Tempo não conjuga, ele só passa.",
+      "id": "mac-050"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Concordância com sujeito composto",
+      "macete": "Sujeito composto ANTES do verbo = plural: \"Sol e chuva apareceram\". Depois do verbo, tanto faz (atrativa ou plural).",
+      "id": "mac-051"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Sujeito com ou",
+      "macete": "Ou de escolha = singular (\"Maria ou João chegará primeiro\"); ou de adição (os dois) = plural (\"Maria ou João cumprirão a tarefa\").",
+      "id": "mac-052"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Onde x aonde",
+      "macete": "Onde = parado (em que lugar); aonde = movimento (para que lugar). \"Vou aonde? Ao lugar onde moro.\"",
+      "id": "mac-053"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Mas x mais",
+      "macete": "Mas = porém (oposição); mais = quantidade (adição). \"Quis sair, mas não tinha mais dinheiro\".",
+      "id": "mac-054"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Mal x mau",
+      "macete": "Mal = bem (advérbio), mau = bom (adjetivo). \"Dormi mal; ele é mau\". Troque por bem/bom e veja qual encaixa.",
+      "id": "mac-055"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Há x a",
+      "macete": "Há = passado (\"há dois dias\"); a = futuro ou distância (\"daqui a dois dias\", \"a 3 km\"). Passado pede há; futuro, a.",
+      "id": "mac-056"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Porquês",
+      "macete": "Porque responde \"por quê?\"; por que abre pergunta; por quê fica no fim; porquê é substantivo. Regra de bolso: fim de frase interrogando = por quê.",
+      "id": "mac-057"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Seção x sessão x cessão",
+      "macete": "Seção = setor, sessão = reunião, cessão = ceder. \"Seção 5 do edital\", \"sessão da câmara\", \"cessão de direitos\".",
+      "id": "mac-058"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Regência verbal",
+      "macete": "Verbos que enganam: assistir A (ver), aspirar A (pretender), visar A (pretender), implicar (sem preposição). Decore o trio \"assiste, aspira, visa: sempre com A\".",
+      "id": "mac-059"
+    },
+    {
+      "materia": "portugues",
+      "topico": "Voz passiva",
+      "macete": "Passiva analítica = ser + particípio; passiva sintética = verbo + se. \"Fez-se a prova\" = \"a prova foi feita\".",
+      "id": "mac-060"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "topico": "Tabela-verdade — negar E",
+      "macete": "Negar \"A e B\" = \"não A OU não B\" (regra de De Morgan). Some um OU com duas negações.",
+      "id": "mac-061"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "topico": "Tabela-verdade — negar OU",
+      "macete": "Negar \"A ou B\" = \"não A E não B\". Todo OU vira E quando você nega as duas partes.",
+      "id": "mac-062"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "topico": "Tabela-verdade — condicional",
+      "macete": "\"Se A, então B\" só é FALSA quando A é verdade e B é mentira. Maneira fácil: prometeu e não cumpriu.",
+      "id": "mac-063"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "topico": "Tabela-verdade — bicondicional",
+      "macete": "\"A se e somente se B\" é verdadeira quando os dois combinam (VV ou FF); negar é usar o OU exclusivo.",
+      "id": "mac-064"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "topico": "Porcentagem",
+      "macete": "\"De\" = multiplicar: \"20% de 150\" = 0,20 × 150 = 30. Palavra de liga sempre multiplica.",
+      "id": "mac-065"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "topico": "Porcentagem sucessiva",
+      "macete": "Dois aumentos de 10% NÃO são 20%: são ×1,1 ×1,1 = ×1,21 (21%). Sempre multiplique os fatores.",
+      "id": "mac-066"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "topico": "Regra de três",
+      "macete": "Monte a tabela: grandeza | valor; diretamente proporcionais multiplica cruzado, inversamente inverte uma coluna antes de cruzar.",
+      "id": "mac-067"
+    },
+    {
+      "materia": "raciocinio-logico",
+      "topico": "MDC e MMC",
+      "macete": "MDC = maior divisor comum (dividir em partes iguais); MMC = menor múltiplo comum (reencontrar ciclos). \"D\" de dividir, \"M\" de encontro.",
+      "id": "mac-068"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "topico": "Porto Velho / Rondônia",
+      "macete": "Porto Velho nasceu pela MADEIRA-MAMORÉ (ferrovia da borracha) e às margens do rio MADEIRA. Borracha → rio → ferrovia: essa trindade cai em prova.",
+      "id": "mac-069"
+    },
+    {
+      "materia": "conhecimentos-gerais",
+      "topico": "Energia em Rondônia",
+      "macete": "Jirau e Santo Antônio: as duas usinas do rio Madeira transformam Rondônia num dos maiores celeiros de energia do Brasil.",
+      "id": "mac-070"
+    }
+  ]
+}
